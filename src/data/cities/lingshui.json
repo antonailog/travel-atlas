@@ -1,0 +1,1297 @@
+{
+ "key": "陵水",
+ "prov": "海南",
+ "region": "海南",
+ "lead": "夹在万宁和三亚之间、离三亚海棠湾不远的一段海：十二月比万宁晴得多，有分界洲岛可以浮潜潜水、清水湾一排度假酒店可以躺，新村港里还漂着一片疍家人的海上渔排；景点不多，更适合住下来，而不是来回跑。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "陵水站或环岛自驾",
+   "full": "陵水有高铁站，坐飞机可以从三亚凤凰或海口美兰机场换乘动车。自驾可走 G98 环岛高速，沿线景区较分散，建议按海湾分段安排。"
+  },
+  {
+   "k": "建议",
+   "v": "2–3 天",
+   "full": "2 到 3 天。分界洲岛一天、渔排加猴岛半天到一天，其余时间住清水湾躺着；如果只是顺路从万宁去三亚，分界洲岛就在路边，一天也能带过。"
+  },
+  {
+   "k": "人和价格",
+   "v": "渔排海鲜两人一顿400+，拉客多",
+   "full": "没找到陵水元旦的游客统计。从点评看，分界洲岛「节假日乘船排队时间较长」（携程点评 2026-11），春节期间猴岛缆车排队一个多小时、渔排包船从 100 元涨到 300 元起（今日头条游记 2024-02）。元旦前后清水湾酒店实价未查到，见待补。"
+  },
+  {
+   "k": "要注意",
+   "v": "码头、猴岛停车场拉客上私人渔排，开价932元",
+   "full": "码头、猴岛停车场拉客上私人渔排，开价932元；旺季包船临时涨价，节假日缆车排队长；分界洲不玩项目会觉得溢价高、景普通"
+  }
+ ],
+ "center": [
+  110.0252595,
+  18.4522545
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-40f65c6cc4ebea3373cf.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-c74c143f91067f158869.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-d926f954d0e182efab38.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-b865d4cf9b218165f59b.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-55b8cbe2e8ad3cf4aa52.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 92,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-55b8cbe2e8ad3cf4aa52.webp",
+  "https://antonailog.com/more/travel/media/p-c74c143f91067f158869.webp",
+  "https://antonailog.com/more/travel/media/p-496a166fd43cd3707b69.webp",
+  "https://antonailog.com/more/travel/media/p-f0861cf4314a60caebfd.webp",
+  "https://antonailog.com/more/travel/media/p-7dac3041efbd8e0c4805.webp",
+  "https://antonailog.com/more/travel/media/p-9bdbfaef7455555e39be.webp",
+  "https://antonailog.com/more/travel/media/p-2d98fa1207c72ed51b38.webp",
+  "https://antonailog.com/more/travel/media/p-b3be39ff0c71ea82bbc7.webp",
+  "https://antonailog.com/more/travel/media/p-0c57ff4c482766b2659c.webp",
+  "https://antonailog.com/more/travel/media/p-f9072654622453b033ff.webp",
+  "https://antonailog.com/more/travel/media/p-2bb4dfd8d5f45afe4efa.webp",
+  "https://antonailog.com/more/travel/media/p-d912063179e6ebb9b242.webp",
+  "https://antonailog.com/more/travel/media/p-ddd7fb0adbe3f0df90a8.webp",
+  "https://antonailog.com/more/travel/media/p-eff5da0e736ce6d5c06d.webp",
+  "https://antonailog.com/more/travel/media/p-9272996bf376a0e9efb5.webp",
+  "https://antonailog.com/more/travel/media/p-1f73168c48ec3175621b.webp",
+  "https://antonailog.com/more/travel/media/p-ca23dc7d5b8fc38dc44f.webp",
+  "https://antonailog.com/more/travel/media/p-fbf2e6d43433fd7a3a26.webp",
+  "https://antonailog.com/more/travel/media/p-e0b182f7b4c11c0b4ad7.webp",
+  "https://antonailog.com/more/travel/media/p-32b5a8fb9a4a322200a4.webp",
+  "https://antonailog.com/more/travel/media/p-969a50c7602280ba27f4.webp",
+  "https://antonailog.com/more/travel/media/p-eb4a2621e9c99ad5db8d.webp",
+  "https://antonailog.com/more/travel/media/p-499ed436538e1094f711.webp",
+  "https://antonailog.com/more/travel/media/p-f638245936ae7ff4942a.webp",
+  "https://antonailog.com/more/travel/media/p-22e0e51f8e3c4d01577b.webp",
+  "https://antonailog.com/more/travel/media/p-1850ce8f3664bc4d269d.webp",
+  "https://antonailog.com/more/travel/media/p-0d61423e48509737d5ec.webp",
+  "https://antonailog.com/more/travel/media/p-9fc8297aaf7ab2e91bf7.webp",
+  "https://antonailog.com/more/travel/media/p-47e666e392a1ca4d6287.webp",
+  "https://antonailog.com/more/travel/media/p-68e9c3c3a7464bc5c3a7.webp",
+  "https://antonailog.com/more/travel/media/p-ff4f612f834a2ac6aa41.webp",
+  "https://antonailog.com/more/travel/media/p-b5401c8f690bd3756250.webp",
+  "https://antonailog.com/more/travel/media/p-fd2cd0db415d5df7f3f9.webp",
+  "https://antonailog.com/more/travel/media/p-db9f940c3c6c720483fd.webp",
+  "https://antonailog.com/more/travel/media/p-38c918a39062a6078146.webp",
+  "https://antonailog.com/more/travel/media/p-1b9a660bb26ade456b4f.webp",
+  "https://antonailog.com/more/travel/media/p-0ab731e664a1d005647e.webp",
+  "https://antonailog.com/more/travel/media/p-f1a238e6ba5a4aee5dc6.webp",
+  "https://antonailog.com/more/travel/media/p-fbee9af686d525547f33.webp",
+  "https://antonailog.com/more/travel/media/p-f195d02d791876f5b17f.webp",
+  "https://antonailog.com/more/travel/media/p-87d21b0382cae96046f3.webp",
+  "https://antonailog.com/more/travel/media/p-b865d4cf9b218165f59b.webp",
+  "https://antonailog.com/more/travel/media/p-80b4ed98c1780c8b7f96.webp",
+  "https://antonailog.com/more/travel/media/p-dda2b3c9fb19e7601d9b.webp",
+  "https://antonailog.com/more/travel/media/p-932f71f312efc2606515.webp",
+  "https://antonailog.com/more/travel/media/p-938939a3d830b637f08d.webp",
+  "https://antonailog.com/more/travel/media/p-df4eae9734792d35aec4.webp",
+  "https://antonailog.com/more/travel/media/p-07de175a6ec20cf61db3.webp",
+  "https://antonailog.com/more/travel/media/p-9eb0c256c685d701f653.webp",
+  "https://antonailog.com/more/travel/media/p-b094b0d1d775daabe3d5.webp",
+  "https://antonailog.com/more/travel/media/p-40f65c6cc4ebea3373cf.webp",
+  "https://antonailog.com/more/travel/media/p-f25f4eed03c45d3eb8dd.webp",
+  "https://antonailog.com/more/travel/media/p-2a7cc6011faef69e7d1f.webp",
+  "https://antonailog.com/more/travel/media/p-44ac19cc7af018acdc6d.webp",
+  "https://antonailog.com/more/travel/media/p-9a060d29eb6f2250701b.webp",
+  "https://antonailog.com/more/travel/media/p-de13af2985262734efa6.webp",
+  "https://antonailog.com/more/travel/media/p-d351d519fc768496db5c.webp",
+  "https://antonailog.com/more/travel/media/p-a522c5ed6e251243b2b0.webp",
+  "https://antonailog.com/more/travel/media/p-c34cfb1a64f40e8fef5e.webp",
+  "https://antonailog.com/more/travel/media/p-d926f954d0e182efab38.webp",
+  "https://antonailog.com/more/travel/media/p-ef95618419ee1caa3171.webp",
+  "https://antonailog.com/more/travel/media/p-742d55acd82712ff98ed.webp",
+  "https://antonailog.com/more/travel/media/p-b0bbe2128604660a2ae4.webp",
+  "https://antonailog.com/more/travel/media/p-e346df025bcf2659d53f.webp",
+  "https://antonailog.com/more/travel/media/p-c9a739be1738e353e138.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "分界洲岛景区",
+   "what": "浮潜潜水的海岛，从牛岭码头坐船",
+   "loc": [
+    110.20023,
+    18.577111
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-40f65c6cc4ebea3373cf.webp",
+    "https://antonailog.com/more/travel/media/p-f25f4eed03c45d3eb8dd.webp",
+    "https://antonailog.com/more/travel/media/p-2a7cc6011faef69e7d1f.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "清水湾旅游区",
+   "what": "度假酒店沙滩",
+   "loc": [
+    109.869522,
+    18.394904
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-44ac19cc7af018acdc6d.webp",
+    "https://antonailog.com/more/travel/media/p-9a060d29eb6f2250701b.webp",
+    "https://antonailog.com/more/travel/media/p-de13af2985262734efa6.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "新村港",
+   "what": "疍家渔排所在的潟湖港湾",
+   "loc": [
+    109.976284,
+    18.411214
+   ],
+   "photos": []
+  },
+  {
+   "n": 4,
+   "name": "南湾猴岛生态旅游区",
+   "what": "跨海缆车和猕猴岛",
+   "loc": [
+    109.97947,
+    18.394507
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-d351d519fc768496db5c.webp",
+    "https://antonailog.com/more/travel/media/p-a522c5ed6e251243b2b0.webp",
+    "https://antonailog.com/more/travel/media/p-c34cfb1a64f40e8fef5e.webp"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "呆呆岛",
+   "what": "猴岛旁的沙滩，赶海",
+   "loc": [
+    109.985907,
+    18.385189
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-d926f954d0e182efab38.webp",
+    "https://antonailog.com/more/travel/media/p-ef95618419ee1caa3171.webp",
+    "https://antonailog.com/more/travel/media/p-742d55acd82712ff98ed.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "香水湾",
+   "what": "陵水北边另一片度假酒店海湾",
+   "loc": [
+    110.140144,
+    18.550602
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-b0bbe2128604660a2ae4.webp",
+    "https://antonailog.com/more/travel/media/p-e346df025bcf2659d53f.webp",
+    "https://antonailog.com/more/travel/media/p-c9a739be1738e353e138.webp"
+   ]
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "不要直接冲酒店大门，需要房卡！ ✅导航：瀚海银滩西北门 进小区👉下沙滩👉沿沙滩往右走5‑10分钟抵达草坪外侧",
+   "问": null,
+   "点赞": 422,
+   "平台": "小红书",
+   "帖子": "陵水莱佛士大草坪没白来（不住酒店。。。",
+   "链接": "https://www.xiaohongshu.com/explore/6b094c6e000000002301133e",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "上面有开海鲜大拍档，还可以看养殖的巨型大海龟和其他海鲜，但是提醒喝酒的话上厕所要有人陪同哦，因为在海上面了",
+   "问": null,
+   "点赞": 159,
+   "平台": "B站",
+   "帖子": "B站评论（自称陵水本地人）",
+   "链接": "https://www.bilibili.com/video/BV1Ev41187eQ",
+   "时间": "2021-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "如果只是为了去喂魔鬼鱼🐟，就没必要跑分界洲岛了，门票船票贵，不值得。 岛上商业化太重。",
+   "问": null,
+   "点赞": 31,
+   "平台": "小红书",
+   "帖子": "分界洲岛游玩攻略",
+   "链接": "https://www.xiaohongshu.com/explore/6a6ff74500000000280093b0",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "项目超多适合爱玩水的大小朋友，但整体溢价偏高、岛小景普通。 如果天气不好、不打算玩任何海上项目，真心没必要专程跑来。",
+   "问": null,
+   "点赞": 29,
+   "平台": "小红书",
+   "帖子": "分界洲岛真实攻略 ｜不玩项目没必要专程来",
+   "链接": "https://www.xiaohongshu.com/explore/6b0d8a76000000002b010b04",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "我们去的当天十一月天气一般，阴天海风大、海水温度偏低。",
+   "问": null,
+   "点赞": 29,
+   "平台": "小红书",
+   "帖子": "分界洲岛真实攻略 ｜不玩项目没必要专程来",
+   "链接": "https://www.xiaohongshu.com/explore/6b0d8a76000000002b010b04",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "他说那停外面，跟他走，我们以为是工作人员，跟着他走了，停完车他领着我们到码头，指了一条船说就坐那个，我还以为是摆渡船，结果直接拉到一个餐厅上来了[捂脸R]秉着来都来了，看了菜点了菜，一条石斑鱼一只墨鱼，932[汗颜R]经我据理力争，付了760",
+   "问": null,
+   "点赞": 26,
+   "平台": "小红书",
+   "帖子": "疍家鱼排大冤种在此",
+   "链接": "https://www.xiaohongshu.com/explore/6b0d58e8000000002b0256cf",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "潜水教练1V2，一小时好像208，错峰出行简直YYDS。水清且有鱼🐟。",
+   "问": null,
+   "点赞": 16,
+   "平台": "小红书",
+   "帖子": "分界洲岛潜水的天堂，200块钱的快乐",
+   "链接": "https://www.xiaohongshu.com/explore/6b1a2e19000000000d006ca5",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "作为海南本地人，我也认为蜈支洲和分界洲是必去之地。西岛嘛...看个人喜好啦。",
+   "问": null,
+   "点赞": 14,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV1M3411y7Jh",
+   "时间": "未查到",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "来清水湾的第5年 清水湾真是太美了！每天都感觉很治愈 22年到26年已经连续来了5年 每年都住在清水湾 建设的越来越好",
+   "问": null,
+   "点赞": 8,
+   "平台": "小红书",
+   "帖子": "陵水 清水湾",
+   "链接": "https://www.xiaohongshu.com/explore/6b1ccd56000000000a03f411",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "着实被价格惊到了，芝麻鱼198每斤，一鱼两吃：一条近2斤，刺豚238每斤，虾100多等等，看到海鲜价格，我和朋友初步算了下两人吃顿差不多要400+。",
+   "问": null,
+   "点赞": 8,
+   "平台": "小红书",
+   "帖子": "疍家鱼排之恐怖物价",
+   "链接": "https://www.xiaohongshu.com/explore/6b156ebb000000000b005768",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "远处有个龙头岭，台阶坏了，但是可以爬上去，在乱石滩可以捞鱼",
+   "问": null,
+   "点赞": 7,
+   "平台": "小红书",
+   "帖子": "三亚的陵水清水湾沙滩才是最美的",
+   "链接": "https://www.xiaohongshu.com/explore/6b193d1f0000000014023789",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "这次没去三亚，往陵水方向开了一段，清水湾的沙比三亚细很多，脚踩上去是软的。",
+   "问": null,
+   "点赞": 5,
+   "平台": "小红书",
+   "帖子": "在陵水清水湾挖了一下午沙宝宝不肯走",
+   "链接": "https://www.xiaohongshu.com/explore/6b1a9920000000000b03ad32",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "新村这边有个疍家渔排，50块钱坐一整天， 鱼竿鱼饵板凳全有，人到了就行。",
+   "问": null,
+   "点赞": 5,
+   "平台": "小红书",
+   "帖子": "陵水渔排钓鱼｜50块空手来坐一天",
+   "链接": "https://www.xiaohongshu.com/explore/6b208efb000000000f028d73",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "耳朵痛是因为没做好耳压平衡，你的教练没教你吗[藏狐] 想去能见度高的地方，还得是东南亚",
+   "问": null,
+   "点赞": 3,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV1tN411d7Y3",
+   "时间": "2022-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "猴子太多，不安全",
+   "问": null,
+   "点赞": 1,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV13Y2kB9EM6",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "分界洲岛的玻璃海真是名不虚传 去的那天天气晴朗 玻璃海更通透清澈",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程用户点评",
+   "链接": "https://gs.ctrip.com/html5/you/sight/1509/63528.html",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "美中不足的是海上项目价格偏高，节假日乘船排队时间较长。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程用户点评",
+   "链接": "https://gs.ctrip.com/html5/you/sight/1509/63528.html",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "缺点： 1、能见度低 2、我从5m开始就耳朵巨痛 3、不要想拍美美哒照片了，想拍还是去学自由潜吧",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站视频简介（UP主 1 月潜水后）",
+   "链接": "https://www.bilibili.com/video/BV1tN411d7Y3",
+   "时间": "2021-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "船载着我们绕鱼排转了一圈，然后下船走上鱼排体验了一下渔民生活，这是全程最有意义的一环。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "今日头条游记（春节去）",
+   "链接": "https://www.toutiao.com/zixun/7501432907018438690/",
+   "时间": "2024-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "疍家鱼排很值得游览，体验特色文化。就是疍家鱼排餐饮比岸边贵，如果体验的话要做好准备。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程用户点评（猴岛景区页）",
+   "链接": "https://gs.ctrip.com/html5/you/sight/1509/5712183.html",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "给之前约好的包船老板打电话，说现在春节期间，100元包不到了，起码要300起步！",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "今日头条游记（春节去）",
+   "链接": "https://www.toutiao.com/zixun/7501432907018438690/",
+   "时间": "2024-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "猴岛缆车体验感很好，可以俯瞰海上渔排，猴子生动有趣。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程用户点评",
+   "链接": "https://gs.ctrip.com/html5/you/sight/1509/5712183.html",
+   "时间": "2026-09",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "半个小时完了，看得很无聊，从猴岛出来又是排队等交通工具。缆车排队至少排一个多小时，放弃了。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "今日头条游记（春节去）",
+   "链接": "https://www.toutiao.com/zixun/7501432907018438690/",
+   "时间": "2024-02",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7666555463207968113",
+   "title": "这是一个人烟稀少的海岸，商业基本没有，误打误撞过来的，对比在海南游历的十几天里，这里的震撼程度可以说是数一数二的",
+   "likes": 859856,
+   "saves": 107949,
+   "cover": "https://antonailog.com/more/travel/media/p-01a7450da3db9032736e.webp",
+   "by": "拍拍大王",
+   "href": "https://www.douyin.com/video/7666555463207968113",
+   "dur": 36
+  },
+  {
+   "kind": "抖音",
+   "id": "7700153655370639202",
+   "title": "海南已进入最佳赏味期！陵水你美！",
+   "likes": 458246,
+   "saves": 28386,
+   "cover": "https://antonailog.com/more/travel/media/p-f32685fc9460f0864463.webp",
+   "by": "半岛茶",
+   "href": "https://www.douyin.com/video/7700153655370639202",
+   "dur": 10
+  },
+  {
+   "kind": "抖音",
+   "id": "7717237671379230714",
+   "title": "以为三亚已经很美了 直到来到了陵水🌴",
+   "likes": 114912,
+   "saves": 9056,
+   "cover": "https://antonailog.com/more/travel/media/p-7e8c682eb57f05a81274.webp",
+   "by": "krystal",
+   "href": "https://www.douyin.com/video/7717237671379230714",
+   "dur": 13
+  },
+  {
+   "kind": "抖音",
+   "id": "7696522521865035377",
+   "title": "淡季的陵水 真的太美啦",
+   "likes": 51534,
+   "saves": 5877,
+   "cover": "https://antonailog.com/more/travel/media/p-5f70fdd1df3c409fce84.webp",
+   "by": "迎迎呀❄️",
+   "href": "https://www.douyin.com/video/7696522521865035377",
+   "dur": 36
+  },
+  {
+   "kind": "抖音",
+   "id": "7710100042791612584",
+   "title": "不是巴厘岛 也不是三亚 而是陵水分界洲 这海一点不输国外啊",
+   "likes": 49141,
+   "saves": 5003,
+   "cover": "https://antonailog.com/more/travel/media/p-1f3a24be3e6f6852a09d.webp",
+   "by": "日落邮递员",
+   "href": "https://www.douyin.com/video/7710100042791612584",
+   "dur": 8
+  },
+  {
+   "kind": "抖音",
+   "id": "7688991336850050344",
+   "title": "给我5分钟，给你讲讲海南东线自驾该怎么玩！",
+   "likes": 33384,
+   "saves": 30093,
+   "cover": "https://antonailog.com/more/travel/media/p-98cc2e1730d5f56fd884.webp",
+   "by": "程了个程",
+   "href": "https://www.douyin.com/video/7688991336850050344",
+   "dur": 282
+  },
+  {
+   "kind": "抖音",
+   "id": "7687964373889248698",
+   "title": "第一次带老人孩子来陵水的保姆级游玩攻略✅",
+   "likes": 7722,
+   "saves": 8436,
+   "cover": "https://antonailog.com/more/travel/media/p-1ebf7a25adb980e1a8e9.webp",
+   "by": "哈哈爸的朋友们（海南站）",
+   "href": "https://www.douyin.com/video/7687964373889248698",
+   "dur": 168
+  },
+  {
+   "kind": "抖音",
+   "id": "7707230237168177638",
+   "title": "我真的要每年都复刻这次旅行！！！ 感谢",
+   "likes": 6623,
+   "saves": 6354,
+   "cover": "https://antonailog.com/more/travel/media/p-356334656f4575cb0e4c.webp",
+   "by": "天上拍下个金妹妹",
+   "href": "https://www.douyin.com/video/7707230237168177638",
+   "dur": 553
+  },
+  {
+   "kind": "B站",
+   "id": "BV1Ev41187eQ",
+   "title": "海南陵水疍家渔排，阿星坐船捞海货，气鼓鱼粥蒸龙虾，生猛海鲜",
+   "plays": 235306,
+   "at": "2021-03",
+   "see": "坐船进渔排、在渔排上挑海鲜现煮的完整过程",
+   "cover": "https://antonailog.com/more/travel/media/p-869cc28a9e09b64f5f70.webp",
+   "href": "https://www.bilibili.com/video/BV1Ev41187eQ"
+  },
+  {
+   "kind": "B站",
+   "id": "BV13Y2kB9EM6",
+   "title": "海南陵水，游玩南湾猴岛，遇猴子打劫美女，吓坏了",
+   "plays": 40674,
+   "at": "2025-12",
+   "see": "猴子抢游客东西的现场",
+   "cover": "https://antonailog.com/more/travel/media/p-84b8369a4747e4e9bbdb.webp",
+   "href": "https://www.bilibili.com/video/BV13Y2kB9EM6"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1M3411y7Jh",
+   "title": "蜈支洲、分界洲、还是西岛，海南海岛游玩选择推荐攻略",
+   "plays": 26647,
+   "at": "未查到",
+   "see": "三座岛放在一起比：水色、项目、人多不多",
+   "cover": "https://antonailog.com/more/travel/media/p-c0752c87671f2eadf880.webp",
+   "href": "https://www.bilibili.com/video/BV1M3411y7Jh"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1vg4y1V77u",
+   "title": "来猴岛的重点不是看猴子 而是坐缆车 这景色绝了",
+   "plays": 23023,
+   "at": "2023-05",
+   "see": "缆车上俯拍渔排和潟湖的画面",
+   "cover": "https://antonailog.com/more/travel/media/p-f5b5e717bf58e0b2e8d3.webp",
+   "href": "https://www.bilibili.com/video/BV1vg4y1V77u"
+  },
+  {
+   "kind": "B站",
+   "id": "BV18D4y1c7hj",
+   "title": "旅居海南第260日，陵水清水湾可以居住的五个区域详解",
+   "plays": 17709,
+   "at": "2021-12",
+   "see": "12 月拍的清水湾，各片区的沙滩和配套",
+   "cover": "https://antonailog.com/more/travel/media/p-d7220fa970e60c90943c.webp",
+   "href": "https://www.bilibili.com/video/BV18D4y1c7hj"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1Cw3KzvE41",
+   "title": "【海南陵水】住宿实测：黎安、新村、清水湾，我们帮你试过了",
+   "plays": 7368,
+   "at": "2025-06",
+   "see": "陵水三片住宿区实住对比",
+   "cover": "https://antonailog.com/more/travel/media/p-f3e91ce51095380edb3a.webp",
+   "href": "https://www.bilibili.com/video/BV1Cw3KzvE41"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "陵水莱佛士大草坪没白来（不住酒店。。。",
+   "likes": 422,
+   "href": "https://www.xiaohongshu.com/explore/6b094c6e000000002301133e"
+  },
+  {
+   "title": "海南旅居吃到陵水最好吃的烤鸭",
+   "likes": 272,
+   "href": "https://www.xiaohongshu.com/explore/6b17d0ef000000000c00c872"
+  },
+  {
+   "title": "探访疍家渔排",
+   "likes": 174,
+   "href": "https://www.xiaohongshu.com/explore/6b1de31a000000000401bb1c"
+  },
+  {
+   "title": "陵水居然还能这样玩？带娃去赶海啦",
+   "likes": 29,
+   "href": "https://www.xiaohongshu.com/explore/6af2dffb000000001f014ea9"
+  },
+  {
+   "title": "陵水记忆｜实现疍家渔排无人区赶海",
+   "likes": 26,
+   "href": "https://www.xiaohongshu.com/explore/6aab3c370000000012024cae"
+  },
+  {
+   "title": "疍家鱼排大冤种在此",
+   "likes": 26,
+   "href": "https://www.xiaohongshu.com/explore/6b0d58e8000000002b0256cf"
+  },
+  {
+   "title": "陵水海钓🎣3张稳稳回本！",
+   "likes": 20,
+   "href": "https://www.xiaohongshu.com/explore/6ad2413d000000001303e491"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "玩",
+   "名字": "分界洲岛浮潜和体验潜水",
+   "副题": "",
+   "为什么": "冬天看天：风浪大会停航，阴天风大水凉；要会耳压平衡",
+   "花费短": "门船票 130 元/人、魔鬼鱼…",
+   "预订短": "门船票可以提前…",
+   "花费": "门船票 130 元/人、魔鬼鱼互动 80 元/人、岛内电瓶车 40 元/人只卖全程票（小红书 2026-11-30 实付）；体验潜水教练 1V2 一小时约 208 元（小红书 2026-12-09），也有人带孩子潜水花了 899 元并吐槽照片（小红书 2026-08）；海底全潜艇 337 元起（新浪 2026）。两人门票约 260 元，加一次潜水或浮潜大约再 400 到 1000 元。",
+   "耗时": "一整天（岛上走一圈约 3 小时，加一个水上项目）",
+   "预订": "门船票可以提前一天网上买；有文章称旺季线上票上午就可能卖完（未核实）。",
+   "小心": "冬天能见度和体感看天：有人 1 月潜水觉得「潜了个寂寞」，11 月有人遇到阴天风大水凉直接放弃下水；风浪大时船会停航（携程攻略页用户内容提醒）。岛很小，不玩水上项目的话来了会觉得溢价高、景普通。体验潜水要会做耳压平衡，否则耳朵疼；拍照套餐贵且质量参差。小红书上近半年的笔记大量是带娃家庭，项目设计偏亲子。",
+   "正文": "在牛岭脚下的码头坐船上岛，一半是环岛步道、观景台和拍照点，一半是海上项目：浮潜、教练带着下水的体验潜水（看水下的沉船和佛像雕塑、喂魔鬼鱼）、观光潜艇等。人比三亚的蜈支洲岛少，水在好天气时是透亮的蓝绿色。和蜈支洲比：两座岛都被当地人认为是海南最值得上的岛，蜈支洲项目更多、名气更大、人也更多；分界洲更安静，但同样是门票之外项目单独收费。浮潜是戴面镜和呼吸管漂在水面往下看，不用证；体验潜水是背气瓶下到几米深，教练全程拉着你，耳朵要会做压力平衡。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-40f65c6cc4ebea3373cf.webp",
+    "https://antonailog.com/more/travel/media/p-f25f4eed03c45d3eb8dd.webp",
+    "https://antonailog.com/more/travel/media/p-2a7cc6011faef69e7d1f.webp",
+    "https://antonailog.com/more/travel/media/p-c0752c87671f2eadf880.webp"
+   ],
+   "地图": [
+    1
+   ],
+   "视频": [
+    "BV1M3411y7Jh",
+    "BV1tN411d7Y3"
+   ],
+   "原话": [
+    {
+     "原话": "如果只是为了去喂魔鬼鱼🐟，就没必要跑分界洲岛了，门票船票贵，不值得。 岛上商业化太重。",
+     "点赞": 31,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a6ff74500000000280093b0"
+    },
+    {
+     "原话": "项目超多适合爱玩水的大小朋友，但整体溢价偏高、岛小景普通。 如果天气不好、不打算玩任何海上项目，真心没必要专程跑来。",
+     "点赞": 29,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b0d8a76000000002b010b04"
+    },
+    {
+     "原话": "我们去的当天十一月天气一般，阴天海风大、海水温度偏低。",
+     "点赞": 29,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b0d8a76000000002b010b04"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "住",
+   "名字": "清水湾",
+   "副题": "住下来躺的度假酒店沙滩",
+   "为什么": "沙比三亚细；大片楼盘和旅居人群，12月是候鸟旺季",
+   "花费短": "价格还没查到",
+   "预订短": "元旦前后要提前订",
+   "花费": "未查到酒店实价",
+   "耗时": "2 到 3 晚",
+   "预订": "元旦前后要提前订（未查实价）",
+   "小心": "清水湾大片是度假楼盘和旅居人群（小红书上同期很多求租房、短租帖），12 月是「候鸟」旺季；莱佛士门前的大草坪是网红拍照点，非住客要从旁边小区绕沙滩过去。负面评价很少，可能因为来的人多是长住的，见待补。",
+   "正文": "清水湾是一段很长的白沙滩，沿岸是莱佛士、英迪格、希尔顿这类度假酒店和大片度假楼盘，沙子细、浪不大，适合住几晚，白天泳池、沙滩、酒店餐厅之间切换。离新村港（渔排、猴岛）和三亚海棠湾都不算远。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-44ac19cc7af018acdc6d.webp",
+    "https://antonailog.com/more/travel/media/p-9a060d29eb6f2250701b.webp",
+    "https://antonailog.com/more/travel/media/p-de13af2985262734efa6.webp"
+   ],
+   "地图": [
+    2
+   ],
+   "视频": [
+    "BV1Cw3KzvE41",
+    "BV18D4y1c7hj"
+   ],
+   "原话": [
+    {
+     "原话": "不要直接冲酒店大门，需要房卡！ ✅导航：瀚海银滩西北门 进小区👉下沙滩👉沿沙滩往右走5‑10分钟抵达草坪外侧",
+     "点赞": 422,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b094c6e000000002301133e"
+    },
+    {
+     "原话": "来清水湾的第5年 清水湾真是太美了！每天都感觉很治愈 22年到26年已经连续来了5年 每年都住在清水湾 建设的越来越好",
+     "点赞": 8,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1ccd56000000000a03f411"
+    },
+    {
+     "原话": "远处有个龙头岭，台阶坏了，但是可以爬上去，在乱石滩可以捞鱼",
+     "点赞": 7,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b193d1f0000000014023789"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "吃",
+   "名字": "新村港疍家渔排吃海鲜",
+   "副题": "",
+   "为什么": "别跟码头拉客上船，点之前问清按斤单价和加工费",
+   "花费短": "渔排餐厅海鲜：2026-12 …",
+   "预订短": "不用订",
+   "花费": "渔排餐厅海鲜：2026-12 有人看到芝麻鱼 198 元/斤、刺豚 238 元/斤，估算两人一顿 400 元以上；2026-11 有人被拉客上船，一条石斑一只墨鱼开价 932 元、争到 760 元（均为小红书）。渔排钓鱼 50 元坐一天（小红书 2026-12）。春节期间包船从 100 元涨到 300 元起，官方「缆车/渡船+呆呆岛+猴岛+疍家鱼排+午饭」套票每人近 400 元（头条游记 2024-02）；携程点评说渔排餐饮比岸边贵（2026-08）。",
+   "耗时": "半天",
+   "预订": "不用；旺季包船价当场谈，先问清价钱",
+   "小心": "最大的坑是码头和猴岛停车场的拉客：「免费渔船接送」上的是私人渔排餐厅，近一个月小红书连着有两篇被高价吓到的帖子。点之前问清按斤单价和加工费；旺季包船、观光车临时涨价；同一个 UP 主 2026-02 的环岛视频标题直接写「疍家渔排有点坑」。渔排在水上，喝酒后走动小心。",
+   "正文": "新村港是一片避风的潟湖，几百户疍家人（世代住在船上和水上的渔民）的渔排连成一个海上村子，方格子里养鱼，旁边搭着小屋。坐小船上渔排，在渔排上的海鲜餐厅挑活鱼活虾现做，清蒸、白灼、煮粥，也能看他们怎么养海鲜。镇上可以顺便吃一碗陵水酸粉（当地人说安马村的最正宗）。",
+   "图": [],
+   "地图": [
+    3
+   ],
+   "视频": [
+    "BV1Ev41187eQ",
+    "BV1CxZFBmEKY"
+   ],
+   "原话": [
+    {
+     "原话": "上面有开海鲜大拍档，还可以看养殖的巨型大海龟和其他海鲜，但是提醒喝酒的话上厕所要有人陪同哦，因为在海上面了",
+     "点赞": 159,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1Ev41187eQ"
+    },
+    {
+     "原话": "他说那停外面，跟他走，我们以为是工作人员，跟着他走了，停完车他领着我们到码头，指了一条船说就坐那个，我还以为是摆渡船，结果直接拉到一个餐厅上来了[捂脸R]秉着来都来了，看了菜点了菜，一条石斑鱼一只墨鱼，932[汗颜R]经我据理力争，付了760",
+     "点赞": 26,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b0d58e8000000002b0256cf"
+    },
+    {
+     "原话": "着实被价格惊到了，芝麻鱼198每斤，一鱼两吃：一条近2斤，刺豚238每斤，虾100多等等，看到海鲜价格，我和朋友初步算了下两人吃顿差不多要400+。",
+     "点赞": 8,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b156ebb000000000b005768"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "南湾猴岛和跨海缆车",
+   "副题": "",
+   "为什么": "重点是缆车俯瞰渔排；猴子会抢东西，别手拿食物",
+   "花费短": "门票含往返缆车/轮渡成人 15…",
+   "预订短": "不用订",
+   "花费": "门票含往返缆车/轮渡成人 154 元（大河票务网 2025-11）；两人约 310 元。",
+   "耗时": "半天",
+   "预订": "不用；节假日缆车排队长",
+   "小心": "名气大但可能不适合慢游：重点是缆车，岛上的动物表演被游客形容为小时候街上的「耍猴戏」，还有现场卖画；节假日缆车和接驳车都要排队，有私人观光车 150 元一趟拉客。不要手拿食物和塑料袋。",
+   "正文": "从新村坐一条 2 公里多的跨海缆车（全长 2138 米）飞过潟湖到猴岛，脚下就是密密麻麻的疍家渔排，这一段是很多人觉得最值的。岛上是放养的猕猴，不怕人，会抢东西；有一场耍猴式的动物表演。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-d351d519fc768496db5c.webp",
+    "https://antonailog.com/more/travel/media/p-a522c5ed6e251243b2b0.webp",
+    "https://antonailog.com/more/travel/media/p-c34cfb1a64f40e8fef5e.webp"
+   ],
+   "地图": [
+    4
+   ],
+   "视频": [
+    "BV1vg4y1V77u",
+    "BV13Y2kB9EM6"
+   ],
+   "原话": [
+    {
+     "原话": "猴子太多，不安全",
+     "点赞": 1,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV13Y2kB9EM6"
+    },
+    {
+     "原话": "猴岛缆车体验感很好，可以俯瞰海上渔排，猴子生动有趣。",
+     "点赞": 0,
+     "平台": "其他",
+     "链接": "https://gs.ctrip.com/html5/you/sight/1509/5712183.html"
+    },
+    {
+     "原话": "半个小时完了，看得很无聊，从猴岛出来又是排队等交通工具。缆车排队至少排一个多小时，放弃了。",
+     "点赞": 0,
+     "平台": "其他",
+     "链接": "https://www.toutiao.com/zixun/7501432907018438690/"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "清水湾一排度假酒店，沙细浪不大",
+    "弊": "清水湾大片度假楼盘，12月是候鸟旺季"
+   },
+   "吃": {
+    "等级": "",
+    "利": "渔排上挑活鱼活虾现做，镇上有陵水酸粉",
+    "弊": "渔排芝麻鱼198元/斤，两人一顿400+"
+   },
+   "风景": {
+    "等级": "",
+    "利": "分界洲好天气时水是透亮的蓝绿色",
+    "弊": "冬天潜水能见度不稳定，有人潜了个寂寞"
+   },
+   "人文": {
+    "等级": "",
+    "利": "疍家渔排是海上人家，三亚没有",
+    "弊": "渔排和猴岛商业化、宰客感被多次吐槽"
+   }
+  },
+  "介意": [
+   "码头、猴岛停车场拉客上私人渔排，开价932元",
+   "旺季包船临时涨价，节假日缆车排队长",
+   "分界洲不玩项目会觉得溢价高、景普通"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 25.6,
+   "lo": 20.8,
+   "sh": 9.3,
+   "hu": 77,
+   "wind": 25.8,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 25.2,
+   "lo": 20.1,
+   "sh": 8.7,
+   "hu": 77,
+   "wind": 24.9,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 25.4,
+   "lo": 20.0,
+   "sh": 9.6,
+   "hu": 76,
+   "wind": 23.8,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 25.8,
+   "lo": 20.1,
+   "sh": 10.0,
+   "hu": 74,
+   "wind": 24.0,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 24.8,
+   "lo": 19.7,
+   "sh": 9.6,
+   "hu": 73,
+   "wind": 23.6,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 25.0,
+   "lo": 19.6,
+   "sh": 9.9,
+   "hu": 71,
+   "wind": 23.7,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 25.3,
+   "lo": 19.5,
+   "sh": 9.9,
+   "hu": 72,
+   "wind": 23.5,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 24.9,
+   "lo": 19.1,
+   "sh": 10.0,
+   "hu": 71,
+   "wind": 24.8,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 24.7,
+   "lo": 18.8,
+   "sh": 9.1,
+   "hu": 73,
+   "wind": 21.9,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 25.5,
+   "lo": 19.5,
+   "sh": 9.0,
+   "hu": 76,
+   "wind": 22.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 25.4,
+   "lo": 20.0,
+   "sh": 8.4,
+   "hu": 78,
+   "wind": 22.0,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 25.2,
+   "lo": 20.1,
+   "sh": 9.0,
+   "hu": 77,
+   "wind": 23.7,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 25.4,
+   "lo": 20.1,
+   "sh": 9.6,
+   "hu": 79,
+   "wind": 22.7,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 24.8,
+   "lo": 19.8,
+   "sh": 9.3,
+   "hu": 77,
+   "wind": 24.5,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 24.8,
+   "lo": 19.6,
+   "sh": 7.7,
+   "hu": 77,
+   "wind": 24.2,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 24.6,
+   "lo": 19.0,
+   "sh": 8.9,
+   "hu": 77,
+   "wind": 24.9,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 23.7,
+   "lo": 18.0,
+   "sh": 8.8,
+   "hu": 73,
+   "wind": 25.9,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 23.9,
+   "lo": 17.9,
+   "sh": 9.9,
+   "hu": 71,
+   "wind": 25.7,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 23.6,
+   "lo": 17.9,
+   "sh": 9.1,
+   "hu": 73,
+   "wind": 22.7,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 23.5,
+   "lo": 18.1,
+   "sh": 9.1,
+   "hu": 75,
+   "wind": 24.5,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 23.6,
+   "lo": 18.2,
+   "sh": 8.0,
+   "hu": 74,
+   "wind": 22.2,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 23.7,
+   "lo": 18.5,
+   "sh": 8.1,
+   "hu": 75,
+   "wind": 23.7,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 24.0,
+   "lo": 19.0,
+   "sh": 8.4,
+   "hu": 76,
+   "wind": 21.4,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 24.2,
+   "lo": 19.3,
+   "sh": 7.7,
+   "hu": 75,
+   "wind": 21.4,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 24.4,
+   "lo": 19.0,
+   "sh": 8.5,
+   "hu": 75,
+   "wind": 21.6,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 24.8,
+   "lo": 19.2,
+   "sh": 7.6,
+   "hu": 78,
+   "wind": 23.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 24.0,
+   "lo": 19.0,
+   "sh": 8.8,
+   "hu": 75,
+   "wind": 25.8,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 24.0,
+   "lo": 18.6,
+   "sh": 8.7,
+   "hu": 74,
+   "wind": 26.5,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 23.7,
+   "lo": 18.7,
+   "sh": 8.5,
+   "hu": 75,
+   "wind": 25.9,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 23.9,
+   "lo": 17.8,
+   "sh": 8.7,
+   "hu": 74,
+   "wind": 25.5,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 23.1,
+   "lo": 17.5,
+   "sh": 9.2,
+   "hu": 72,
+   "wind": 25.5,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 23.1,
+   "lo": 17.8,
+   "sh": 8.2,
+   "hu": 73,
+   "wind": 24.6,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 23.4,
+   "lo": 18.4,
+   "sh": 8.3,
+   "hu": 75,
+   "wind": 24.1,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 24.0,
+   "lo": 18.1,
+   "sh": 9.0,
+   "hu": 74,
+   "wind": 25.0,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 24.5,
+   "lo": 18.8,
+   "sh": 9.3,
+   "hu": 77,
+   "wind": 23.6,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 25.2,
+   "lo": 19.2,
+   "sh": 9.0,
+   "hu": 78,
+   "wind": 22.7,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 25.3,
+   "lo": 19.2,
+   "sh": 8.6,
+   "hu": 77,
+   "wind": 22.7,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 24.8,
+   "lo": 19.2,
+   "sh": 8.6,
+   "hu": 78,
+   "wind": 21.3,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 24.5,
+   "lo": 18.2,
+   "sh": 9.5,
+   "hu": 77,
+   "wind": 22.9,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 23.7,
+   "lo": 18.1,
+   "sh": 8.3,
+   "hu": 76,
+   "wind": 22.9,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 23.5,
+   "lo": 18.2,
+   "sh": 9.1,
+   "hu": 76,
+   "wind": 21.6,
+   "rate": 40
+  }
+ ]
+}

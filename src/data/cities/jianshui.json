@@ -1,0 +1,1486 @@
+{
+ "key": "建水",
+ "prov": "云南·红河州（昆明高铁约 2 小时）",
+ "region": "云南",
+ "lead": "一座还住着几万本地人的明清老县城，古建筑底子好、烧豆腐和烧烤满街，比丽江真实；但古城里商铺多、收费点多，冲着「古香古色小镇」去的人容易失望。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "昆明换高铁",
+   "full": "昆明南站或昆明站有多班列车到建水，样本车程最快约 1 小时 54 分。前往元阳梯田还需换公路交通，山路较多，建议尽量留足白天的时间。"
+  },
+  {
+   "k": "建议",
+   "v": "2–3 天",
+   "full": "2–3 天。古城慢逛加吃一天、朱家花园/文庙半天、小火车团山半天；想再看周边（石屏、蒙自）或从这里进元阳，再加。不少去过的人说「住两天觉得不够」，也有人一天就想走，取决于对「生活化老县城」的兴趣。"
+  },
+  {
+   "k": "人和价格",
+   "v": "十二月非旺季，景点分开收费",
+   "full": "十二月不是旺季，元旦假期会热闹；去过的人说「我们是一月二十号去的，不是高峰期」体验很好（小红书评论 2026-03）。民宿整院两晚 1600 元的例子见小红书 2026-08 一篇踩雷帖；一般价格未查。"
+  },
+  {
+   "k": "要注意",
+   "v": "古城商铺多、能通车，不喜欢古城商业街的人可能觉得「乱」",
+   "full": "古城商铺多、能通车，不喜欢古城商业街的人可能觉得「乱」；景点分开收费，有人说「去哪里都是门票」；小摊宰客：朱家花园出口蓝莓60一斤，桥上15"
+  }
+ ],
+ "center": [
+  102.806378,
+  23.621030571428573
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-61fe7e2b09aaa819bb15.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-cea7be14ca308cec5d73.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-5890cc5eee03161c59bf.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-3fab2d786222fb5057ef.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-2f4aa0586183e4c45e13.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 133,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-2f4aa0586183e4c45e13.webp",
+  "https://antonailog.com/more/travel/media/p-4ddcb06928b6d051d130.webp",
+  "https://antonailog.com/more/travel/media/p-d3326fa77e0168c35669.webp",
+  "https://antonailog.com/more/travel/media/p-8f5b59f15549f5c7dc28.webp",
+  "https://antonailog.com/more/travel/media/p-0662f30cd1c2105c7475.webp",
+  "https://antonailog.com/more/travel/media/p-67b8ffd99d85dd510bc3.webp",
+  "https://antonailog.com/more/travel/media/p-2028a004efff4e2d0b05.webp",
+  "https://antonailog.com/more/travel/media/p-ab0373a56f649988fdd3.webp",
+  "https://antonailog.com/more/travel/media/p-78225d7553505c32ba8b.webp",
+  "https://antonailog.com/more/travel/media/p-a2011a044fe825ae0014.webp",
+  "https://antonailog.com/more/travel/media/p-ec578fb90ea3d92e7d10.webp",
+  "https://antonailog.com/more/travel/media/p-7dc9eba2c961f2563118.webp",
+  "https://antonailog.com/more/travel/media/p-2b12b9b5374f9cb24302.webp",
+  "https://antonailog.com/more/travel/media/p-69e6c37fb18f4fddb19d.webp",
+  "https://antonailog.com/more/travel/media/p-9e0ad88e30e15cd08f9d.webp",
+  "https://antonailog.com/more/travel/media/p-e4e5f9a08cd7e00d10d1.webp",
+  "https://antonailog.com/more/travel/media/p-cfc172029f85d0dea559.webp",
+  "https://antonailog.com/more/travel/media/p-0674bdd1b7cda971d66d.webp",
+  "https://antonailog.com/more/travel/media/p-9156f183cb40ec1ffd75.webp",
+  "https://antonailog.com/more/travel/media/p-26c4c51a3b646932e6f7.webp",
+  "https://antonailog.com/more/travel/media/p-a43f3352518ee9dbd348.webp",
+  "https://antonailog.com/more/travel/media/p-3b3f4a1a3b1535cb4fba.webp",
+  "https://antonailog.com/more/travel/media/p-6c30b8b1b1704899a96d.webp",
+  "https://antonailog.com/more/travel/media/p-0a29cc889b906c0f4838.webp",
+  "https://antonailog.com/more/travel/media/p-82548f845adc98118086.webp",
+  "https://antonailog.com/more/travel/media/p-7915a85509b45bc42ac3.webp",
+  "https://antonailog.com/more/travel/media/p-e8fb34dc355445a551ac.webp",
+  "https://antonailog.com/more/travel/media/p-d23f1baddcdc65b7bbe5.webp",
+  "https://antonailog.com/more/travel/media/p-2caff5b10b2f4464d677.webp",
+  "https://antonailog.com/more/travel/media/p-7a4feb9528d6ebaa5178.webp",
+  "https://antonailog.com/more/travel/media/p-9f1176217e1ebe6b108f.webp",
+  "https://antonailog.com/more/travel/media/p-e035c06461b65e715ad3.webp",
+  "https://antonailog.com/more/travel/media/p-fa4c26477480857118b0.webp",
+  "https://antonailog.com/more/travel/media/p-59be5bd75450c7330cb0.webp",
+  "https://antonailog.com/more/travel/media/p-77f18e6f75978072b46c.webp",
+  "https://antonailog.com/more/travel/media/p-4a70a9e3775aa7fa0b75.webp",
+  "https://antonailog.com/more/travel/media/p-0ea0ad9e78a6622e99a3.webp",
+  "https://antonailog.com/more/travel/media/p-fd3c0462218ddd3fb0c0.webp",
+  "https://antonailog.com/more/travel/media/p-3941e930d1dbab7910aa.webp",
+  "https://antonailog.com/more/travel/media/p-f6d0d3916eef74514c00.webp",
+  "https://antonailog.com/more/travel/media/p-83a562fd4c242a101680.webp",
+  "https://antonailog.com/more/travel/media/p-b653f75a3c6534d31a66.webp",
+  "https://antonailog.com/more/travel/media/p-396deba93d64760b7b42.webp",
+  "https://antonailog.com/more/travel/media/p-9b081a1c874a584dd403.webp",
+  "https://antonailog.com/more/travel/media/p-a16c16575e35505d9d5a.webp",
+  "https://antonailog.com/more/travel/media/p-e31ae964dfa8f0423181.webp",
+  "https://antonailog.com/more/travel/media/p-d1f20b4c2847eb379cce.webp",
+  "https://antonailog.com/more/travel/media/p-9aa47c3a5095cb29a7f8.webp",
+  "https://antonailog.com/more/travel/media/p-8120d667018a06831833.webp",
+  "https://antonailog.com/more/travel/media/p-5e029e85fcaacb00bad6.webp",
+  "https://antonailog.com/more/travel/media/p-22a8cc1c31ee5ba89bed.webp",
+  "https://antonailog.com/more/travel/media/p-7d26152a9dc5249246ba.webp",
+  "https://antonailog.com/more/travel/media/p-f6a22717c3796420bf52.webp",
+  "https://antonailog.com/more/travel/media/p-0e3377fe6292a47be386.webp",
+  "https://antonailog.com/more/travel/media/p-f4b7cc7ff2709e4a04cc.webp",
+  "https://antonailog.com/more/travel/media/p-b43e77a3cc48e8de9bf2.webp",
+  "https://antonailog.com/more/travel/media/p-bf1bbf9952e50d19cbe8.webp",
+  "https://antonailog.com/more/travel/media/p-3fab2d786222fb5057ef.webp",
+  "https://antonailog.com/more/travel/media/p-ef99c3eff43476715f2f.webp",
+  "https://antonailog.com/more/travel/media/p-ffb28c3453d9215a2f67.webp",
+  "https://antonailog.com/more/travel/media/p-2aeb94fa268f46f7c207.webp",
+  "https://antonailog.com/more/travel/media/p-b01044fad05902e6e91a.webp",
+  "https://antonailog.com/more/travel/media/p-2643f6b62c92184efcad.webp",
+  "https://antonailog.com/more/travel/media/p-204b990172adcad8e009.webp",
+  "https://antonailog.com/more/travel/media/p-e79854c9dd252251545d.webp",
+  "https://antonailog.com/more/travel/media/p-1f1b805590dd33fef97b.webp",
+  "https://antonailog.com/more/travel/media/p-cbadd6df1872444147e7.webp",
+  "https://antonailog.com/more/travel/media/p-756b969c418caaa6b655.webp",
+  "https://antonailog.com/more/travel/media/p-c11d043134bde9cbccc6.webp",
+  "https://antonailog.com/more/travel/media/p-a9a9a055b1fcc2cbbdfc.webp",
+  "https://antonailog.com/more/travel/media/p-ffc86cd11e04b4fab7ba.webp",
+  "https://antonailog.com/more/travel/media/p-2432fd7fea4aee6ad23a.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "建水古城",
+   "what": "明清老城，朝阳楼是城门",
+   "loc": [
+    102.825002,
+    23.613899
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-61fe7e2b09aaa819bb15.webp",
+    "https://antonailog.com/more/travel/media/p-4b515d1ddce4c9c42715.webp",
+    "https://antonailog.com/more/travel/media/p-95340d8097930656f0f3.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "朱家花园",
+   "what": "清末富商宅院群",
+   "loc": [
+    102.826959,
+    23.615863
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-cea7be14ca308cec5d73.webp",
+    "https://antonailog.com/more/travel/media/p-981ea166e0eecf47c70d.webp",
+    "https://antonailog.com/more/travel/media/p-ce43974636fb094df485.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "建水文庙",
+   "what": "规模很大的孔庙",
+   "loc": [
+    102.822392,
+    23.614415
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-9a37b3789e6f5de92f7a.webp",
+    "https://antonailog.com/more/travel/media/p-9227111deb74ce2c7239.webp",
+    "https://antonailog.com/more/travel/media/p-229c647413507a6c0ff0.webp"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "建水小火车临安站",
+   "what": "米轨观光小火车起点",
+   "loc": [
+    102.831535,
+    23.622402
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-9a92afdf433969a53e2b.webp",
+    "https://antonailog.com/more/travel/media/p-e0f05a3b71f152542718.webp",
+    "https://antonailog.com/more/travel/media/p-f2c1019b45633e02222e.webp"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "团山民居",
+   "what": "小火车终点的老村落",
+   "loc": [
+    102.739972,
+    23.64325
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-1f2004d468a7ac17d76c.webp",
+    "https://antonailog.com/more/travel/media/p-1917e58ab3a02dc0386d.webp",
+    "https://antonailog.com/more/travel/media/p-042fdf47f969066f8705.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "双龙桥",
+   "what": "十七孔古桥",
+   "loc": [
+    102.794276,
+    23.605719
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-5890cc5eee03161c59bf.webp",
+    "https://antonailog.com/more/travel/media/p-abcc86dbde40ee897b4a.webp",
+    "https://antonailog.com/more/travel/media/p-e4b8500c9fe529c68548.webp"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "碗窑村",
+   "what": "紫陶作坊集中的村子",
+   "loc": [
+    102.80451,
+    23.631666
+   ],
+   "photos": []
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "文庙是很大不错，但实际泮池占了大部分，单买门票也是全国最贵文庙，没有之一。朱家花园不说了，性价比不高。学政考棚是个博物馆，府衙是现代重建，只有朝阳楼最值得。",
+   "问": null,
+   "点赞": 294,
+   "平台": "小红书",
+   "帖子": "避雷建水古城",
+   "链接": "https://www.xiaohongshu.com/explore/698ac92a000000000c034785",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我相信建水是真的在想好好搞文旅，紫陶街晚上就还行，吃喝不错",
+   "问": null,
+   "点赞": 294,
+   "平台": "小红书",
+   "帖子": "避雷建水古城",
+   "链接": "https://www.xiaohongshu.com/explore/698ac92a000000000c034785",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "建水古城从来不是只为游客打造的纯网红景区，从古至今，这里都是建水人的中心。",
+   "问": null,
+   "点赞": 271,
+   "平台": "小红书",
+   "帖子": "关于避雷建水古城",
+   "链接": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "真心想说：建水没有过度滤镜，也没有网红流水线的惊艳景致。 它只是一座慢悠悠、充满生活气息的小县城。 不必带着过高的网红期待奔赴而来，放平心态。",
+   "问": null,
+   "点赞": 271,
+   "平台": "小红书",
+   "帖子": "小红书·柠檬小卷粉",
+   "链接": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "古城开往团山民居的小火车是固定班次旅游专线，并非滚动发车。沿途田园风光可按需选择乘坐。 终点站团山民居单独收费，不想进入古村可以不购票，全程自由选择。",
+   "问": null,
+   "点赞": 271,
+   "平台": "小红书",
+   "帖子": "小红书·柠檬小卷粉（本地人）",
+   "链接": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "大家吐槽的建水烧烤不好吃、口味怪异，其实不过是一方水土养一方口味。你们吃不惯的牛肉串、烤豆腐，是我们从小到大百吃不厌的家乡味道。",
+   "问": null,
+   "点赞": 271,
+   "平台": "小红书",
+   "帖子": "小红书·柠檬小卷粉（本地人）",
+   "链接": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "9月26号在建水碗窑村这家陶艺馆做陶艺，说好的10月10号前烧好发货，结果一直撒谎，没烧，以为我会忘记，就会不了了之",
+   "问": null,
+   "点赞": 21,
+   "平台": "小红书",
+   "帖子": "避雷建水这家陶艺馆，我不会放弃维权的‼️",
+   "链接": "https://www.xiaohongshu.com/explore/6ae099950000000027015121",
+   "时间": "2026-10",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "建水古城里的烧烤避雷，又贵又咸，菜品还不新鲜，垃圾！拉完了",
+   "问": null,
+   "点赞": 11,
+   "平台": "小红书",
+   "帖子": "建水烧烤拉完了！避雷！",
+   "链接": "https://www.xiaohongshu.com/explore/6a1ed472000000003601c3da",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "从建水古城西城门进去的右边这家小吃店，请避雷一下，吃豆腐没吃太多蘸水要收钱",
+   "问": null,
+   "点赞": 11,
+   "平台": "小红书",
+   "帖子": "避雷避雷避雷",
+   "链接": "https://www.xiaohongshu.com/explore/69a7daeb000000001a030c01",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "吃的少？一看就是不会找，建水好吃的都在巷子里[doge]",
+   "问": null,
+   "点赞": 8,
+   "平台": "B站",
+   "帖子": "建水VLOG 古朴的边陲古城",
+   "链接": "https://www.bilibili.com/video/BV1vh4y1F7ET",
+   "时间": "2023-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "避坑！！！建水古城陶瓷手工 做出来成品太垃圾了，娃期待了15天的成品，收到货真的太失望。",
+   "问": null,
+   "点赞": 2,
+   "平台": "小红书",
+   "帖子": "小红书笔记",
+   "链接": "https://www.xiaohongshu.com/explore/6a8c1332000000003703d00c",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "刚离开建水到了抚仙湖。说实话，还是觉得建水更好。要景色有景色，要人文有人文。我只住了两天，觉得不够。",
+   "问": null,
+   "点赞": 1,
+   "平台": "小红书",
+   "帖子": "建水“古”城｜不会再来了！",
+   "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "在朱家花园认真读了介绍，看到朱家作为滇南富庶之家为个碧石铁路建设也有出钱，后来去了蒙自真正看到这条铁路的时候这种微妙的call back 不失为旅行中的小惊喜。",
+   "问": null,
+   "点赞": 1,
+   "平台": "小红书",
+   "帖子": "小红书评论（同上，过年去的）",
+   "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我们是一月二十号去的，不是高峰期，对建水映像极其好，景区紧凑没有购物销售，古城便捷安静，民宿服务超级好，真的啥啥都好，都还想着下次还要去",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "小红书评论（同上）",
+   "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "昨晚开电动车在古城转了一圈，感觉好极了。比白天好太多，没有了乌烟瘴气的各种烟味，只有生活的气息搭配着精美的古建筑。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "小红书评论（同上）",
+   "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "一个到处是小商品摆摊的城市，真的是把古城这两个字玷污了。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "建水“古”城｜不会再来了！",
+   "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "是不是我对它的期待太高了，所以来了以后才会觉得失望。 古城商业化特别严重，走在这里跟其他大部分地区的古城没啥区别，全是店",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "好商业化的一座古城",
+   "链接": "https://www.xiaohongshu.com/explore/6ac4735100000000140028f6",
+   "时间": "2026-10",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "第一点：交通极差，周末的下午容易打不到车，自驾又太堵。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "避雷建水古城",
+   "链接": "https://www.xiaohongshu.com/explore/698ac92a000000000c034785",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "建水和很多古城不一样，它不是那种一眼惊艳的地方，而是越待越舒服的地方。 它比丽江安静、比大理更有本土烟火。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·小草漫游（回答「你去过哪些县级小城市，让你有流连忘返的感觉？」，208 赞）",
+   "链接": "https://www.zhihu.com/question/1887150956870866119/answer/2053204580331172322",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "总结一下，谁说的建水好玩，旅居圣地，这物价这消费，先摸摸你兜里还有钱没？钱花了其实无所谓，主要是坑的你不要不要的。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·榻榻米（12 月 23 日去，回答「云南建水是一个怎么样的地方？」，172 赞）",
+   "链接": "https://www.zhihu.com/question/291858573/answer/3338489105",
+   "时间": "2023-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "昨天刚从古城出来  对这边慢节奏还是很满意的。尤其是朱家花园 我彻底溜达了半天 。带了小零食 享受微风享受慢节奏生活[笑哭R]",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "建水“古”城｜不会再来了！",
+   "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9",
+   "时间": "2026-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "赞一个，现在正在建水，我本以为是根古香古色的小镇，没想到……去哪里都是门票，太坑",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "建水“古”城｜不会再来了！",
+   "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "游完朱家花园以后不由的想了想看过的西湖，南京随园，苏州留园，这里还是值得一看的，35算花的值。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·榻榻米（12 月去）",
+   "链接": "https://www.zhihu.com/question/291858573/answer/3338489105",
+   "时间": "2023-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "又顺道去临安府衙，文庙逛了一圈，说古不古，似是而非，没错就是坑你来了，临安府衙35元，文庙30元",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·榻榻米",
+   "链接": "https://www.zhihu.com/question/291858573/answer/3338489105",
+   "时间": "2023-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "团山民居就是把腿走断，每个宅子大同小异",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿点评·携程网友（建水小火车页）",
+   "链接": "https://touch.travel.qunar.com/poi/9140074",
+   "时间": "2020-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "经常就是进到一个所谓的景点，进去看见的是破败的屋子，然后一脸问号的出来。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿点评·饭团（建水小火车页，建议请讲解）",
+   "链接": "https://touch.travel.qunar.com/poi/9140074",
+   "时间": "2020-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "要拍照人太多只要记住：别人下车你不下在车上拍，别人去车头你去车尾拍",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿点评·携程网友",
+   "链接": "https://touch.travel.qunar.com/poi/9140074",
+   "时间": "2018-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "建水古城个人感觉还是可以的。朱家花园得细细品。那个城楼倒是真的很一般。双龙桥，见人见智吧。园山村值得一去。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "建水“古”城｜不会再来了！",
+   "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "小火车的坑建议不要踩，上去像是春运火车，大爷大妈一车满满的，座位也不舒服比较挤，周边沿路风景让我哭了，没有乡下随便哪个路边风景好。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·榻榻米（12 月 23 日坐的）",
+   "链接": "https://www.zhihu.com/question/291858573/answer/3338489105",
+   "时间": "2023-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "晚上5:50做小火车回古城，被冻得瑟瑟发抖，说好的暖和呢？",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·榻榻米",
+   "链接": "https://www.zhihu.com/question/291858573/answer/3338489105",
+   "时间": "2023-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "一定要做一次建水小火车！！！百年米轨小火车穿行在农田，是这里独一份的体验~还可以体验双龙桥的日落的温柔。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·小草漫游",
+   "链接": "https://www.zhihu.com/question/1887150956870866119/answer/2053204580331172322",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "五一来建水，人多可以避开这几家（推荐多了，人太多），有的店在新区，又好停车又好吃，没必要去挤。",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "云南建水保姆级美食攻略",
+   "链接": "https://www.bilibili.com/video/BV13p5eziEaa",
+   "时间": "无日期（视频 2025-04 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "这家真不行，冲着名气去的，很失望。草芽肉眼可见的不新鲜，鱼肉蒸过头，是散的，汽锅鸡68一份，勉强算能吃吧",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "建水避雷饭店",
+   "链接": "https://www.xiaohongshu.com/explore/6a740fd1000000002203183a",
+   "时间": "2026-08",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7717999307655286056",
+   "title": "寒假超适合两个人散心的4个低消费宝藏小城 这期视频小旭结合自己这两年的旅行经历，挑选这4个非常小众的宝藏地！覆盖雪山，古镇，海景！真的超适合冬天和朋友或者对象一起去散心放松～",
+   "likes": 35733,
+   "saves": 31330,
+   "cover": "https://antonailog.com/more/travel/media/p-f7ec3ad9a16b94dcc8d5.webp",
+   "by": "看世界的刘小旭",
+   "href": "https://www.douyin.com/video/7717999307655286056",
+   "dur": 216
+  },
+  {
+   "kind": "抖音",
+   "id": "7677625480765263140",
+   "title": "花上一天时间逛吃这座城～红河州建水！ 吃到神级牛肉！草芽米线～汽锅鸡～建水烧烤！一吃一个不吱声～",
+   "likes": 20805,
+   "saves": 7636,
+   "cover": "https://antonailog.com/more/travel/media/p-aea1aad290db55915ee7.webp",
+   "by": "迟子咕噜噜",
+   "href": "https://www.douyin.com/video/7677625480765263140",
+   "dur": 441
+  },
+  {
+   "kind": "抖音",
+   "id": "7713471930736659738",
+   "title": "建水一座吃了还想再来的城市 整理了一些本地人的私藏小店 欢迎本地土著补充 我还会再来的！！！",
+   "likes": 17195,
+   "saves": 11988,
+   "cover": "https://antonailog.com/more/travel/media/p-d9c0c46662251df2ddaf.webp",
+   "by": "大利又在吃",
+   "href": "https://www.douyin.com/video/7713471930736659738",
+   "dur": 143
+  },
+  {
+   "kind": "抖音",
+   "id": "7715944785375180707",
+   "title": "红河建水，贝山陶庄： 泥土遇火，岁月成墙，贝山陶庄，用废弃陶罐，耗时十余年，酿成山野里的诗意城堡",
+   "likes": 6417,
+   "saves": 1333,
+   "cover": "https://antonailog.com/more/travel/media/p-014a8cbbdc04f27c6a2a.webp",
+   "by": "随风短视",
+   "href": "https://www.douyin.com/video/7715944785375180707",
+   "dur": 51
+  },
+  {
+   "kind": "抖音",
+   "id": "7659686071961193737",
+   "title": "不用飞海南，不用去加州，在建水就能邂逅沙滩椰琳与整片温柔湖蓝",
+   "likes": 5768,
+   "saves": 1674,
+   "cover": "https://antonailog.com/more/travel/media/p-bdb28e65c39c5b24e0b0.webp",
+   "by": "高熠博",
+   "href": "https://www.douyin.com/video/7659686071961193737",
+   "dur": 37
+  },
+  {
+   "kind": "抖音",
+   "id": "7660460301389502706",
+   "title": "踏遍中国古桥，唯有建水双龙桥日落最动人，你们觉得值不值得专程来？",
+   "likes": 4901,
+   "saves": 460,
+   "cover": "https://antonailog.com/more/travel/media/p-f2271fa9892b2ba90b17.webp",
+   "by": "张君凝",
+   "href": "https://www.douyin.com/video/7660460301389502706",
+   "dur": 14
+  },
+  {
+   "kind": "抖音",
+   "id": "7666740653380394467",
+   "title": "建水热门景点避坑攻略！",
+   "likes": 4690,
+   "saves": 4147,
+   "cover": "https://antonailog.com/more/travel/media/p-a99d74e393ca520881ec.webp",
+   "by": "悦驻旅居",
+   "href": "https://www.douyin.com/video/7666740653380394467",
+   "dur": 80
+  },
+  {
+   "kind": "抖音",
+   "id": "7718652128101106418",
+   "title": "早来5天，肯定不舍得走。建水冬天20-25度，小吃丰富：草芽米线、烧豆腐、凉卷粉、泡鸡脚、木瓜水、炸乳扇、米浆粑粑，还有汽锅鸡。今天大餐：半只小麻鸭+薄荷排骨+茄子素菜，不到80元。打卡十七孔桥、韩家菜场，偶遇窄轨观光小火车。停车41分钟5毛（景区收费另算），打到4元的车。带金毛选宠物友好酒店，旅居不包吃更自由",
+   "likes": 42,
+   "saves": 5,
+   "cover": "https://antonailog.com/more/travel/media/p-e548cfdc258959946c31.webp",
+   "by": "拾梅",
+   "href": "https://www.douyin.com/video/7718652128101106418",
+   "dur": 103
+  },
+  {
+   "kind": "B站",
+   "id": "BV13p5eziEaa",
+   "title": "云南建水保姆级美食攻略，难怪云南人要把建水藏起来 真的太好吃了",
+   "plays": 81680,
+   "at": "2025-04",
+   "see": "5 分钟看清烧豆腐、烧烤、早点都长什么样",
+   "cover": "https://antonailog.com/more/travel/media/p-06491f38ac54c01398a4.webp",
+   "href": "https://www.bilibili.com/video/BV13p5eziEaa"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1LA4m1V7GY",
+   "title": "云南建水逛滇南首富家宅朱家花园，三次被抄家，豪华程度令人震惊",
+   "plays": 34838,
+   "at": "2024-02",
+   "see": "12 分钟走一遍院落，讲朱家的来历",
+   "cover": "https://antonailog.com/more/travel/media/p-d8587e75992b782b17de.webp",
+   "href": "https://www.bilibili.com/video/BV1LA4m1V7GY"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1yxM1zrEhr",
+   "title": "建水最全攻略 掏心掏肺 超详细 无广纯干货",
+   "plays": 30283,
+   "at": "2025-06",
+   "see": "14 分钟把古城、团山、小火车、吃都过一遍",
+   "cover": "https://antonailog.com/more/travel/media/p-e5fce2f121e795fdedd6.webp",
+   "href": "https://www.bilibili.com/video/BV1yxM1zrEhr"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1EL411u7pn",
+   "title": "中国最小最美的火车你坐过了吗？｜云南建水",
+   "plays": 26190,
+   "at": "2021-11",
+   "see": "小火车车厢、沿途田园和停靠的小站",
+   "cover": "https://antonailog.com/more/travel/media/p-f10986341c0111aea5c8.webp",
+   "href": "https://www.bilibili.com/video/BV1EL411u7pn"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1vh4y1F7ET",
+   "title": "建水VLOG 古朴的边陲古城🏮附一日游攻略！",
+   "plays": 8538,
+   "at": "2023-08",
+   "see": "古城、文庙、朝阳楼的实拍",
+   "cover": "https://antonailog.com/more/travel/media/p-bc01f0089c20d13197c6.webp",
+   "href": "https://www.bilibili.com/video/BV1vh4y1F7ET"
+  },
+  {
+   "kind": "B站",
+   "id": "BV16o4y1s727",
+   "title": "建水百年小火车 最浪漫还是最踩雷？",
+   "plays": 3899,
+   "at": "2023-03",
+   "see": "值不值的正反两面",
+   "cover": "https://antonailog.com/more/travel/media/p-ad1ae91ad23a5ecaa6ed.webp",
+   "href": "https://www.bilibili.com/video/BV16o4y1s727"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "避雷建水古城",
+   "likes": 294,
+   "href": "https://www.xiaohongshu.com/explore/698ac92a000000000c034785"
+  },
+  {
+   "title": "关于避雷建水古城",
+   "likes": 271,
+   "href": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180"
+  },
+  {
+   "title": "建水“古”城｜不会再来了！",
+   "likes": 143,
+   "href": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9"
+  },
+  {
+   "title": "很不愉快的一次经历！！",
+   "likes": 76,
+   "href": "https://www.xiaohongshu.com/explore/6a7ff9e0000000002500cc13"
+  },
+  {
+   "title": "建水避雷饭店",
+   "likes": 31,
+   "href": "https://www.xiaohongshu.com/explore/6a740fd1000000002203183a"
+  },
+  {
+   "title": "国庆来建水，三条避坑忠告",
+   "likes": 27,
+   "href": "https://www.xiaohongshu.com/explore/6abb536d000000001c02d2f5"
+  },
+  {
+   "title": "好商业化的一座古城",
+   "likes": 23,
+   "href": "https://www.xiaohongshu.com/explore/6ac4735100000000140028f6"
+  },
+  {
+   "title": "避雷建水这家陶艺馆，我不会放弃维权的‼️",
+   "likes": 21,
+   "href": "https://www.xiaohongshu.com/explore/6ae099950000000027015121"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "逛",
+   "名字": "在古城里慢慢逛",
+   "副题": "朝阳楼、老街巷、夜里的紫陶街",
+   "为什么": "活着的县城不是布景古镇；白天车多烟多，晚上更好逛",
+   "花费短": "进古城免费",
+   "预订短": "不用订",
+   "花费": "进古城免费；朝阳楼登楼、文庙、朱家花园、学政考棚、临安府署分别收费（价格见下一项，单项未全查到）。",
+   "耗时": "一到两天",
+   "预订": "不用",
+   "小心": "古城内可以通车，白天电动车、汽车和烧烤烟混在一起，晚上反而更好逛（见反馈）。古城周边掉头车道绕，有人一天走错四五次。小摊有宰客的：朱家花园出口蓝莓卖 60 一斤，桥上别人卖 15（小红书 2026-10 避坑帖）。和丽江比：建筑是真老的，但街面商业气也重，对「破」的容忍度要看个人。",
+   "正文": "建水古城不是围起来的景区，城里住着本地人，街上有卖菜、卖电器的，也有网红咖啡店。城门朝阳楼是标志，晚上紫陶街和古城夜里最舒服：灯亮了，车少了，烧烤摊冒烟。它是「活着的县城」，不是「布景古镇」，所以评价两极。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-61fe7e2b09aaa819bb15.webp",
+    "https://antonailog.com/more/travel/media/p-4b515d1ddce4c9c42715.webp",
+    "https://antonailog.com/more/travel/media/p-95340d8097930656f0f3.webp"
+   ],
+   "地图": [
+    1
+   ],
+   "视频": [
+    "BV1vh4y1F7ET",
+    "BV1yxM1zrEhr"
+   ],
+   "原话": [
+    {
+     "原话": "建水古城从来不是只为游客打造的纯网红景区，从古至今，这里都是建水人的中心。",
+     "点赞": 271,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180"
+    },
+    {
+     "原话": "真心想说：建水没有过度滤镜，也没有网红流水线的惊艳景致。 它只是一座慢悠悠、充满生活气息的小县城。 不必带着过高的网红期待奔赴而来，放平心态。",
+     "点赞": 271,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180"
+    },
+    {
+     "原话": "刚离开建水到了抚仙湖。说实话，还是觉得建水更好。要景色有景色，要人文有人文。我只住了两天，觉得不够。",
+     "点赞": 1,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "朱家花园和文庙",
+   "副题": "滇南大户人家的宅院、全国第二大的文庙",
+   "为什么": "收费点多、很多地方禁拍；不请讲解看不出门道",
+   "花费短": "2023 年 12 月有人记下…",
+   "预订短": "不用订",
+   "花费": "2023 年 12 月有人记下的单价：朱家花园 35 元、临安府署 35 元、文庙 30 元、朝阳楼登楼 15 元（知乎·榻榻米 2023-12）；2026 年价格未核实，待补。",
+   "耗时": "各一两个小时到半天",
+   "预订": "不用",
+   "小心": "收费点多，有人觉得「去哪里都是门票」。古建里很多地方禁止拍照（小红书 2026-02）。去过的人建议请讲解，不然看不出门道（小红书评论 2026-03 带孩子自驾的家庭「参观的古建筑景点我都选择请导游讲解」）。",
+   "正文": "朱家花园是清末建水富商朱家的宅院群，几十个天井院落套在一起，木雕、彩绘、戏台都在，适合带点零食慢慢走半天。文庙规模很大，泮池（大水池）占了大半，牌坊、大成殿的木雕是看点。两处都收费，有人觉得贵、不值，有人在里面待了半天。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-cea7be14ca308cec5d73.webp",
+    "https://antonailog.com/more/travel/media/p-981ea166e0eecf47c70d.webp",
+    "https://antonailog.com/more/travel/media/p-ce43974636fb094df485.webp",
+    "https://antonailog.com/more/travel/media/p-9a37b3789e6f5de92f7a.webp",
+    "https://antonailog.com/more/travel/media/p-9227111deb74ce2c7239.webp",
+    "https://antonailog.com/more/travel/media/p-229c647413507a6c0ff0.webp"
+   ],
+   "地图": [
+    2,
+    3
+   ],
+   "视频": [
+    "BV1LA4m1V7GY"
+   ],
+   "原话": [
+    {
+     "原话": "文庙是很大不错，但实际泮池占了大部分，单买门票也是全国最贵文庙，没有之一。朱家花园不说了，性价比不高。学政考棚是个博物馆，府衙是现代重建，只有朝阳楼最值得。",
+     "点赞": 294,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/698ac92a000000000c034785"
+    },
+    {
+     "原话": "在朱家花园认真读了介绍，看到朱家作为滇南富庶之家为个碧石铁路建设也有出钱，后来去了蒙自真正看到这条铁路的时候这种微妙的call back 不失为旅行中的小惊喜。",
+     "点赞": 1,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9"
+    },
+    {
+     "原话": "昨天刚从古城出来  对这边慢节奏还是很满意的。尤其是朱家花园 我彻底溜达了半天 。带了小零食 享受微风享受慢节奏生活[笑哭R]",
+     "点赞": 0,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69947f13000000001a02a6e9"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "玩",
+   "名字": "坐米轨小火车去团山村",
+   "副题": "",
+   "为什么": "固定班次、单程近两小时；十二月傍晚回程车上冷",
+   "花费短": "往返硬座约 100 元/人、软…",
+   "预订短": "旺季要提前在「…",
+   "花费": "往返硬座约 100 元/人、软座约 120 元/人（去哪儿页面显示 120 元起，2026-12-15 读取；携程攻略 2025-01 写硬座 100、软座 120）；团山村另收门票（2020 年点评写 50 元，现价未核实）。两人约 200–340 元。 2023 年 12 月有人写小火车 100 元、团山 35 元（知乎·榻榻米）。",
+   "耗时": "半天（09:00 或 14:30 发车）",
+   "预订": "旺季要提前在「建水小火车」公众号买；十二月非节假日一般不紧张（未核实）",
+   "小心": "固定班次，错过就没了；班次和回程时间各来源说法不一，要以官方号为准。小火车反馈多是 2018–2020 年的老点评，近一年的原话没找到。团山村有人觉得空、破、大同小异，不请讲解容易看不懂。 十二月傍晚回程车上冷（2023-12 原话「被冻得瑟瑟发抖」）；中途双龙桥、乡会桥只停约 15 分钟，有人建议直接打车去这两座桥。",
+   "正文": "百年前的窄轨（米轨）铁路改成的观光小火车，从古城的临安站出发，慢慢开过双龙桥（十七孔桥）、乡会桥，到团山村，全程约 13 公里、单程近两小时，中途停站下车拍照。团山是保存完整的老村子，张家花园在里面。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-9a92afdf433969a53e2b.webp",
+    "https://antonailog.com/more/travel/media/p-e0f05a3b71f152542718.webp",
+    "https://antonailog.com/more/travel/media/p-f2c1019b45633e02222e.webp",
+    "https://antonailog.com/more/travel/media/p-1f2004d468a7ac17d76c.webp",
+    "https://antonailog.com/more/travel/media/p-1917e58ab3a02dc0386d.webp",
+    "https://antonailog.com/more/travel/media/p-042fdf47f969066f8705.webp"
+   ],
+   "地图": [
+    4,
+    5,
+    6
+   ],
+   "视频": [
+    "BV1EL411u7pn",
+    "BV16o4y1s727"
+   ],
+   "原话": [
+    {
+     "原话": "古城开往团山民居的小火车是固定班次旅游专线，并非滚动发车。沿途田园风光可按需选择乘坐。 终点站团山民居单独收费，不想进入古村可以不购票，全程自由选择。",
+     "点赞": 271,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180"
+    },
+    {
+     "原话": "团山民居就是把腿走断，每个宅子大同小异",
+     "点赞": 0,
+     "平台": "其他",
+     "链接": "https://touch.travel.qunar.com/poi/9140074"
+    },
+    {
+     "原话": "经常就是进到一个所谓的景点，进去看见的是破败的屋子，然后一脸问号的出来。",
+     "点赞": 0,
+     "平台": "其他",
+     "链接": "https://touch.travel.qunar.com/poi/9140074"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "玩",
+   "名字": "逛紫陶街、碗窑村做一个陶",
+   "副题": "",
+   "为什么": "做陶要等烧制寄回，拖延和成品不满意的投诉不少",
+   "花费短": "价格还没查到",
+   "预订短": "做陶建议提前约",
+   "花费": "做陶体验价格未查到，待补",
+   "耗时": "半天",
+   "预订": "做陶建议提前约（未核实）",
+   "小心": "做陶要等烧制、寄回，拖延和成品不满意的投诉不少；挑店前先看近期评价。正面的做陶原话没找到。",
+   "正文": "建水紫陶是中国四大名陶之一，特点是先刻花再填泥、烧完打磨出镜面光泽。古城外的紫陶街和碗窑村是作坊集中地，能看师傅拉坯刻花，也能自己做一件、等烧好寄回家。紫陶街晚上有吃有喝。",
+   "图": [],
+   "地图": [
+    7
+   ],
+   "视频": [],
+   "原话": [
+    {
+     "原话": "我相信建水是真的在想好好搞文旅，紫陶街晚上就还行，吃喝不错",
+     "点赞": 294,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/698ac92a000000000c034785"
+    },
+    {
+     "原话": "9月26号在建水碗窑村这家陶艺馆做陶艺，说好的10月10号前烧好发货，结果一直撒谎，没烧，以为我会忘记，就会不了了之",
+     "点赞": 21,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6ae099950000000027015121"
+    },
+    {
+     "原话": "避坑！！！建水古城陶瓷手工 做出来成品太垃圾了，娃期待了15天的成品，收到货真的太失望。",
+     "点赞": 2,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a8c1332000000003703d00c"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "吃",
+   "名字": "吃烧豆腐、建水烧烤、汽锅鸡",
+   "副题": "",
+   "为什么": "主街网红店踩雷多；去巷子里、新区的店或问房东",
+   "花费短": "烧豆腐几毛到一块钱一个",
+   "预订短": "不用订",
+   "花费": "烧豆腐几毛到一块钱一个（未核实）；汽锅鸡一份 68 元（小红书 2026-08 避雷帖）。",
+   "耗时": "随时，烧烤在晚上",
+   "预订": "不用，节假日网红店要排队",
+   "小心": "古城主街、网红榜单上的店踩雷帖最多（不新鲜、太咸、蘸水另收钱）；本地人和 B 站评论都建议去巷子里或新区的店，或问房东。建水烧烤口味重、偏咸，不是人人都吃得惯。",
+   "正文": "建水的灵魂是烧豆腐：小方块臭豆腐放在炭火铁网上烤到鼓起来，蘸干辣椒面或蘸水吃，老板按你吃掉的个数用玉米粒计数。晚上是建水烧烤：牛肉串、包浆豆腐、各种蔬菜一起上炭火。汽锅鸡用的就是建水本地产的紫陶汽锅，草芽（一种水生植物的嫩芽）是本地特产，常做成草芽米线。好吃的多在巷子里和本地人去的店，古城主街的网红店踩雷帖多。",
+   "图": [],
+   "地图": [],
+   "视频": [
+    "BV13p5eziEaa"
+   ],
+   "原话": [
+    {
+     "原话": "大家吐槽的建水烧烤不好吃、口味怪异，其实不过是一方水土养一方口味。你们吃不惯的牛肉串、烤豆腐，是我们从小到大百吃不厌的家乡味道。",
+     "点赞": 271,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a83b42b0000000006004180"
+    },
+    {
+     "原话": "建水古城里的烧烤避雷，又贵又咸，菜品还不新鲜，垃圾！拉完了",
+     "点赞": 11,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a1ed472000000003601c3da"
+    },
+    {
+     "原话": "从建水古城西城门进去的右边这家小吃店，请避雷一下，吃豆腐没吃太多蘸水要收钱",
+     "点赞": 11,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69a7daeb000000001a030c01"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "节奏慢，适合住两三晚，晚上出来逛",
+    "弊": "古城能通车，白天电动车、汽车和烧烤烟混在一起"
+   },
+   "吃": {
+    "等级": "",
+    "利": "烧豆腐、烧烤、汽锅鸡一路吃，价格低",
+    "弊": "古城主街网红店踩雷帖多：不新鲜、偏咸"
+   },
+   "风景": {
+    "等级": "",
+    "利": "米轨小火车穿行农田，双龙桥看日落",
+    "弊": "有人说小火车沿路风景不如乡下路边"
+   },
+   "人文": {
+    "等级": "",
+    "利": "真住着人的明清县城，比丽江布景感真实",
+    "弊": "主街商铺多，有人说「到处是小商品摆摊」"
+   }
+  },
+  "介意": [
+   "古城商铺多、能通车，不喜欢古城商业街的人可能觉得「乱」",
+   "景点分开收费，有人说「去哪里都是门票」",
+   "小摊宰客：朱家花园出口蓝莓60一斤，桥上15"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 21.6,
+   "lo": 8.6,
+   "sh": 9.3,
+   "hu": 71,
+   "wind": 14.2,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 20.3,
+   "lo": 9.4,
+   "sh": 8.3,
+   "hu": 73,
+   "wind": 14.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 10.4,
+   "sh": 7.9,
+   "hu": 72,
+   "wind": 12.9,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 20.7,
+   "lo": 10.4,
+   "sh": 8.1,
+   "hu": 72,
+   "wind": 13.0,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 20.2,
+   "lo": 9.3,
+   "sh": 7.5,
+   "hu": 72,
+   "wind": 13.7,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 19.7,
+   "lo": 8.8,
+   "sh": 8.6,
+   "hu": 71,
+   "wind": 15.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 20.8,
+   "lo": 8.9,
+   "sh": 9.3,
+   "hu": 70,
+   "wind": 13.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 19.8,
+   "lo": 10.1,
+   "sh": 7.1,
+   "hu": 71,
+   "wind": 13.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 20.6,
+   "lo": 9.9,
+   "sh": 8.9,
+   "hu": 72,
+   "wind": 14.8,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 21.6,
+   "lo": 9.7,
+   "sh": 9.5,
+   "hu": 71,
+   "wind": 14.8,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 21.2,
+   "lo": 9.4,
+   "sh": 8.7,
+   "hu": 71,
+   "wind": 14.5,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 19.7,
+   "lo": 9.1,
+   "sh": 7.0,
+   "hu": 73,
+   "wind": 15.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 9.9,
+   "sh": 7.9,
+   "hu": 71,
+   "wind": 15.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 19.7,
+   "lo": 10.0,
+   "sh": 6.9,
+   "hu": 72,
+   "wind": 15.1,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 20.2,
+   "lo": 9.6,
+   "sh": 8.3,
+   "hu": 73,
+   "wind": 15.0,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 20.6,
+   "lo": 9.1,
+   "sh": 9.2,
+   "hu": 70,
+   "wind": 14.7,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 18.7,
+   "lo": 8.4,
+   "sh": 8.1,
+   "hu": 72,
+   "wind": 14.4,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 18.6,
+   "lo": 8.7,
+   "sh": 7.7,
+   "hu": 70,
+   "wind": 15.1,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 18.2,
+   "lo": 7.6,
+   "sh": 7.9,
+   "hu": 71,
+   "wind": 15.6,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 18.2,
+   "lo": 7.1,
+   "sh": 9.0,
+   "hu": 71,
+   "wind": 14.8,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 18.1,
+   "lo": 7.6,
+   "sh": 7.9,
+   "hu": 69,
+   "wind": 13.2,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 19.2,
+   "lo": 7.8,
+   "sh": 8.9,
+   "hu": 69,
+   "wind": 15.7,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 19.6,
+   "lo": 7.7,
+   "sh": 8.9,
+   "hu": 69,
+   "wind": 14.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 19.2,
+   "lo": 7.2,
+   "sh": 9.1,
+   "hu": 72,
+   "wind": 15.2,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 19.2,
+   "lo": 6.9,
+   "sh": 8.3,
+   "hu": 71,
+   "wind": 15.3,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 20.8,
+   "lo": 8.6,
+   "sh": 9.3,
+   "hu": 70,
+   "wind": 13.9,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 18.2,
+   "lo": 8.2,
+   "sh": 6.3,
+   "hu": 74,
+   "wind": 14.4,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 18.3,
+   "lo": 7.9,
+   "sh": 7.4,
+   "hu": 74,
+   "wind": 15.2,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 19.2,
+   "lo": 8.4,
+   "sh": 7.4,
+   "hu": 74,
+   "wind": 14.4,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 7.3,
+   "sh": 6.6,
+   "hu": 75,
+   "wind": 14.0,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 17.8,
+   "lo": 7.3,
+   "sh": 7.5,
+   "hu": 74,
+   "wind": 12.8,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 19.4,
+   "lo": 8.6,
+   "sh": 8.0,
+   "hu": 73,
+   "wind": 14.7,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 19.3,
+   "lo": 8.7,
+   "sh": 8.1,
+   "hu": 76,
+   "wind": 14.3,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 18.4,
+   "lo": 8.6,
+   "sh": 7.5,
+   "hu": 76,
+   "wind": 13.2,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 19.4,
+   "lo": 8.4,
+   "sh": 7.9,
+   "hu": 76,
+   "wind": 15.7,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 20.1,
+   "lo": 8.3,
+   "sh": 9.0,
+   "hu": 73,
+   "wind": 15.0,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 19.3,
+   "lo": 7.4,
+   "sh": 8.9,
+   "hu": 74,
+   "wind": 17.8,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 19.4,
+   "lo": 7.6,
+   "sh": 8.5,
+   "hu": 72,
+   "wind": 15.4,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 18.4,
+   "lo": 8.3,
+   "sh": 6.9,
+   "hu": 73,
+   "wind": 15.6,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 18.9,
+   "lo": 7.3,
+   "sh": 8.3,
+   "hu": 70,
+   "wind": 15.3,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 18.3,
+   "lo": 7.2,
+   "sh": 7.1,
+   "hu": 70,
+   "wind": 15.6,
+   "rate": 50
+  }
+ ]
+}

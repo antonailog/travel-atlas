@@ -1,0 +1,23 @@
+name: 页面问题
+description: 报告手机、地图或其他交互问题
+title: "[页面] "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 目的地与章节
+      placeholder: 广州 · 核心地标
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作、实际表现与期望
+      description: 请说明点了哪里、发生了什么。截图请遮住私人备注、行程和账号。
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 设备和浏览器
+      placeholder: iPhone / Safari

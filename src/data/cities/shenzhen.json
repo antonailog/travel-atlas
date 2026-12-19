@@ -1,0 +1,1422 @@
+{
+ "key": "深圳",
+ "prov": "广东",
+ "region": "广府",
+ "lead": "这趟里深圳主要是过关去香港的落脚点：地铁直通好几个口岸，酒店比香港便宜得多；它自己也有一条很长的海边步道和几片可逛的街区，空出半天一天不至于无聊，但不是专门为它来的地方。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "宝安机场或高铁",
+   "full": "可飞深圳宝安机场，或坐高铁到深圳北、福田等站。前往香港可查福田至西九龙的高铁，样本车程约 14 分钟，另留过关时间。"
+  },
+  {
+   "k": "建议",
+   "v": "3–4 天",
+   "full": "不单独为深圳安排。作为过关去香港的住处住三四晚；深圳本身空出半天到一天就够（深圳湾海边加南山老街区一个下午，或福田中轴线半天），依据是近期游客笔记多为「半日游」「一日游」路线，景点之间地铁直达。"
+  },
+  {
+   "k": "人和价格",
+   "v": "12-31晚和元旦是口岸高峰",
+   "full": "跨年和元旦是深港口岸的客流高峰：去年元旦假期官方预测罗湖、福田、深圳湾、莲塘、西九龙高铁站口岸日均出入境分别约 24 万、23 万、18 万、11 万、10 万人次，高峰在 12-31 晚上和 01-01（国家移民管理局，2025-12）。新皇岗口岸开通后，周日晚上 8 点到 11 点是最挤的时段（小红书整理保安局数据，2026-11）。深圳酒店这几天的价格未查到。"
+  },
+  {
+   "k": "要注意",
+   "v": "南头古城被多人说商业化重、和古城本身关系不大",
+   "full": "南头古城被多人说商业化重、和古城本身关系不大；12-31晚和01-01是口岸高峰，看完烟花回深圳最折腾；新皇岗回深圳打车，有人遇到网约车排了200多人"
+  }
+ ],
+ "center": [
+  114.01411615384616,
+  22.52069053846154
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-a56dda9c528c56255da3.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-c63b020817cbdaf15331.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-111828722c4136274d7f.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-dc105ad63d1b4c0d8a05.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-db4cbb64fd19a8609057.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 101,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-dc105ad63d1b4c0d8a05.webp",
+  "https://antonailog.com/more/travel/media/p-db4cbb64fd19a8609057.webp",
+  "https://antonailog.com/more/travel/media/p-d9636d4fba7b1ee2e14a.webp",
+  "https://antonailog.com/more/travel/media/p-15abbbf1209bdb66f5ed.webp",
+  "https://antonailog.com/more/travel/media/p-25abff3ae15eda38b661.webp",
+  "https://antonailog.com/more/travel/media/p-014fe07d49693cb5a8e7.webp",
+  "https://antonailog.com/more/travel/media/p-94ef7b5a00b202909fca.webp",
+  "https://antonailog.com/more/travel/media/p-da90299367b5a8300048.webp",
+  "https://antonailog.com/more/travel/media/p-279d3946fc27c90701a3.webp",
+  "https://antonailog.com/more/travel/media/p-cef6187e46aa306f58b3.webp",
+  "https://antonailog.com/more/travel/media/p-ac3a79fa54a612820543.webp",
+  "https://antonailog.com/more/travel/media/p-437f1b477d65287af57b.webp",
+  "https://antonailog.com/more/travel/media/p-f7559fc5a40eeda5b00e.webp",
+  "https://antonailog.com/more/travel/media/p-5e7f38a7d2f786787f48.webp",
+  "https://antonailog.com/more/travel/media/p-b8add22340e1cae0cc41.webp",
+  "https://antonailog.com/more/travel/media/p-f69a2a22e51792815e97.webp",
+  "https://antonailog.com/more/travel/media/p-b44751140fa02fa32f5b.webp",
+  "https://antonailog.com/more/travel/media/p-27eddb57873365773eff.webp",
+  "https://antonailog.com/more/travel/media/p-be7102acbdafcc6f1136.webp",
+  "https://antonailog.com/more/travel/media/p-ee903a2c0c224d1f4909.webp",
+  "https://antonailog.com/more/travel/media/p-cabcae77ece7c258871b.webp",
+  "https://antonailog.com/more/travel/media/p-067d3d3936d0fda155f6.webp",
+  "https://antonailog.com/more/travel/media/p-fdd7d2acd32a9ddc8c4b.webp",
+  "https://antonailog.com/more/travel/media/p-c05ff822adeec1307e7d.webp",
+  "https://antonailog.com/more/travel/media/p-60337cdf1f02d3346a58.webp",
+  "https://antonailog.com/more/travel/media/p-717e25f010178bfaa46b.webp",
+  "https://antonailog.com/more/travel/media/p-e06c1c584087e2b58eea.webp",
+  "https://antonailog.com/more/travel/media/p-49a7fe38e152b37ca89a.webp",
+  "https://antonailog.com/more/travel/media/p-e9573a6d7f81e5363cfb.webp",
+  "https://antonailog.com/more/travel/media/p-022ce967820f59003f85.webp",
+  "https://antonailog.com/more/travel/media/p-013eb42946fef3517f9e.webp",
+  "https://antonailog.com/more/travel/media/p-1d4ccc3f91fe01174417.webp",
+  "https://antonailog.com/more/travel/media/p-599bd41117bb290e74bc.webp",
+  "https://antonailog.com/more/travel/media/p-016ad19f2b5abf889c4f.webp",
+  "https://antonailog.com/more/travel/media/p-3fe5ba0c4b968e42204a.webp",
+  "https://antonailog.com/more/travel/media/p-fbe4fa5dedd96bddbcf1.webp",
+  "https://antonailog.com/more/travel/media/p-d206362ee3103d772d46.webp",
+  "https://antonailog.com/more/travel/media/p-a56dda9c528c56255da3.webp",
+  "https://antonailog.com/more/travel/media/p-7d1038a411f1cb8225f1.webp",
+  "https://antonailog.com/more/travel/media/p-44452e312a20de2e19a0.webp",
+  "https://antonailog.com/more/travel/media/p-c63b020817cbdaf15331.webp",
+  "https://antonailog.com/more/travel/media/p-411d72a81cd3eb228860.webp",
+  "https://antonailog.com/more/travel/media/p-43b5798086fe12d860d8.webp",
+  "https://antonailog.com/more/travel/media/p-e1f7a8612f794da4a719.webp",
+  "https://antonailog.com/more/travel/media/p-5fc0e69093802538cba7.webp",
+  "https://antonailog.com/more/travel/media/p-298161b1555153611fcd.webp",
+  "https://antonailog.com/more/travel/media/p-111828722c4136274d7f.webp",
+  "https://antonailog.com/more/travel/media/p-a4c7cca7ede4ec65fc0f.webp",
+  "https://antonailog.com/more/travel/media/p-a3ae93877a7ac5a2cbbb.webp",
+  "https://antonailog.com/more/travel/media/p-b5e468a3cf5054aee518.webp",
+  "https://antonailog.com/more/travel/media/p-a132ae5952489559b24d.webp",
+  "https://antonailog.com/more/travel/media/p-6cdc5d2c16cd9a273422.webp",
+  "https://antonailog.com/more/travel/media/p-94f1a65191b6198ad363.webp",
+  "https://antonailog.com/more/travel/media/p-dc05b5b6e98d1025910a.webp",
+  "https://antonailog.com/more/travel/media/p-f6c13d34faf6f89ef925.webp",
+  "https://antonailog.com/more/travel/media/p-a551d9f4da2a1249be57.webp",
+  "https://antonailog.com/more/travel/media/p-cc750aadb6dab50b13f6.webp",
+  "https://antonailog.com/more/travel/media/p-cbef6d45cf7c4b1f4f29.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "福田站",
+   "what": "高铁到香港西九龙 14 分钟",
+   "loc": [
+    114.057201,
+    22.538136
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-ee903a2c0c224d1f4909.webp",
+    "https://antonailog.com/more/travel/media/p-cabcae77ece7c258871b.webp",
+    "https://antonailog.com/more/travel/media/p-067d3d3936d0fda155f6.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "福田口岸",
+   "what": "接港铁落马洲站，开到 22:30",
+   "loc": [
+    114.067731,
+    22.515176
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-fdd7d2acd32a9ddc8c4b.webp",
+    "https://antonailog.com/more/travel/media/p-c05ff822adeec1307e7d.webp",
+    "https://antonailog.com/more/travel/media/p-60337cdf1f02d3346a58.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "罗湖口岸",
+   "what": "接港铁罗湖站，开到 24:00",
+   "loc": [
+    114.118895,
+    22.528393
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-717e25f010178bfaa46b.webp",
+    "https://antonailog.com/more/travel/media/p-e06c1c584087e2b58eea.webp",
+    "https://antonailog.com/more/travel/media/p-49a7fe38e152b37ca89a.webp"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "深圳湾口岸",
+   "what": "一地两检，巴士去香港",
+   "loc": [
+    113.948081,
+    22.496116
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-e9573a6d7f81e5363cfb.webp",
+    "https://antonailog.com/more/travel/media/p-022ce967820f59003f85.webp",
+    "https://antonailog.com/more/travel/media/p-013eb42946fef3517f9e.webp"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "皇岗口岸",
+   "what": "2026-10 新开通，24 小时、一地两检",
+   "loc": [
+    114.073972,
+    22.521799
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-1d4ccc3f91fe01174417.webp",
+    "https://antonailog.com/more/travel/media/p-599bd41117bb290e74bc.webp",
+    "https://antonailog.com/more/travel/media/p-016ad19f2b5abf889c4f.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "深圳湾公园",
+   "what": "海边步道、日落、观鸟",
+   "loc": [
+    113.972602,
+    22.518968
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-3fe5ba0c4b968e42204a.webp",
+    "https://antonailog.com/more/travel/media/p-fbe4fa5dedd96bddbcf1.webp",
+    "https://antonailog.com/more/travel/media/p-d206362ee3103d772d46.webp"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "人才公园",
+   "what": "晚上看后海天际线",
+   "loc": [
+    113.946958,
+    22.511353
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-a56dda9c528c56255da3.webp",
+    "https://antonailog.com/more/travel/media/p-7d1038a411f1cb8225f1.webp",
+    "https://antonailog.com/more/travel/media/p-44452e312a20de2e19a0.webp"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "南头古城",
+   "what": "深圳老城址，翻新后的街区",
+   "loc": [
+    113.921429,
+    22.543019
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-c63b020817cbdaf15331.webp",
+    "https://antonailog.com/more/travel/media/p-411d72a81cd3eb228860.webp",
+    "https://antonailog.com/more/travel/media/p-43b5798086fe12d860d8.webp"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "蛇口老街",
+   "what": "老街区和大排档",
+   "loc": [
+    113.926687,
+    22.48589
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-e1f7a8612f794da4a719.webp",
+    "https://antonailog.com/more/travel/media/p-5fc0e69093802538cba7.webp",
+    "https://antonailog.com/more/travel/media/p-298161b1555153611fcd.webp"
+   ]
+  },
+  {
+   "n": 10,
+   "name": "莲花山公园",
+   "what": "看福田中轴线",
+   "loc": [
+    114.058673,
+    22.553594
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-111828722c4136274d7f.webp",
+    "https://antonailog.com/more/travel/media/p-a4c7cca7ede4ec65fc0f.webp",
+    "https://antonailog.com/more/travel/media/p-a3ae93877a7ac5a2cbbb.webp"
+   ]
+  },
+  {
+   "n": 11,
+   "name": "深圳博物馆",
+   "what": "市民中心，讲深圳历史",
+   "loc": [
+    114.062126,
+    22.543681
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-b5e468a3cf5054aee518.webp",
+    "https://antonailog.com/more/travel/media/p-a132ae5952489559b24d.webp",
+    "https://antonailog.com/more/travel/media/p-6cdc5d2c16cd9a273422.webp"
+   ]
+  },
+  {
+   "n": 12,
+   "name": "东门老街",
+   "what": "热闹的小吃街区",
+   "loc": [
+    114.115817,
+    22.544098
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-94f1a65191b6198ad363.webp",
+    "https://antonailog.com/more/travel/media/p-dc05b5b6e98d1025910a.webp",
+    "https://antonailog.com/more/travel/media/p-f6c13d34faf6f89ef925.webp"
+   ]
+  },
+  {
+   "n": 13,
+   "name": "蛇口邮轮母港",
+   "what": "坐船去澳门",
+   "loc": [
+    113.913338,
+    22.468754
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-a551d9f4da2a1249be57.webp",
+    "https://antonailog.com/more/travel/media/p-cc750aadb6dab50b13f6.webp",
+    "https://antonailog.com/more/travel/media/p-cbef6d45cf7c4b1f4f29.webp"
+   ]
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "全新皇岗口岸真方便，最近往返香港次次走这里。",
+   "问": null,
+   "点赞": 216,
+   "平台": "小红书",
+   "帖子": "新皇岗口岸封神|九巴超快",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b5eaf0000000006027c6e",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "其实根本没啥要特别注意的，下了地铁就是不停的走路排队刷卡走路排队刷卡走路。有一点是推行李箱的话更容易被拦下来抽检",
+   "问": null,
+   "点赞": 21,
+   "平台": "B站",
+   "帖子": "B站评论（福田口岸速通攻略视频下）",
+   "链接": "https://www.bilibili.com/video/BV1w7XKBDEkU",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "官方说多数人排队不超过5分钟，时间都花在后面",
+   "问": null,
+   "点赞": 9,
+   "平台": "小红书",
+   "帖子": "新皇岗开通一个多月，数据来了",
+   "链接": "https://www.xiaohongshu.com/explore/6afddfa6000000022b0123c0",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "出到深圳，有人看完演唱会回来，网约车排了200多人，走了约1公里才打到车。",
+   "问": null,
+   "点赞": 9,
+   "平台": "小红书",
+   "帖子": "新皇岗开通一个多月，数据来了",
+   "链接": "https://www.xiaohongshu.com/explore/6afddfa6000000022b0123c0",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "南头古城最有价值的是他的文天祥纪念馆",
+   "问": null,
+   "点赞": 9,
+   "平台": "B站",
+   "帖子": "B站评论（南头古城 citywalk 视频下）",
+   "链接": "https://www.bilibili.com/video/BV1M64y1p7xe",
+   "时间": "2024-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "唉，这地方咋说呢，去过两次，但里面的铺头啊，太多商业气息，可以理解为很多跟南头古城没关系的商店在这里",
+   "问": null,
+   "点赞": 8,
+   "平台": "B站",
+   "帖子": "B站评论（南头古城 citywalk 视频下）",
+   "链接": "https://www.bilibili.com/video/BV1M64y1p7xe",
+   "时间": "2024-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "半天走完深圳的四个网红景点：人才公园看摩登天际线；深圳湾吹海风看人骑行；钻进南头古城喝杯港式奶茶；前海石公园里期待日落",
+   "问": null,
+   "点赞": 5,
+   "平台": "小红书",
+   "帖子": "深圳半日游都去了哪里？",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d05bf000000000c00fafe",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "空气舒服，沿路有长椅，可以租共享单车骑行散步 我们那天碰上下蒙蒙细雨，如果晴天来看落日应该超绝、出片",
+   "问": null,
+   "点赞": 4,
+   "平台": "小红书",
+   "帖子": "潮汕出发｜深圳 2 天 2夜真实逛吃",
+   "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "⚠️购衣提醒：部分店铺是买单试穿，不合适可以换、不能退！",
+   "问": null,
+   "点赞": 4,
+   "平台": "小红书",
+   "帖子": "潮汕出发｜深圳 2 天 2夜真实逛吃",
+   "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "展馆只有一层，展示深圳古代 & 近现代历史 👉对历史不感兴趣的姐妹可以直接跳过",
+   "问": null,
+   "点赞": 4,
+   "平台": "小红书",
+   "帖子": "潮汕出发｜深圳 2 天 2夜真实逛吃",
+   "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "岗厦北地铁站｜《惊蛰无声》取景地（深圳之眼） 电影同款穹顶机位！",
+   "问": null,
+   "点赞": 4,
+   "平台": "小红书",
+   "帖子": "潮汕出发｜深圳 2 天 2夜真实逛吃",
+   "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "华强北电子世界  人流量超大，超多外国友人",
+   "问": null,
+   "点赞": 4,
+   "平台": "小红书",
+   "帖子": "潮汕出发｜深圳 2 天 2夜真实逛吃",
+   "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "商业化很重 大多是咖啡店、奶茶店、饰品店，往里面走就是居民楼，可玩性很低，不专门推荐",
+   "问": null,
+   "点赞": 4,
+   "平台": "小红书",
+   "帖子": "潮汕出发｜深圳 2 天 2夜真实逛吃",
+   "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "从小在这儿长大的，以前这儿我们叫九街。  21年翻新修改。它就成了现在这个样子，",
+   "问": null,
+   "点赞": 4,
+   "平台": "B站",
+   "帖子": "B站评论（南头古城 citywalk 视频下）",
+   "链接": "https://www.bilibili.com/video/BV1M64y1p7xe",
+   "时间": "2024-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "罗湖口岸最方便",
+   "问": null,
+   "点赞": 1,
+   "平台": "B站",
+   "帖子": "B站评论（四个口岸人潮视频下）",
+   "链接": "https://www.bilibili.com/video/BV1UjFLe7Ebr",
+   "时间": "2025-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "就论过关而言，福田跟皇岗差不多，快的话都是10分钟左右。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "新皇岗口岸封神",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b5eaf0000000006027c6e",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我每次都是高铁直达西九龙。[笑哭]",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（深圳到香港市中心全过程视频下）",
+   "链接": "https://www.bilibili.com/video/BV1v6syzcE6t",
+   "时间": "未知（视频 2025 年发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "本30+年土生土长深圳人推荐：黄贝岭小梁哥港式云吞面（家庭作坊，但系几正宗），新发茶餐厅黄贝岭总店（疫情前超多HK人帮衬），深科客家菜，隆家食府客家菜。",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（大兵探店深圳美食合集视频下）",
+   "链接": "https://www.bilibili.com/video/BV1KprpYQEZ6",
+   "时间": "未知（视频约 2025-01 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "东海海鲜酒楼，明香海鲜酒楼（2间深圳老字号海鲜酒楼，食材新鲜，小贵）",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（大兵探店深圳美食合集视频下）",
+   "链接": "https://www.bilibili.com/video/BV1KprpYQEZ6",
+   "时间": "未知（视频约 2025-01 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "都说深圳是美食荒漠，个人理解是缺少属于本土“土生土长”的美食，要找到一些有特色又地道的美食真的需要花时间",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站视频简介（UP主大兵探店）",
+   "链接": "https://www.bilibili.com/video/BV1KprpYQEZ6",
+   "时间": "2025-01",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7670182323010271153",
+   "title": "来了深圳，我感觉自己像条土狗…",
+   "likes": 5682328,
+   "saves": 325646,
+   "cover": "https://antonailog.com/more/travel/media/p-0420fd3df7d61bdee67e.webp",
+   "by": "朱朱侠",
+   "href": "https://www.douyin.com/video/7670182323010271153",
+   "dur": 198
+  },
+  {
+   "kind": "抖音",
+   "id": "7710233303610066346",
+   "title": "爱上深圳的100个理由：庆幸我生活在深圳这个未来城市",
+   "likes": 85975,
+   "saves": 4159,
+   "cover": "https://antonailog.com/more/travel/media/p-7dd29732953d8f8fa894.webp",
+   "by": "奶茶还不困",
+   "href": "https://www.douyin.com/video/7710233303610066346",
+   "dur": 127
+  },
+  {
+   "kind": "抖音",
+   "id": "7699088532006564425",
+   "title": "深圳真的是一座来了就会爱上的城市",
+   "likes": 49123,
+   "saves": 7437,
+   "cover": "https://antonailog.com/more/travel/media/p-24c4389280dbde8aadc3.webp",
+   "by": "在深圳",
+   "href": "https://www.douyin.com/video/7699088532006564425",
+   "dur": 13
+  },
+  {
+   "kind": "抖音",
+   "id": "7666118096049949987",
+   "title": "暑假带娃来深圳，一分钱门票都不用花 为什么暑假要带孩子来一座\"没得玩\"的城市？华强北、免费展馆、山海绿道——一分钱门票不用花，让孩子看懂中国最年轻的城市怎么赚钱、怎么活",
+   "likes": 47881,
+   "saves": 47554,
+   "cover": "https://antonailog.com/more/travel/media/p-9d7d74a8afe869131e47.webp",
+   "by": "雅莉怎么看",
+   "href": "https://www.douyin.com/video/7666118096049949987",
+   "dur": 273
+  },
+  {
+   "kind": "抖音",
+   "id": "7657737264316175973",
+   "title": "本以为上海已经很美了，直到我去了深圳！",
+   "likes": 47330,
+   "saves": 9118,
+   "cover": "https://antonailog.com/more/travel/media/p-f858fbd5a84875c7a878.webp",
+   "by": "小明航拍",
+   "href": "https://www.douyin.com/video/7657737264316175973",
+   "dur": 17
+  },
+  {
+   "kind": "抖音",
+   "id": "7690823887545765135",
+   "title": "我给深圳每个区 都挑了一个公园 我在深圳生活了13年 大大小小去了几十个公园 这些公园 是属于我的答案",
+   "likes": 38307,
+   "saves": 10079,
+   "cover": "https://antonailog.com/more/travel/media/p-2caa0dcd9a5df4d156f1.webp",
+   "by": "Luv Barry",
+   "href": "https://www.douyin.com/video/7690823887545765135",
+   "dur": 208
+  },
+  {
+   "kind": "抖音",
+   "id": "7666817763670798003",
+   "title": "深圳真的是一座去了还想再去的城市，交换一张你们相册里的深圳吧",
+   "likes": 37852,
+   "saves": 4988,
+   "cover": "https://antonailog.com/more/travel/media/p-d3b3c455a698d449c068.webp",
+   "by": "在深圳",
+   "href": "https://www.douyin.com/video/7666817763670798003",
+   "dur": 16
+  },
+  {
+   "kind": "抖音",
+   "id": "7712743860128042249",
+   "title": "一条视频告诉你，今年跨年去哪里！！",
+   "likes": 10888,
+   "saves": 2467,
+   "cover": "https://antonailog.com/more/travel/media/p-134bed17ce83241f832c.webp",
+   "by": "阿山的轰趴馆",
+   "href": "https://www.douyin.com/video/7712743860128042249",
+   "dur": 131
+  },
+  {
+   "kind": "B站",
+   "id": "BV1KprpYQEZ6",
+   "title": "深圳本地人带路才能找到的美食合集，好吃不贵有特色。",
+   "plays": 553830,
+   "at": "2025-01（按视频编号推断）",
+   "see": "脆肉鲩火锅、疍家菜、潮汕粿条、烧鹅等本地人常去的店",
+   "cover": "https://antonailog.com/more/travel/media/p-ef7ea2f9fc20aa293659.webp",
+   "href": "https://www.bilibili.com/video/BV1KprpYQEZ6"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1X9sv6JE76",
+   "title": "“来了就是深圳鸟”！深圳湾的观鸟攻略快收好~",
+   "plays": 59893,
+   "at": "2026-11",
+   "see": "今年冬天深圳湾的候鸟和观鸟点",
+   "cover": "https://antonailog.com/more/travel/media/p-42bd969332b8413b10c2.webp",
+   "href": "https://www.bilibili.com/video/BV1X9sv6JE76"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1JaFZz2Eeu",
+   "title": "深圳福田吃喝玩乐CityWalk / 一条片带你走遍深圳中轴线！行博物馆、潮玩店、街边小店样样齐！",
+   "plays": 48705,
+   "at": "2026-02",
+   "see": "福田中轴线从博物馆到小店走一遍",
+   "cover": "https://antonailog.com/more/travel/media/p-1e1c8fc20c39065f21b2.webp",
+   "href": "https://www.bilibili.com/video/BV1JaFZz2Eeu"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1v6syzcE6t",
+   "title": "详细记录第一次-深圳到香港市中心全过程，仅15元。",
+   "plays": 34640,
+   "at": "2025（月份未核实）",
+   "see": "福田口岸过关、换乘港铁到市区、八达通和换钱",
+   "cover": "https://antonailog.com/more/travel/media/p-f03858854f14fa0351b1.webp",
+   "href": "https://www.bilibili.com/video/BV1v6syzcE6t"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1M64y1p7xe",
+   "title": "深圳可以gap一天的古城 | citywalk日记",
+   "plays": 20248,
+   "at": "2023-12",
+   "see": "翻新后南头古城里面的街巷和小店，冬天拍的",
+   "cover": "https://antonailog.com/more/travel/media/p-698086753309a7fa6135.webp",
+   "href": "https://www.bilibili.com/video/BV1M64y1p7xe"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1dh4y1i7HG",
+   "title": "36分钟逛深圳南山蛇口老街新街南水步行街 | 漫步深圳#10",
+   "plays": 16698,
+   "at": "2023-10",
+   "see": "蛇口老街无解说第一视角，能看出街区的旧和窄",
+   "cover": "https://antonailog.com/more/travel/media/p-54a81a9243379ffeb117.webp",
+   "href": "https://www.bilibili.com/video/BV1dh4y1i7HG"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "深圳一日游！4条Citywalk路线！",
+   "likes": 580,
+   "href": "https://www.xiaohongshu.com/explore/6b067d970000000026024b5b"
+  },
+  {
+   "title": "深圳|山海相拥 摩登生长🏙️",
+   "likes": 206,
+   "href": "https://www.xiaohongshu.com/explore/6b123aec00000000260137a4"
+  },
+  {
+   "title": "🏖深圳南山一日游｜这条路线太顺了！",
+   "likes": 177,
+   "href": "https://www.xiaohongshu.com/explore/6ac7892f000000001402d276"
+  },
+  {
+   "title": "深圳|南头古城一日游",
+   "likes": 104,
+   "href": "https://www.xiaohongshu.com/explore/6b0ba275000000002b01908e"
+  },
+  {
+   "title": "带7个长辈逛深圳｜三天三夜合辑",
+   "likes": 39,
+   "href": "https://www.xiaohongshu.com/explore/6b1aa1940000000028023803"
+  },
+  {
+   "title": "在深圳要多出门就会改命！！【冬季版❄️】",
+   "likes": 29,
+   "href": "https://www.xiaohongshu.com/explore/6b20cead000000000d03855b"
+  },
+  {
+   "title": "深圳南山玩什么？这14个地方我能去一年",
+   "likes": 28,
+   "href": "https://www.xiaohongshu.com/explore/69972917000000000a03c24f"
+  },
+  {
+   "title": "深圳值得打卡的十大景点合集🌳你去过几个",
+   "likes": 28,
+   "href": "https://www.xiaohongshu.com/explore/6b1402c50000000013005a39"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "住",
+   "名字": "住哪一带过关最方便",
+   "副题": "福田、罗湖、深圳湾、新皇岗",
+   "为什么": "住福田一带三条路都近；后半夜只剩新皇岗24小时",
+   "花费短": "福田到西九龙高铁二等座 68 …",
+   "预订短": "高铁节假日要提…",
+   "花费": "福田到西九龙高铁二等座 68 元/人（买购网整理，2026）；口岸过关本身不收费，港铁东铁线车费按段计算，未查到具体金额",
+   "耗时": "从福田一带出门到香港市区，高铁约半小时左右（含进站），走口岸转港铁约一小时（未核实）",
+   "预订": "高铁节假日要提前买票；酒店要提前订，跨年前后价格未查到",
+   "小心": "1）福田口岸 22:30 关、罗湖和深圳湾 24:00 关（本地宝 2026 整理，福田、莲塘时间未找到官方原文），晚上在香港玩得晚，只剩新皇岗 24 小时。2）高铁西九龙回深圳的末班车时间未查到，看完夜景要提前查。3）个人游签注每过一次关用掉一次，白天去晚上回每天都要用一次。4）新皇岗回深圳那头打车可能排很长；周日晚 8 到 11 点最挤。5）元旦假期 12-31 晚上和 01-01 是口岸高峰。6）去香港迪士尼方向的 B10 巴士在新皇岗有人说「队伍绕了4圈」（小红书 2026-11）。",
+   "正文": "深圳去香港市区有五条常用的路，住的位置决定每天早上出门多折腾。福田站坐高铁到香港西九龙只要 14 分钟左右，在西九龙站里一次办完两地手续，出站就是尖沙咀、西九文化区，二等座 68 元（2026 年整理）。福田口岸（地铁 4、10 号线）过去接港铁东铁线落马洲站，开到 22:30。罗湖口岸（地铁 1 号线）接东铁线罗湖站，开到 24:00，往返最常规。深圳湾口岸在南山，一地两检，过去坐巴士，适合去新界西和机场方向。今年 10 月刚开通的新皇岗口岸（地铁 7 号线）24 小时、一地两检，排一次队过三道闸门，香港那边有巴士小巴直达旺角、沙田、港岛东等地。所以住福田中心区（福田站、岗厦、皇岗一带）高铁、福田口岸、新皇岗三条路都近；住罗湖站附近走罗湖口岸最直接。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-ee903a2c0c224d1f4909.webp",
+    "https://antonailog.com/more/travel/media/p-cabcae77ece7c258871b.webp",
+    "https://antonailog.com/more/travel/media/p-067d3d3936d0fda155f6.webp",
+    "https://antonailog.com/more/travel/media/p-fdd7d2acd32a9ddc8c4b.webp",
+    "https://antonailog.com/more/travel/media/p-c05ff822adeec1307e7d.webp",
+    "https://antonailog.com/more/travel/media/p-60337cdf1f02d3346a58.webp"
+   ],
+   "地图": [
+    1,
+    2,
+    5
+   ],
+   "视频": [
+    "BV1w7XKBDEkU",
+    "BV1v6syzcE6t",
+    "BV1UjFLe7Ebr"
+   ],
+   "原话": [
+    {
+     "原话": "全新皇岗口岸真方便，最近往返香港次次走这里。",
+     "点赞": 216,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1b5eaf0000000006027c6e"
+    },
+    {
+     "原话": "其实根本没啥要特别注意的，下了地铁就是不停的走路排队刷卡走路排队刷卡走路。有一点是推行李箱的话更容易被拦下来抽检",
+     "点赞": 21,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1w7XKBDEkU"
+    },
+    {
+     "原话": "官方说多数人排队不超过5分钟，时间都花在后面",
+     "点赞": 9,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6afddfa6000000022b0123c0"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "深圳湾公园海边步道",
+   "副题": "日落、骑车、看候鸟",
+   "为什么": "城市海滨公园，没有景点式看头；阴天看不到日落",
+   "花费短": "免费",
+   "预订短": "不用订",
+   "花费": "免费；共享单车按时计费",
+   "耗时": "半天，下午到日落",
+   "预订": "不用",
+   "小心": "就是一条很长的城市海滨公园，没有「景点」式的看头，期待太高会觉得平淡；周末和假期人多、骑车的多（未找到骂的原话）。阴天看不到日落。",
+   "正文": "从福田红树林一直延伸到南山蛇口的一条十几公里海边步道，对面就是香港元朗的山和深圳湾大桥。下午租个共享单车沿海骑，傍晚在海边看日落、看对岸的灯一盏盏亮起来；冬天正好是候鸟季，红树林和滩涂上能看到成群的水鸟（央视 2026-11 专门做过深圳湾观鸟攻略，具体鸟种未核实）。旁边的人才公园晚上能看后海一带的天际线。这是深圳本地人周末最常去的地方，没有门票，很松弛。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-3fe5ba0c4b968e42204a.webp",
+    "https://antonailog.com/more/travel/media/p-fbe4fa5dedd96bddbcf1.webp",
+    "https://antonailog.com/more/travel/media/p-d206362ee3103d772d46.webp",
+    "https://antonailog.com/more/travel/media/p-a56dda9c528c56255da3.webp",
+    "https://antonailog.com/more/travel/media/p-7d1038a411f1cb8225f1.webp",
+    "https://antonailog.com/more/travel/media/p-44452e312a20de2e19a0.webp"
+   ],
+   "地图": [
+    6,
+    7
+   ],
+   "视频": [
+    "BV1X9sv6JE76",
+    "BV1dSPezDEGb"
+   ],
+   "原话": [
+    {
+     "原话": "半天走完深圳的四个网红景点：人才公园看摩登天际线；深圳湾吹海风看人骑行；钻进南头古城喝杯港式奶茶；前海石公园里期待日落",
+     "点赞": 5,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1d05bf000000000c00fafe"
+    },
+    {
+     "原话": "空气舒服，沿路有长椅，可以租共享单车骑行散步 我们那天碰上下蒙蒙细雨，如果晴天来看落日应该超绝、出片",
+     "点赞": 4,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "吃",
+   "名字": "在深圳吃",
+   "副题": "潮汕、客家、粤西和港式老店",
+   "为什么": "没有「深圳菜」，好吃的是广东各地来的馆子",
+   "花费短": "街坊店一人几十元",
+   "预订短": "热门店晚饭排队",
+   "花费": "街坊店一人几十元；老字号海鲜酒楼「小贵」（B站本地人评论），具体未查到",
+   "耗时": "随餐",
+   "预订": "热门店晚饭排队，未查到具体情况",
+   "小心": "没有「深圳菜」这个东西；想吃正宗潮汕菜，潮汕本地更好（另有潮汕卡片）。网红店排队，未查到具体。",
+   "正文": "深圳是移民城市，常被说成「美食荒漠」，其实是没有本地菜系、各地的菜都有。值得吃的是广东各地来的馆子：潮汕牛肉火锅和粿条、客家菜（酿豆腐、盐焗鸡）、粤西菜（湛江白切鸡、生蚝）、顺德鱼生、港式云吞面和茶餐厅，以及猪脚饭、烧腊这类街坊快餐。东门老街一带是最热闹的小吃区，罗湖、皇岗村、南头这些老片区藏着本地人去的老店。住深圳每天晚上从香港回来，夜宵和早餐都在这边解决。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-94f1a65191b6198ad363.webp",
+    "https://antonailog.com/more/travel/media/p-dc05b5b6e98d1025910a.webp",
+    "https://antonailog.com/more/travel/media/p-f6c13d34faf6f89ef925.webp",
+    "https://antonailog.com/more/travel/media/p-ef7ea2f9fc20aa293659.webp"
+   ],
+   "地图": [
+    12
+   ],
+   "视频": [
+    "BV1KprpYQEZ6"
+   ],
+   "原话": [
+    {
+     "原话": "⚠️购衣提醒：部分店铺是买单试穿，不合适可以换、不能退！",
+     "点赞": 4,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081"
+    },
+    {
+     "原话": "本30+年土生土长深圳人推荐：黄贝岭小梁哥港式云吞面（家庭作坊，但系几正宗），新发茶餐厅黄贝岭总店（疫情前超多HK人帮衬），深科客家菜，隆家食府客家菜。",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1KprpYQEZ6"
+    },
+    {
+     "原话": "东海海鲜酒楼，明香海鲜酒楼（2间深圳老字号海鲜酒楼，食材新鲜，小贵）",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1KprpYQEZ6"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "逛",
+   "名字": "福田中轴线",
+   "副题": "莲花山、深圳博物馆、华强北",
+   "为什么": "新城的样子，适合顺路看看；博物馆展厅不大",
+   "花费短": "博物馆免费",
+   "预订短": "不用订",
+   "花费": "博物馆免费（未核实是否需预约）",
+   "耗时": "半天",
+   "预订": "不用",
+   "小心": "这是一座新城的样子，没有老城那种人文层次，适合「顺路看看」而不是专门安排。博物馆展厅不大。",
+   "正文": "深圳最「新城」的一面：从莲花山顶看市民中心和一排排写字楼的中轴线，市民中心里有深圳博物馆，讲这座城从小渔村到现在的历史；岗厦北地铁站的大穹顶是电影取景地；走过去就是华强北电子街，人流大、外国人多。住福田的话出门就是，适合到深圳当天或某个不过关的半天随便走走。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-111828722c4136274d7f.webp",
+    "https://antonailog.com/more/travel/media/p-a4c7cca7ede4ec65fc0f.webp",
+    "https://antonailog.com/more/travel/media/p-a3ae93877a7ac5a2cbbb.webp",
+    "https://antonailog.com/more/travel/media/p-b5e468a3cf5054aee518.webp",
+    "https://antonailog.com/more/travel/media/p-a132ae5952489559b24d.webp",
+    "https://antonailog.com/more/travel/media/p-6cdc5d2c16cd9a273422.webp"
+   ],
+   "地图": [
+    10,
+    11
+   ],
+   "视频": [
+    "BV1JaFZz2Eeu",
+    "BV16rCszYEQX"
+   ],
+   "原话": [
+    {
+     "原话": "展馆只有一层，展示深圳古代 & 近现代历史 👉对历史不感兴趣的姐妹可以直接跳过",
+     "点赞": 4,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081"
+    },
+    {
+     "原话": "岗厦北地铁站｜《惊蛰无声》取景地（深圳之眼） 电影同款穹顶机位！",
+     "点赞": 4,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081"
+    },
+    {
+     "原话": "华强北电子世界  人流量超大，超多外国友人",
+     "点赞": 4,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "逛",
+   "名字": "南头古城和蛇口老街",
+   "副题": "",
+   "为什么": "南头古城被说商业化重、可玩性低，可能正好踩雷",
+   "花费短": "免费进入",
+   "预订短": "不用订",
+   "花费": "免费进入",
+   "耗时": "各一两个小时",
+   "预订": "不用",
+   "小心": "如果不喜欢以拍照打卡为主的古城，南头古城被多人说商业化重、和古城本身关系不大，可能正好踩雷；没找到近期夸它有味道的原话。蛇口老街没找到近 12 个月的真人评价。",
+   "正文": "南头古城是深圳最老的城址，明清时管着今天的深圳和香港，城里原来是城中村，2021 年翻新后变成咖啡店、小店和展馆混在居民楼之间的街区，有文天祥纪念馆。蛇口老街和旁边的海上世界、太子湾是改革开放最早的那片，老街窄、有大排档和糖水，走出来就是海。两处在南山，地铁能到，可以和深圳湾海边连成一个下午。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-c63b020817cbdaf15331.webp",
+    "https://antonailog.com/more/travel/media/p-411d72a81cd3eb228860.webp",
+    "https://antonailog.com/more/travel/media/p-43b5798086fe12d860d8.webp",
+    "https://antonailog.com/more/travel/media/p-e1f7a8612f794da4a719.webp",
+    "https://antonailog.com/more/travel/media/p-5fc0e69093802538cba7.webp",
+    "https://antonailog.com/more/travel/media/p-298161b1555153611fcd.webp"
+   ],
+   "地图": [
+    8,
+    9
+   ],
+   "视频": [
+    "BV1M64y1p7xe",
+    "BV1dh4y1i7HG"
+   ],
+   "原话": [
+    {
+     "原话": "南头古城最有价值的是他的文天祥纪念馆",
+     "点赞": 9,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1M64y1p7xe"
+    },
+    {
+     "原话": "唉，这地方咋说呢，去过两次，但里面的铺头啊，太多商业气息，可以理解为很多跟南头古城没关系的商店在这里",
+     "点赞": 8,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1M64y1p7xe"
+    },
+    {
+     "原话": "商业化很重 大多是咖啡店、奶茶店、饰品店，往里面走就是居民楼，可玩性很低，不专门推荐",
+     "点赞": 4,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6afbda240000000026011081"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "深圳湾海边步道松弛、不要门票",
+    "弊": "每天往返香港要过关、用签注，早晚各约一小时"
+   },
+   "吃": {
+    "等级": "",
+    "利": "从香港回来，夜宵、早餐在深圳吃，选择多",
+    "弊": "没有本地菜系，常被说成「美食荒漠」"
+   },
+   "风景": {
+    "等级": "",
+    "利": "深圳湾十几公里海边步道，看日落、冬天看候鸟",
+    "弊": "就是条城市海滨公园，期待太高会觉得平淡"
+   },
+   "人文": {
+    "等级": "",
+    "利": "",
+    "弊": "本身是新城，人文层次薄"
+   }
+  },
+  "介意": [
+   "南头古城被多人说商业化重、和古城本身关系不大",
+   "12-31晚和01-01是口岸高峰，看完烟花回深圳最折腾",
+   "新皇岗回深圳打车，有人遇到网约车排了200多人"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 22.4,
+   "lo": 15.3,
+   "sh": 9.3,
+   "hu": 66,
+   "wind": 20.4,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 22.1,
+   "lo": 15.0,
+   "sh": 9.5,
+   "hu": 66,
+   "wind": 19.5,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 22.7,
+   "lo": 15.6,
+   "sh": 8.8,
+   "hu": 65,
+   "wind": 17.9,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 22.8,
+   "lo": 16.0,
+   "sh": 9.2,
+   "hu": 65,
+   "wind": 16.8,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 21.9,
+   "lo": 15.6,
+   "sh": 8.1,
+   "hu": 65,
+   "wind": 18.8,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 22.1,
+   "lo": 15.3,
+   "sh": 8.7,
+   "hu": 64,
+   "wind": 18.8,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 22.6,
+   "lo": 14.4,
+   "sh": 8.6,
+   "hu": 63,
+   "wind": 18.4,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 22.1,
+   "lo": 14.5,
+   "sh": 9.8,
+   "hu": 61,
+   "wind": 19.1,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 21.4,
+   "lo": 14.2,
+   "sh": 8.2,
+   "hu": 67,
+   "wind": 16.4,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 22.7,
+   "lo": 15.3,
+   "sh": 8.0,
+   "hu": 72,
+   "wind": 15.5,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 23.1,
+   "lo": 16.1,
+   "sh": 8.7,
+   "hu": 70,
+   "wind": 17.9,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 22.0,
+   "lo": 15.6,
+   "sh": 7.9,
+   "hu": 68,
+   "wind": 20.8,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 21.4,
+   "lo": 15.3,
+   "sh": 6.4,
+   "hu": 71,
+   "wind": 20.6,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 14.2,
+   "sh": 7.0,
+   "hu": 68,
+   "wind": 21.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 14.0,
+   "sh": 6.7,
+   "hu": 69,
+   "wind": 18.7,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 20.2,
+   "lo": 13.7,
+   "sh": 6.6,
+   "hu": 69,
+   "wind": 22.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 19.4,
+   "lo": 12.5,
+   "sh": 7.4,
+   "hu": 64,
+   "wind": 21.7,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 13.0,
+   "sh": 9.0,
+   "hu": 59,
+   "wind": 20.8,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 20.1,
+   "lo": 12.8,
+   "sh": 8.3,
+   "hu": 60,
+   "wind": 20.6,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 13.3,
+   "sh": 8.3,
+   "hu": 65,
+   "wind": 19.7,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 20.6,
+   "lo": 14.1,
+   "sh": 7.3,
+   "hu": 67,
+   "wind": 20.4,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 20.9,
+   "lo": 13.5,
+   "sh": 8.8,
+   "hu": 65,
+   "wind": 18.6,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 20.4,
+   "lo": 14.6,
+   "sh": 5.0,
+   "hu": 66,
+   "wind": 18.5,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 21.2,
+   "lo": 14.8,
+   "sh": 8.2,
+   "hu": 67,
+   "wind": 17.6,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 21.2,
+   "lo": 14.2,
+   "sh": 8.3,
+   "hu": 66,
+   "wind": 18.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 21.4,
+   "lo": 14.0,
+   "sh": 8.0,
+   "hu": 70,
+   "wind": 18.9,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 20.2,
+   "lo": 12.7,
+   "sh": 8.9,
+   "hu": 67,
+   "wind": 19.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 20.3,
+   "lo": 13.2,
+   "sh": 8.9,
+   "hu": 64,
+   "wind": 19.4,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 20.1,
+   "lo": 13.5,
+   "sh": 8.8,
+   "hu": 68,
+   "wind": 18.8,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 20.1,
+   "lo": 12.5,
+   "sh": 8.5,
+   "hu": 68,
+   "wind": 20.0,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 20.0,
+   "lo": 12.7,
+   "sh": 8.8,
+   "hu": 64,
+   "wind": 20.6,
+   "rate": 80
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 19.5,
+   "lo": 12.9,
+   "sh": 7.7,
+   "hu": 68,
+   "wind": 18.4,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 20.3,
+   "lo": 13.7,
+   "sh": 8.1,
+   "hu": 67,
+   "wind": 17.1,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 21.0,
+   "lo": 13.7,
+   "sh": 9.0,
+   "hu": 68,
+   "wind": 18.7,
+   "rate": 90
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 21.5,
+   "lo": 14.6,
+   "sh": 8.0,
+   "hu": 71,
+   "wind": 16.6,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 22.7,
+   "lo": 16.0,
+   "sh": 8.7,
+   "hu": 73,
+   "wind": 16.9,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 21.4,
+   "lo": 14.7,
+   "sh": 8.1,
+   "hu": 72,
+   "wind": 18.9,
+   "rate": 80
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 21.3,
+   "lo": 14.4,
+   "sh": 8.3,
+   "hu": 72,
+   "wind": 18.5,
+   "rate": 80
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 21.0,
+   "lo": 13.3,
+   "sh": 7.2,
+   "hu": 66,
+   "wind": 21.3,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 19.6,
+   "lo": 12.9,
+   "sh": 8.1,
+   "hu": 65,
+   "wind": 19.4,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 19.6,
+   "lo": 13.5,
+   "sh": 7.4,
+   "hu": 64,
+   "wind": 19.3,
+   "rate": 60
+  }
+ ]
+}

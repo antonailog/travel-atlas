@@ -1,0 +1,1339 @@
+{
+ "key": "元阳梯田",
+ "prov": "云南·红河州元阳县（建水开车约 2.5 小时，无高铁）",
+ "region": "云南",
+ "lead": "哈尼族在哀牢山上开了一千多年的水田，十二月正在灌水，清早云海加日出照在一层层水面上是真能让人愣住的景色；但能不能看到全靠天气，山路难开，照片和现场落差大的吐槽很多。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "高铁到建水，再开车约2.5小时",
+   "full": "没有高铁和机场。常见走法：昆明高铁到建水（约 2 小时），从建水开车进山约 2.5 小时，其中盘山路约 1.5 小时、急弯多、路窄（小红书 2026-12）。也有人从蒙自过去，来回路上将近 6 小时（小红书 2026-02）。不开车可在红河站包车，约 120 公里、一人 90 元（小红书 2025-12）。景区内几个观景台之间也要开车转。 另一条路：昆明南高铁到红河站（蒙自）最快 69 分钟，再开车约 2 小时 40 分、129 公里到景区（知乎·松鹤 2022-12，引弥蒙高铁开通消息）。注意元阳县城（南沙）在山脚，离梯田还有约一小时车程（同上）。"
+  },
+  {
+   "k": "建议",
+   "v": "2 天",
+   "full": "2 晚（3 天）。开车进山大半天，到了先下午看光、第二第三天两个早上赌日出；只住一晚很可能遇上雾天什么都没看到。不想早起抢机位，就住景观客栈从露台看。"
+  },
+  {
+   "k": "人和价格",
+   "v": "十二月不算挤，观景台约70元/人",
+   "full": "十二月不是最挤的时候，元旦和春节前后摄影团多；日出日落观景台抢机位、路边乱停车的吐槽多集中在一二月。付费观景台约 70 元（有人说三个联票 70，有人说每个 70，说法不一）；阿者科 30 元；爱春蓝梯田另收小额费用。"
+  },
+  {
+   "k": "要注意",
+   "v": "建水进山约2.5小时，盘山路急弯多、路窄",
+   "full": "建水进山约2.5小时，盘山路急弯多、路窄；观景台抢机位，日落时坝达小路剧堵、全是人；爱春蓝梯田买了通票，村民还二次收费"
+  }
+ ],
+ "center": [
+  102.77805028571427,
+  23.101486857142856
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-64b438627717a148daf0.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-c972cc7d6c5ae9517cf0.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-b21712693d4b28e4dc2d.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-8c86c54647f95d09cd49.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-e8a52ab5da4cd66be24e.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 105,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-37b4317be77c932aa0ab.webp",
+  "https://antonailog.com/more/travel/media/p-c972cc7d6c5ae9517cf0.webp",
+  "https://antonailog.com/more/travel/media/p-8c4c0567e4f950fc59f6.webp",
+  "https://antonailog.com/more/travel/media/p-42376f432ab2835aff49.webp",
+  "https://antonailog.com/more/travel/media/p-b8049b56b92c0797727d.webp",
+  "https://antonailog.com/more/travel/media/p-36a8d779804851809a3b.webp",
+  "https://antonailog.com/more/travel/media/p-430506a68f4cb6667a64.webp",
+  "https://antonailog.com/more/travel/media/p-29c930330aedd9dbbd3b.webp",
+  "https://antonailog.com/more/travel/media/p-b4aa3d41e797305fbefc.webp",
+  "https://antonailog.com/more/travel/media/p-da63a3f8f945b15f0396.webp",
+  "https://antonailog.com/more/travel/media/p-9721f9392755908cb153.webp",
+  "https://antonailog.com/more/travel/media/p-0c92872fd1a39be45ea4.webp",
+  "https://antonailog.com/more/travel/media/p-009ab578d4a84922fd60.webp",
+  "https://antonailog.com/more/travel/media/p-717072f82dde5751844f.webp",
+  "https://antonailog.com/more/travel/media/p-3a2c9d58c35159bd60a7.webp",
+  "https://antonailog.com/more/travel/media/p-e952c1a7b51c3944bbaa.webp",
+  "https://antonailog.com/more/travel/media/p-a85c14e5cedcf9cdb7be.webp",
+  "https://antonailog.com/more/travel/media/p-d7ed0852324ecc24e91b.webp",
+  "https://antonailog.com/more/travel/media/p-a753d3cdeb890f07e752.webp",
+  "https://antonailog.com/more/travel/media/p-cc67d76ff223fac3a50f.webp",
+  "https://antonailog.com/more/travel/media/p-db12df4ed71ba62b1d5c.webp",
+  "https://antonailog.com/more/travel/media/p-2982003a8078db126ce0.webp",
+  "https://antonailog.com/more/travel/media/p-1290e564f0a3183c37db.webp",
+  "https://antonailog.com/more/travel/media/p-d837c078e07f59e5e44f.webp",
+  "https://antonailog.com/more/travel/media/p-c59945493b33f20b6cd4.webp",
+  "https://antonailog.com/more/travel/media/p-742df17e576158003450.webp",
+  "https://antonailog.com/more/travel/media/p-a1c74c87db9c65d9d0c3.webp",
+  "https://antonailog.com/more/travel/media/p-6e70706ca067de94bb13.webp",
+  "https://antonailog.com/more/travel/media/p-e1def42d0a92dbff419d.webp",
+  "https://antonailog.com/more/travel/media/p-b7b835224e1f781ff36e.webp",
+  "https://antonailog.com/more/travel/media/p-bd837fdd917c0e139561.webp",
+  "https://antonailog.com/more/travel/media/p-9b5de3f710d0bbb65495.webp",
+  "https://antonailog.com/more/travel/media/p-15cb38b5156cd69c7004.webp",
+  "https://antonailog.com/more/travel/media/p-f71a06849009e073fd8b.webp",
+  "https://antonailog.com/more/travel/media/p-997ec259c61234048387.webp",
+  "https://antonailog.com/more/travel/media/p-b21712693d4b28e4dc2d.webp",
+  "https://antonailog.com/more/travel/media/p-d3da52f181a872eb4590.webp",
+  "https://antonailog.com/more/travel/media/p-839db283859765671eef.webp",
+  "https://antonailog.com/more/travel/media/p-ff7b4246fb103834b08c.webp",
+  "https://antonailog.com/more/travel/media/p-cc6f9548f89414d3dec8.webp",
+  "https://antonailog.com/more/travel/media/p-c3c7c278c1153e790e0c.webp",
+  "https://antonailog.com/more/travel/media/p-99c88a41a2fccbdafa21.webp",
+  "https://antonailog.com/more/travel/media/p-bed003ff04f9dfb97fcb.webp",
+  "https://antonailog.com/more/travel/media/p-5a62546485557a357d34.webp",
+  "https://antonailog.com/more/travel/media/p-b660ac5b7b613c5f23aa.webp",
+  "https://antonailog.com/more/travel/media/p-9d48b4e61e8196e13153.webp",
+  "https://antonailog.com/more/travel/media/p-3d8cc313a817b70a0510.webp",
+  "https://antonailog.com/more/travel/media/p-d8e7ff4cf3856bbdc092.webp",
+  "https://antonailog.com/more/travel/media/p-bdaf54a3a36743df5827.webp",
+  "https://antonailog.com/more/travel/media/p-2158db59791b707fe076.webp",
+  "https://antonailog.com/more/travel/media/p-fe15344112f1aa6142fb.webp",
+  "https://antonailog.com/more/travel/media/p-096699319d3e9a565b96.webp",
+  "https://antonailog.com/more/travel/media/p-48a2b6193686c0765154.webp",
+  "https://antonailog.com/more/travel/media/p-8c23f4e648baf351f7ab.webp",
+  "https://antonailog.com/more/travel/media/p-3a957c0023bb1caad75c.webp",
+  "https://antonailog.com/more/travel/media/p-519ffe0d56e6912ba423.webp",
+  "https://antonailog.com/more/travel/media/p-508af040ac55d4050c90.webp",
+  "https://antonailog.com/more/travel/media/p-247ac877e86104bfaaa2.webp",
+  "https://antonailog.com/more/travel/media/p-07bd2f882ca94aac438d.webp",
+  "https://antonailog.com/more/travel/media/p-5edc1487a968bce184c1.webp",
+  "https://antonailog.com/more/travel/media/p-707f6c0f813448fd67a2.webp",
+  "https://antonailog.com/more/travel/media/p-7f93935d3552c3b3a0e9.webp",
+  "https://antonailog.com/more/travel/media/p-5bbe6d9e73d27fd0f917.webp",
+  "https://antonailog.com/more/travel/media/p-e8a52ab5da4cd66be24e.webp",
+  "https://antonailog.com/more/travel/media/p-02e3d4792063ff85b70e.webp",
+  "https://antonailog.com/more/travel/media/p-e0b31c0b0dcaa7e0e9ab.webp",
+  "https://antonailog.com/more/travel/media/p-a1c824cee846af153e31.webp",
+  "https://antonailog.com/more/travel/media/p-9dee8ec7300360a19cba.webp",
+  "https://antonailog.com/more/travel/media/p-a8b9c213b810b75560c0.webp",
+  "https://antonailog.com/more/travel/media/p-59d651ad50e16fe5bca5.webp",
+  "https://antonailog.com/more/travel/media/p-b21ebefe00a72b1418df.webp",
+  "https://antonailog.com/more/travel/media/p-ba1c88cba6f7856e3260.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "多依树观景台",
+   "what": "看日出云海",
+   "loc": [
+    102.795856,
+    23.088996
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-64b438627717a148daf0.webp",
+    "https://antonailog.com/more/travel/media/p-0d1e3160f9c0dcdb36cc.webp",
+    "https://antonailog.com/more/travel/media/p-42d077a6af98d74a655a.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "坝达观景台",
+   "what": "看日落",
+   "loc": [
+    102.768614,
+    23.112249
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-3d9554bf88b980ade994.webp",
+    "https://antonailog.com/more/travel/media/p-c76d38613fda81ad4c90.webp",
+    "https://antonailog.com/more/travel/media/p-7cec9814a9375668cf19.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "老虎嘴观景台",
+   "what": "看日落",
+   "loc": [
+    102.745977,
+    23.073337
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-8c86c54647f95d09cd49.webp",
+    "https://antonailog.com/more/travel/media/p-43e63f01bca1e72db5e6.webp",
+    "https://antonailog.com/more/travel/media/p-15f219d3cad4fb70533b.webp"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "爱春村",
+   "what": "蓝梯田，可走进田埂",
+   "loc": [
+    102.826892,
+    23.085101
+   ],
+   "photos": []
+  },
+  {
+   "n": 5,
+   "name": "阿者科",
+   "what": "哈尼蘑菇房村",
+   "loc": [
+    102.822859,
+    23.084848
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-b3474d2d492277960b9b.webp",
+    "https://antonailog.com/more/travel/media/p-f43315fb68aed31de337.webp",
+    "https://antonailog.com/more/travel/media/p-208acae152e9d4593b9a.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "黄草岭",
+   "what": "看日出的村子",
+   "loc": [
+    102.73992,
+    23.112444
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-f5c63a37db1af898a78b.webp",
+    "https://antonailog.com/more/travel/media/p-9f7ae6a4cd26f97c60fc.webp",
+    "https://antonailog.com/more/travel/media/p-fd664620ba8e48e0a8bf.webp"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "新街镇",
+   "what": "元阳老县城，吃住选择多",
+   "loc": [
+    102.746234,
+    23.153433
+   ],
+   "photos": []
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "9-10是酒店四楼餐厅看到的云海，距离有一点点远，但是日出柔和的光线撒下来还是很惬意的。",
+   "问": null,
+   "点赞": 267,
+   "平台": "小红书",
+   "帖子": "元阳梯田照骗避坑！！！",
+   "链接": "https://www.xiaohongshu.com/explore/6983e92b0000000028009bf9",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "敲重点，个人觉得如果来就住多依树附近，早起走路可以看日出的那种距离",
+   "问": null,
+   "点赞": 267,
+   "平台": "小红书",
+   "帖子": "小红书·赵阿蛋",
+   "链接": "https://www.xiaohongshu.com/explore/6983e92b0000000028009bf9",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "梯田很美，淡季人少观景体验也很好。但是！ 晚上民宿附近吃的东西不多，就在民宿吃了，简直是黑店",
+   "问": null,
+   "点赞": 65,
+   "平台": "小红书",
+   "帖子": "避雷 元阳梯田",
+   "链接": "https://www.xiaohongshu.com/explore/6a82b78d000000002500e096",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "前一天还是泥黄色的梯田， 这几天下过一场水，整片慢慢变成蓝的。",
+   "问": null,
+   "点赞": 15,
+   "平台": "小红书",
+   "帖子": "元阳梯田12月｜梯田变蓝了 上午才看得到",
+   "链接": "https://www.xiaohongshu.com/explore/6b1a6f310000000009017fd6",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "12月或许不是最佳赏日落日出的时节，我们在元阳的两天，天气异常好，晚上尽管有风吹散了云层，但日出景观一般般，看不到太阳，只有霞光。",
+   "问": null,
+   "点赞": 10,
+   "平台": "小红书",
+   "帖子": "元阳梯田12月出行攻略",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "住多依树是个不错的选择，很多民宿有露台和天台，稍高位置且东向的房子不用专门一大早去观景台就能拍日出了。",
+   "问": null,
+   "点赞": 10,
+   "平台": "小红书",
+   "帖子": "小红书·文又又",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "图7是客栈老板给我做的汤圆，那天是他们的冬月节。",
+   "问": null,
+   "点赞": 10,
+   "平台": "小红书",
+   "帖子": "元阳梯田 无车无团自由行 12.20实况",
+   "链接": "https://www.xiaohongshu.com/explore/695cca7b000000000a031e22",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "爱春蓝梯田很值得去，人可以直接走进水田坝埂上，好玩，还可以拍倒影，无人机跟拍也很有趣。天气好的话，上午一般9-11点就能拍出片了，不同角度能拍出不一样的蓝。",
+   "问": null,
+   "点赞": 10,
+   "平台": "小红书",
+   "帖子": "小红书·文又又",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "从建水早点出发的话，大约11点半能到达阿者科(就是蘑菇屋那里)，门票30元，这里其实是个古村子，房子挺有特色的，拍照也好看有趣，还可以找个带露台的餐厅吃饭",
+   "问": null,
+   "点赞": 10,
+   "平台": "小红书",
+   "帖子": "小红书·文又又",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "村子不大，但有些些废腿，有一小段路是大石头斜坡路，不过可以选择走\"好走的路\"，进了村子有指示牌的。",
+   "问": null,
+   "点赞": 10,
+   "平台": "小红书",
+   "帖子": "小红书·文又又",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "关于观日落的坝达观景台，门票70元，由于我们去得稍晚就没有进去了，无人机拍了一下，并无惊喜，应该是灌水量和季节的原因吧，看到小红书上有些照片还是很震撼的。",
+   "问": null,
+   "点赞": 10,
+   "平台": "小红书",
+   "帖子": "小红书·文又又",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我们这次住多依树，下午3-5点，找好机位，能拍出梯田金光闪闪的照片，也很好看的",
+   "问": null,
+   "点赞": 10,
+   "平台": "小红书",
+   "帖子": "小红书·文又又",
+   "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "今天早上本来以为要翻车了 刚出门飘了点小雨，雾大到连田埂都看不清，我都准备打道回府了 结果雨停了没十分钟，天直接放晴！ 云海顺着山谷往梯田上漫，朝霞把云边和水面都染成暖橙色",
+   "问": null,
+   "点赞": 7,
+   "平台": "小红书",
+   "帖子": "小红书·哈尼梯田小马哥日记（本地人，做梯田直播，带推广性质）",
+   "链接": "https://www.xiaohongshu.com/explore/6b20d20a0000000013009f89",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "有次带摄友出去拍元阳梯田日出，他们跟我吐槽：“观景台那边为了抢机位天天吵来吵去的，烦得很",
+   "问": null,
+   "点赞": 2,
+   "平台": "小红书",
+   "帖子": "元阳梯田拍日出，知道这个机位的估计没几个",
+   "链接": "https://www.xiaohongshu.com/explore/6b212a73000000000402444b",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "爱春兰到了你即时买了景区通票也要收费，而且本地司机还帮着说要二次收费。 以后不必来了，也是服了，开眼了。",
+   "问": null,
+   "点赞": 2,
+   "平台": "小红书",
+   "帖子": "爱春蓝梯田二次收费大家避雷",
+   "链接": "https://www.xiaohongshu.com/explore/6b1615b600000000040192e4",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "12月12日的这个早晨阴沉沉的，不如前几天来那么明媚。没有邂逅日出，倒也没觉得遗憾。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "小红书笔记",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d61cb00000000040196b3",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "⚠️梯田灌水期每天早上都要堵车，建议住多依树观景台附近民宿的小伙伴早上就不要开车了，步行前往观景。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·采采卷耳（回答「只有两天时间，游览元阳梯田够吗？」）",
+   "链接": "https://www.zhihu.com/question/2029325265667387879/answer/2045274228002378765",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我们一次就巧遇多依树梯田日出云海。那壮丽梦幻的宏大场面至今仍是旅行记忆中的高光。确实一生值得到一次多依树。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·采采卷耳",
+   "链接": "https://www.zhihu.com/question/2029325265667387879/answer/2045274228002378765",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我这次住的红河十二庄园·香典的套餐不光包括了早餐，同样还包括有一份正餐，促销价格在千元一晚左右，除了景观好之外，更重要的是，酒店还备有地暖，冬季入住晚上也不会冷。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·松鹤（十二月去，文风像合作推广）",
+   "链接": "https://www.zhihu.com/question/337576452/answer/2807805564",
+   "时间": "2022-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "其实比起蓝，这里更让我难忘的是梯田的位置。在爱春，人能身处梯田中，四面八方的梯田围绕着自己，同时也向天地间铺展开来。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·采采卷耳",
+   "链接": "https://www.zhihu.com/question/2029325265667387879/answer/2045274228002378765",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "最后6点去看日落老虎嘴梯田，这个如果不买观景台门票是被网子隔住的，基本看不到。我们在观景台里面从太阳快落山等到7点多太阳完全下去，这梯田颜色没有变化，一直黑不溜秋的，完全看不到网上的那些照片的感觉，我感觉很多好看的照片都是长焦放大到局部，你整体去看梯田大景就很一般。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "元阳梯田壁垒 70块花了 毛都没看到",
+   "链接": "https://www.xiaohongshu.com/explore/698b5ff9000000001b016f6d",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "建水开了俩小时过来，70块门票+坝达日落剧堵的小公路，换来图1-3的照骗，还全是人。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "元阳梯田照骗避坑！！！",
+   "链接": "https://www.xiaohongshu.com/explore/6983e92b0000000028009bf9",
+   "时间": "2026-02",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7669714343572205297",
+   "title": "有机会你一定要去一次 这里不是风景，是大地写给天空的情书",
+   "likes": 8714,
+   "saves": 731,
+   "cover": "https://antonailog.com/more/travel/media/p-ec3b098a86df1662aa04.webp",
+   "by": "詩和遠方",
+   "href": "https://www.douyin.com/video/7669714343572205297",
+   "dur": 222
+  },
+  {
+   "kind": "抖音",
+   "id": "7686685253960293595",
+   "title": "元阳梯田，赴一场秋日之约",
+   "likes": 2413,
+   "saves": 354,
+   "cover": "https://antonailog.com/more/travel/media/p-446bd7fd5b6e02713a00.webp",
+   "by": "猪猪",
+   "href": "https://www.douyin.com/video/7686685253960293595",
+   "dur": 20
+  },
+  {
+   "kind": "抖音",
+   "id": "7709828081696197113",
+   "title": "都是来元阳多依树景区看日出的，虽然天公不作美，日出没看到，但清晨7点的梯田美景同样令人陶醉",
+   "likes": 1531,
+   "saves": 270,
+   "cover": "https://antonailog.com/more/travel/media/p-e06f1204c490214ef781.webp",
+   "by": "流年依旧",
+   "href": "https://www.douyin.com/video/7709828081696197113",
+   "dur": 15
+  },
+  {
+   "kind": "抖音",
+   "id": "7664924697709278330",
+   "title": "云上梯田，热情彝乡",
+   "likes": 1215,
+   "saves": 247,
+   "cover": "https://antonailog.com/more/travel/media/p-64404121934e931f09ec.webp",
+   "by": "小行迹🇨🇳",
+   "href": "https://www.douyin.com/video/7664924697709278330",
+   "dur": 57
+  },
+  {
+   "kind": "抖音",
+   "id": "7715293916308876618",
+   "title": "世界文化遗产，中国元阳哈尼梯田。中国绝美山水画。每天被景色治愈！",
+   "likes": 1197,
+   "saves": 148,
+   "cover": "https://antonailog.com/more/travel/media/p-3746d6bb6cbf931e3996.webp",
+   "by": "虎哥万里行（关必回）",
+   "href": "https://www.douyin.com/video/7715293916308876618",
+   "dur": 37
+  },
+  {
+   "kind": "抖音",
+   "id": "7668112767085301753",
+   "title": "红歌响起，山河如画",
+   "likes": 1181,
+   "saves": 54,
+   "cover": "https://antonailog.com/more/travel/media/p-104c08d1f463b39ef44f.webp",
+   "by": "时光映画",
+   "href": "https://www.douyin.com/video/7668112767085301753",
+   "dur": 17
+  },
+  {
+   "kind": "抖音",
+   "id": "7713587051736932435",
+   "title": "大地的诗篇——元阳梯田！那是哈尼人千年的时光勋章",
+   "likes": 985,
+   "saves": 81,
+   "cover": "https://antonailog.com/more/travel/media/p-41aa3976a49bc35d36d6.webp",
+   "by": "雪姐航拍",
+   "href": "https://www.douyin.com/video/7713587051736932435",
+   "dur": 42
+  },
+  {
+   "kind": "B站",
+   "id": "BV1at4y1N7Qq",
+   "title": "雕塑山岭，大地之镜——世界遗产·红河哈尼梯田（完整版）|《美丽云南》（第三季）",
+   "plays": 41823,
+   "at": "2022-11",
+   "see": "5 分钟讲哈尼人怎么用森林、村寨、水渠、梯田养了一千多年",
+   "cover": "https://antonailog.com/more/travel/media/p-80e0181771e954d6f3b4.webp",
+   "href": "https://www.bilibili.com/video/BV1at4y1N7Qq"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1MV411v7tn",
+   "title": "云南原始村落阿者科，哈尼族蘑菇房独一无二，万亩梯田堪称世界奇观",
+   "plays": 34228,
+   "at": "2021-03",
+   "see": "村里的蘑菇房和村民生活",
+   "cover": "https://antonailog.com/more/travel/media/p-bf1bfe2fd03267609e18.webp",
+   "href": "https://www.bilibili.com/video/BV1MV411v7tn"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1kH4y1j7av",
+   "title": "【4K】云南元阳梯田-坝达-多依树-老鹰嘴-大瓦遮日出日落",
+   "plays": 1260,
+   "at": "2024-03",
+   "see": "天气好时日出日落的样子（摄影作品，比肉眼看到的更出彩）",
+   "cover": "https://antonailog.com/more/travel/media/p-1d47226b0d7c2c503aaf.webp",
+   "href": "https://www.bilibili.com/video/BV1kH4y1j7av"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1Dg4y1674P",
+   "title": "元阳梯田三日攻略：老虎嘴日落、箐口云海、坝达日落、多依树日出、蓝色梯田、阿者科",
+   "plays": 757,
+   "at": "2023-12",
+   "see": "十二月去的三天，几个日出日落点各是什么样",
+   "cover": "https://antonailog.com/more/travel/media/p-b578c7face327dd91921.webp",
+   "href": "https://www.bilibili.com/video/BV1Dg4y1674P"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1rA2LBbE4m",
+   "title": "云南冬季限定版天空之镜——元阳梯田（附攻略）",
+   "plays": 518,
+   "at": "2025-12",
+   "see": "去年十二月灌水后的样子",
+   "cover": "https://antonailog.com/more/travel/media/p-0c2ac26f7cbf417ca8dd.webp",
+   "href": "https://www.bilibili.com/video/BV1rA2LBbE4m"
+  },
+  {
+   "kind": "B站",
+   "id": "BV11PrRBYEz7",
+   "title": "滇2026-4，美丽的元阳梯田，从日出看到日落",
+   "plays": 230,
+   "at": "2026-01",
+   "see": "今年一月普通游客视角的一整天，不是摄影大片",
+   "cover": "https://antonailog.com/more/travel/media/p-1b8b4a45c64fb1445fc7.webp",
+   "href": "https://www.bilibili.com/video/BV11PrRBYEz7"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "元阳梯田照骗避坑！！！",
+   "likes": 267,
+   "href": "https://www.xiaohongshu.com/explore/6983e92b0000000028009bf9"
+  },
+  {
+   "title": "元阳梯田壁垒 70块花了 毛都没看到",
+   "likes": 172,
+   "href": "https://www.xiaohongshu.com/explore/698b5ff9000000001b016f6d"
+  },
+  {
+   "title": "太阳一出来，整片元阳梯田就变成了三千面镜子🌅 云海先把山谷填",
+   "likes": 85,
+   "href": "https://www.xiaohongshu.com/explore/6b19363f0000000012039069"
+  },
+  {
+   "title": "避雷 元阳梯田",
+   "likes": 65,
+   "href": "https://www.xiaohongshu.com/explore/6a82b78d000000002500e096"
+  },
+  {
+   "title": "别人拍的元阳梯田和我看到的",
+   "likes": 40,
+   "href": "https://www.xiaohongshu.com/explore/6a86c96c000000002202e3c5"
+  },
+  {
+   "title": "避雷",
+   "likes": 39,
+   "href": "https://www.xiaohongshu.com/explore/69c3c653000000001a02c45f"
+  },
+  {
+   "title": "一个对睡眠非常非常非常敏感的人～ 此时在元阳梯田～稻田理想民",
+   "likes": 36,
+   "href": "https://www.xiaohongshu.com/explore/69838ecd000000000a02ed7b"
+  },
+  {
+   "title": "元阳梯田真的值得来吗？",
+   "likes": 23,
+   "href": "https://www.xiaohongshu.com/explore/6b16b0cf000000000b03bab7"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "看",
+   "名字": "多依树看日出和云海",
+   "副题": "",
+   "为什么": "全看天气，雾大阴天一片白；留两三个早上更稳",
+   "花费短": "观景台门票约 70 元/人",
+   "预订短": "门票现场买",
+   "花费": "观景台门票约 70 元/人（说法不一，见「要小心的」）；两人约 140 元。",
+   "耗时": "一个清早（6:50–9:30）",
+   "预订": "门票现场买；住多依树附近要提前订客栈",
+   "小心": "能不能看到日出云海全看当天天气，阴天、大雾可能什么都看不见，留两三个早上更稳。观景台日出时人多、摄影的人抢机位。门票说法不一：有人说「70块买了三个观景台联票」（2026-02），有人说「每个梯田都收70元」（2026-03），以现场为准。",
+   "正文": "天没亮站在观景台上，下面是一整面山坡的水田，云海先填满山谷，太阳一出来，几千块水面一块块被照亮，颜色从灰蓝变成金橙。好的时候是这辈子少见的景色；雾太大或者阴天，就是一片白，什么都看不到。住在多依树附近的客栈，有的从房间露台就能看。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-64b438627717a148daf0.webp",
+    "https://antonailog.com/more/travel/media/p-0d1e3160f9c0dcdb36cc.webp",
+    "https://antonailog.com/more/travel/media/p-42d077a6af98d74a655a.webp"
+   ],
+   "地图": [
+    1
+   ],
+   "视频": [
+    "BV1Dg4y1674P",
+    "BV1kH4y1j7av",
+    "BV1at4y1N7Qq"
+   ],
+   "原话": [
+    {
+     "原话": "9-10是酒店四楼餐厅看到的云海，距离有一点点远，但是日出柔和的光线撒下来还是很惬意的。",
+     "点赞": 267,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6983e92b0000000028009bf9"
+    },
+    {
+     "原话": "12月或许不是最佳赏日落日出的时节，我们在元阳的两天，天气异常好，晚上尽管有风吹散了云层，但日出景观一般般，看不到太阳，只有霞光。",
+     "点赞": 10,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1"
+    },
+    {
+     "原话": "今天早上本来以为要翻车了 刚出门飘了点小雨，雾大到连田埂都看不清，我都准备打道回府了 结果雨停了没十分钟，天直接放晴！ 云海顺着山谷往梯田上漫，朝霞把云边和水面都染成暖橙色",
+     "点赞": 7,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b20d20a0000000013009f89"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "住",
+   "名字": "住梯田边的客栈，从露台看日出",
+   "副题": "",
+   "为什么": "选东向高处的房；山里吃饭少、民宿餐贵，确认有取暖",
+   "花费短": "价格还没查到",
+   "预订短": "要提前订",
+   "花费": "未查到十二月实价，待补",
+   "耗时": "两晚",
+   "预订": "要，一线景观房少",
+   "小心": "山里吃饭选择少，民宿餐贵。不是所有景观房都能把车开到门口，要提前问停车场到房间的距离和有没有接驳（小红书 2026-12）。冬天山上冷，要确认房间有取暖。",
+   "正文": "多依树、黄草岭一带有不少带露台、天台的客栈，东向高处的房间不用摸黑去观景台，醒来在床边或天台就能看日出云海。这是元阳最适合「不赶」的玩法：住两晚，哪天天好哪天看。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-64b438627717a148daf0.webp",
+    "https://antonailog.com/more/travel/media/p-0d1e3160f9c0dcdb36cc.webp",
+    "https://antonailog.com/more/travel/media/p-42d077a6af98d74a655a.webp",
+    "https://antonailog.com/more/travel/media/p-f5c63a37db1af898a78b.webp",
+    "https://antonailog.com/more/travel/media/p-9f7ae6a4cd26f97c60fc.webp",
+    "https://antonailog.com/more/travel/media/p-fd664620ba8e48e0a8bf.webp"
+   ],
+   "地图": [
+    1,
+    6
+   ],
+   "视频": [],
+   "原话": [
+    {
+     "原话": "敲重点，个人觉得如果来就住多依树附近，早起走路可以看日出的那种距离",
+     "点赞": 267,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6983e92b0000000028009bf9"
+    },
+    {
+     "原话": "梯田很美，淡季人少观景体验也很好。但是！ 晚上民宿附近吃的东西不多，就在民宿吃了，简直是黑店",
+     "点赞": 65,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a82b78d000000002500e096"
+    },
+    {
+     "原话": "住多依树是个不错的选择，很多民宿有露台和天台，稍高位置且东向的房子不用专门一大早去观景台就能拍日出了。",
+     "点赞": 10,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "玩",
+   "名字": "走进爱春蓝梯田的田埂",
+   "副题": "",
+   "为什么": "上午9–11点才是蓝的；通票外村民另收费",
+   "花费短": "村民收几块钱进田",
+   "预订短": "不用订",
+   "花费": "村民收几块钱进田（小红书 2026-02 提到 5 元）；路边停车给村民 5 元（小红书 2026-12）。有人遇到买了通票还要再交钱。",
+   "耗时": "一两个小时",
+   "预订": "不用",
+   "小心": "通票之外村民另收费，有人不满；田埂窄、湿滑。",
+   "正文": "爱春村附近的一片梯田，上午光线下水面是蓝色的，人可以直接走到水田田埂上，看自己的倒影，比站在观景台上隔着网看更有参与感。十二月上午 9–11 点最好。",
+   "图": [],
+   "地图": [
+    4
+   ],
+   "视频": [
+    "BV1rA2LBbE4m"
+   ],
+   "原话": [
+    {
+     "原话": "前一天还是泥黄色的梯田， 这几天下过一场水，整片慢慢变成蓝的。",
+     "点赞": 15,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1a6f310000000009017fd6"
+    },
+    {
+     "原话": "爱春蓝梯田很值得去，人可以直接走进水田坝埂上，好玩，还可以拍倒影，无人机跟拍也很有趣。天气好的话，上午一般9-11点就能拍出片了，不同角度能拍出不一样的蓝。",
+     "点赞": 10,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1"
+    },
+    {
+     "原话": "爱春兰到了你即时买了景区通票也要收费，而且本地司机还帮着说要二次收费。 以后不必来了，也是服了，开眼了。",
+     "点赞": 2,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1615b600000000040192e4"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "逛",
+   "名字": "阿者科",
+   "副题": "住着人的哈尼蘑菇房村",
+   "为什么": "门票30元，有段大石头坡路；近期评价只找到一位",
+   "花费短": "门票 30 元/人",
+   "预订短": "不用订",
+   "花费": "门票 30 元/人（小红书 2026-12）。",
+   "耗时": "两三个小时",
+   "预订": "不用",
+   "小心": "只找到一位近期去过的人的原话，缺独立的负面评价；有没有商业化、值不值 30 元，待补。",
+   "正文": "梯田中间的哈尼族老村子，房子是土墙茅草顶的「蘑菇房」，村里人还在种田养鸭。村子不大，有一段石头坡路，有带露台的餐厅可以对着梯田吃饭。这是元阳最能看到「人怎么在梯田里生活」的地方。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-b3474d2d492277960b9b.webp",
+    "https://antonailog.com/more/travel/media/p-f43315fb68aed31de337.webp",
+    "https://antonailog.com/more/travel/media/p-208acae152e9d4593b9a.webp"
+   ],
+   "地图": [
+    5
+   ],
+   "视频": [
+    "BV17V4y1L7kx",
+    "BV1MV411v7tn"
+   ],
+   "原话": [
+    {
+     "原话": "从建水早点出发的话，大约11点半能到达阿者科(就是蘑菇屋那里)，门票30元，这里其实是个古村子，房子挺有特色的，拍照也好看有趣，还可以找个带露台的餐厅吃饭",
+     "点赞": 10,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1"
+    },
+    {
+     "原话": "村子不大，但有些些废腿，有一小段路是大石头斜坡路，不过可以选择走\"好走的路\"，进了村子有指示牌的。",
+     "点赞": 10,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "坝达、老虎嘴看日落",
+   "副题": "",
+   "为什么": "照片多是长焦局部，有人等到天黑梯田「黑不溜秋」",
+   "花费短": "坝达观景台 70 元/人",
+   "预订短": "不用订",
+   "花费": "坝达观景台 70 元/人（小红书 2026-12）。",
+   "耗时": "一个下午到傍晚",
+   "预订": "不用",
+   "小心": "网上照片多是长焦拍局部，肉眼看全景会觉得平。日落时段路窄车多、私家车停路上。",
+   "正文": "坝达和老虎嘴是看日落的观景台，下午太阳斜照，水田一层层泛光。这是吐槽最集中的地方：去晚了光线平、颜色不变，梯田「黑不溜秋」，和网上的长焦照片差很远；路窄，日落时堵车。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-3d9554bf88b980ade994.webp",
+    "https://antonailog.com/more/travel/media/p-c76d38613fda81ad4c90.webp",
+    "https://antonailog.com/more/travel/media/p-7cec9814a9375668cf19.webp",
+    "https://antonailog.com/more/travel/media/p-8c86c54647f95d09cd49.webp",
+    "https://antonailog.com/more/travel/media/p-43e63f01bca1e72db5e6.webp",
+    "https://antonailog.com/more/travel/media/p-15f219d3cad4fb70533b.webp"
+   ],
+   "地图": [
+    2,
+    3
+   ],
+   "视频": [
+    "BV11PrRBYEz7"
+   ],
+   "原话": [
+    {
+     "原话": "关于观日落的坝达观景台，门票70元，由于我们去得稍晚就没有进去了，无人机拍了一下，并无惊喜，应该是灌水量和季节的原因吧，看到小红书上有些照片还是很震撼的。",
+     "点赞": 10,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1"
+    },
+    {
+     "原话": "我们这次住多依树，下午3-5点，找好机位，能拍出梯田金光闪闪的照片，也很好看的",
+     "点赞": 10,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1b775b000000001203c1a1"
+    },
+    {
+     "原话": "最后6点去看日落老虎嘴梯田，这个如果不买观景台门票是被网子隔住的，基本看不到。我们在观景台里面从太阳快落山等到7点多太阳完全下去，这梯田颜色没有变化，一直黑不溜秋的，完全看不到网上的那些照片的感觉，我感觉很多好看的照片都是长焦放大到局部，你整体去看梯田大景就很一般。",
+     "点赞": 0,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/698b5ff9000000001b016f6d"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "住景观客栈，露台上等日出，不用摸黑去观景台",
+    "弊": "清早冷，要早起"
+   },
+   "吃": {
+    "等级": "",
+    "利": "阿者科有带露台的餐厅，对着梯田吃饭",
+    "弊": "山里吃饭选择少，有人吐槽民宿餐「黑店」"
+   },
+   "风景": {
+    "等级": "",
+    "利": "十二月灌水，云海日出照在层层水面上",
+    "弊": "全看天气，雾大阴天可能什么都看不见"
+   },
+   "人文": {
+    "等级": "",
+    "利": "哈尼人开了一千多年的梯田，比古镇真实",
+    "弊": ""
+   }
+  },
+  "介意": [
+   "建水进山约2.5小时，盘山路急弯多、路窄",
+   "观景台抢机位，日落时坝达小路剧堵、全是人",
+   "爱春蓝梯田买了通票，村民还二次收费"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 14.6,
+   "lo": 6.1,
+   "sh": 9.6,
+   "hu": 79,
+   "wind": 5.3,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 13.8,
+   "lo": 5.8,
+   "sh": 7.6,
+   "hu": 83,
+   "wind": 6.5,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 13.6,
+   "lo": 6.6,
+   "sh": 7.8,
+   "hu": 83,
+   "wind": 6.0,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 13.6,
+   "lo": 6.3,
+   "sh": 8.2,
+   "hu": 83,
+   "wind": 5.8,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 12.8,
+   "lo": 5.9,
+   "sh": 7.2,
+   "hu": 85,
+   "wind": 6.4,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 12.8,
+   "lo": 5.5,
+   "sh": 8.2,
+   "hu": 82,
+   "wind": 7.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 13.8,
+   "lo": 5.3,
+   "sh": 9.0,
+   "hu": 80,
+   "wind": 4.9,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 12.8,
+   "lo": 6.1,
+   "sh": 6.0,
+   "hu": 84,
+   "wind": 5.3,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 13.5,
+   "lo": 5.5,
+   "sh": 7.4,
+   "hu": 84,
+   "wind": 5.8,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 14.1,
+   "lo": 6.1,
+   "sh": 8.6,
+   "hu": 82,
+   "wind": 6.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 13.9,
+   "lo": 5.8,
+   "sh": 8.4,
+   "hu": 80,
+   "wind": 5.7,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 13.0,
+   "lo": 5.7,
+   "sh": 6.2,
+   "hu": 83,
+   "wind": 6.5,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 13.3,
+   "lo": 6.0,
+   "sh": 7.3,
+   "hu": 84,
+   "wind": 7.2,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 12.7,
+   "lo": 5.9,
+   "sh": 6.8,
+   "hu": 84,
+   "wind": 6.4,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 13.3,
+   "lo": 5.8,
+   "sh": 7.5,
+   "hu": 83,
+   "wind": 7.3,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 13.7,
+   "lo": 5.6,
+   "sh": 8.8,
+   "hu": 81,
+   "wind": 6.3,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 12.1,
+   "lo": 4.8,
+   "sh": 6.6,
+   "hu": 84,
+   "wind": 6.6,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 11.1,
+   "lo": 4.4,
+   "sh": 6.1,
+   "hu": 84,
+   "wind": 6.7,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 11.3,
+   "lo": 4.3,
+   "sh": 7.0,
+   "hu": 83,
+   "wind": 7.0,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 11.5,
+   "lo": 3.5,
+   "sh": 7.8,
+   "hu": 81,
+   "wind": 7.3,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 11.3,
+   "lo": 4.0,
+   "sh": 7.4,
+   "hu": 81,
+   "wind": 6.9,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 11.9,
+   "lo": 3.5,
+   "sh": 8.2,
+   "hu": 80,
+   "wind": 7.7,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 12.6,
+   "lo": 3.8,
+   "sh": 8.8,
+   "hu": 78,
+   "wind": 7.0,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 12.0,
+   "lo": 3.9,
+   "sh": 8.5,
+   "hu": 80,
+   "wind": 7.7,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 12.2,
+   "lo": 4.1,
+   "sh": 8.3,
+   "hu": 80,
+   "wind": 7.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 13.5,
+   "lo": 4.5,
+   "sh": 9.0,
+   "hu": 79,
+   "wind": 5.8,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 11.4,
+   "lo": 4.6,
+   "sh": 5.8,
+   "hu": 86,
+   "wind": 6.1,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 11.7,
+   "lo": 4.7,
+   "sh": 6.5,
+   "hu": 86,
+   "wind": 6.0,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 12.0,
+   "lo": 4.8,
+   "sh": 7.0,
+   "hu": 84,
+   "wind": 6.3,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 11.2,
+   "lo": 4.0,
+   "sh": 6.5,
+   "hu": 86,
+   "wind": 5.9,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 10.3,
+   "lo": 4.0,
+   "sh": 4.9,
+   "hu": 87,
+   "wind": 5.1,
+   "rate": 10
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 11.8,
+   "lo": 4.6,
+   "sh": 6.7,
+   "hu": 86,
+   "wind": 5.0,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 11.9,
+   "lo": 5.2,
+   "sh": 6.4,
+   "hu": 88,
+   "wind": 5.0,
+   "rate": 10
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 12.1,
+   "lo": 5.0,
+   "sh": 7.3,
+   "hu": 87,
+   "wind": 6.0,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 12.2,
+   "lo": 4.2,
+   "sh": 7.1,
+   "hu": 87,
+   "wind": 7.2,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 13.2,
+   "lo": 4.6,
+   "sh": 8.9,
+   "hu": 82,
+   "wind": 6.6,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 12.8,
+   "lo": 4.8,
+   "sh": 8.5,
+   "hu": 83,
+   "wind": 7.4,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 12.7,
+   "lo": 5.0,
+   "sh": 8.4,
+   "hu": 84,
+   "wind": 6.6,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 11.9,
+   "lo": 4.8,
+   "sh": 6.3,
+   "hu": 85,
+   "wind": 6.9,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 12.1,
+   "lo": 4.2,
+   "sh": 7.4,
+   "hu": 83,
+   "wind": 6.5,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 11.9,
+   "lo": 4.2,
+   "sh": 7.1,
+   "hu": 83,
+   "wind": 6.6,
+   "rate": 40
+  }
+ ]
+}

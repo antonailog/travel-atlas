@@ -1,0 +1,83 @@
+/* Transitions.dev — Tabs sliding (namespaced to transitions-tabs-sliding) */
+
+.transitions-tabs-sliding-scope {
+  --transitions-tabs-sliding-dur: 250ms;
+  --transitions-tabs-sliding-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transitions-tabs-sliding-text-muted: rgba(15, 15, 15, 0.72);
+  --transitions-tabs-sliding-text-active: #0f0f0f;
+  --transitions-tabs-sliding-bar-bg: #f1f1f1;
+  --transitions-tabs-sliding-pill-bg: #ffffff;
+  --transitions-tabs-sliding-pill-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.dark .transitions-tabs-sliding-scope {
+  --transitions-tabs-sliding-text-muted: rgba(255, 255, 255, 0.65);
+  --transitions-tabs-sliding-text-active: #ffffff;
+  --transitions-tabs-sliding-bar-bg: rgba(255, 255, 255, 0.08);
+  --transitions-tabs-sliding-pill-bg: #262626;
+  --transitions-tabs-sliding-pill-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.transitions-tabs-sliding-tabs {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 48px;
+  background: var(--transitions-tabs-sliding-bar-bg);
+}
+
+.transitions-tabs-sliding-tab {
+  position: relative;
+  appearance: none;
+  border: 0;
+  background: transparent;
+  height: 30px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 22px;
+  color: var(--transitions-tabs-sliding-text-muted);
+  cursor: pointer;
+  border-radius: 48px;
+  z-index: 1;
+  white-space: nowrap;
+  user-select: none;
+  transition: color var(--transitions-tabs-sliding-dur) var(--transitions-tabs-sliding-ease);
+}
+
+.transitions-tabs-sliding-tab:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.transitions-tabs-sliding-tab:not([aria-selected="true"]):hover,
+.transitions-tabs-sliding-tab[aria-selected="true"] {
+  color: var(--transitions-tabs-sliding-text-active);
+}
+
+.transitions-tabs-sliding-pill {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  height: 30px;
+  width: 0;
+  background: var(--transitions-tabs-sliding-pill-bg);
+  box-shadow: var(--transitions-tabs-sliding-pill-shadow);
+  border-radius: 48px;
+  transform: translateX(0);
+  transition:
+    transform var(--transitions-tabs-sliding-dur) var(--transitions-tabs-sliding-ease),
+    width var(--transitions-tabs-sliding-dur) var(--transitions-tabs-sliding-ease);
+  will-change: transform, width;
+  z-index: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .transitions-tabs-sliding-pill,
+  .transitions-tabs-sliding-tab {
+    transition: none !important;
+  }
+}

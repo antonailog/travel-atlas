@@ -1,0 +1,1496 @@
+{
+ "key": "腾冲",
+ "prov": "云南",
+ "region": "云南",
+ "lead": "滇西边上一个靠火山和地热出名的小城：冬天白天暖阳、早晚凉，每天找一家温泉泡着，住在和顺这种侨乡老镇里吃饵丝，是很「疗养」的一种玩法；代价是远，部分航线需要中转。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "驼峰机场或保山换车",
+   "full": "可以直飞腾冲驼峰机场，或在昆明转机，昆明至腾冲的飞行时间约 1 小时。也可以从昆明坐动车到保山，再换公路交通前往腾冲，需另查接驳班次。"
+  },
+  {
+   "k": "建议",
+   "v": "3–4 天",
+   "full": "3–4 天。和顺住两三晚，每天一个温泉加一个点（热海、火山、早市），不赶。因为来回路上就要各花大半天，少于 3 天不划算。"
+  },
+  {
+   "k": "人和价格",
+   "v": "下旬人少，元旦是另一波高峰",
+   "full": "十二月是银杏季尾巴，月初银杏村堵车，下旬人会少；元旦和春节是另一波高峰（春节有人提到火山公园「排队人挺多」）。热海这种大景区「一天接待几千人」（B站评论，2026-02）。元旦房价未查到。"
+  },
+  {
+   "k": "要注意",
+   "v": "和顺主街被吐槽「全是义乌小商品」，去过丽江会觉似曾相识",
+   "full": "和顺主街被吐槽「全是义乌小商品」，去过丽江会觉似曾相识；热海一天接待几千人，泡汤要早去；银杏村要「消费入座」才能拍好位置，私人拉客多"
+  }
+ ],
+ "center": [
+  98.466714,
+  25.03342511111111
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-f0de38c5a9ef3d56b3d3.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-747fe1635b563fced962.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-a7b1eb8e12a4a5f7a2ed.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-61a0b73d230a85f16b20.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-ec9445a871df2f82db14.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 90,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-61a0b73d230a85f16b20.webp",
+  "https://antonailog.com/more/travel/media/p-ec9445a871df2f82db14.webp",
+  "https://antonailog.com/more/travel/media/p-84d1e655e51a38046078.webp",
+  "https://antonailog.com/more/travel/media/p-9fa7a4745949b49b7f09.webp",
+  "https://antonailog.com/more/travel/media/p-bcef157dd6c6863c132a.webp",
+  "https://antonailog.com/more/travel/media/p-f012cb5d4e6a09604d54.webp",
+  "https://antonailog.com/more/travel/media/p-aed5699a9b0a588029a7.webp",
+  "https://antonailog.com/more/travel/media/p-0265b8416b4d5388a6d8.webp",
+  "https://antonailog.com/more/travel/media/p-efea4bc006cd47377ca8.webp",
+  "https://antonailog.com/more/travel/media/p-456336c1f3bcd5de960d.webp",
+  "https://antonailog.com/more/travel/media/p-275213e0c624094f056c.webp",
+  "https://antonailog.com/more/travel/media/p-747fe1635b563fced962.webp",
+  "https://antonailog.com/more/travel/media/p-2c807c16014f24e0503e.webp",
+  "https://antonailog.com/more/travel/media/p-ca4f8f852c8634b4f22f.webp",
+  "https://antonailog.com/more/travel/media/p-72cfd0665e645814201f.webp",
+  "https://antonailog.com/more/travel/media/p-abeead49aff00d51e482.webp",
+  "https://antonailog.com/more/travel/media/p-e74dad264d9f13b394bd.webp",
+  "https://antonailog.com/more/travel/media/p-20b211b286c7b3dd3aad.webp",
+  "https://antonailog.com/more/travel/media/p-f1defdfbbcd81e8257cd.webp",
+  "https://antonailog.com/more/travel/media/p-a273acc5e10c94cf696e.webp",
+  "https://antonailog.com/more/travel/media/p-1d52147bf154c6de8b8d.webp",
+  "https://antonailog.com/more/travel/media/p-1b7a7a93ea2e6f6234a7.webp",
+  "https://antonailog.com/more/travel/media/p-bf16612e992a10342f2c.webp",
+  "https://antonailog.com/more/travel/media/p-4350bcd96deb5acd2463.webp",
+  "https://antonailog.com/more/travel/media/p-896f715f37c0f09aeba1.webp",
+  "https://antonailog.com/more/travel/media/p-382fcd9d773ebc3c1840.webp",
+  "https://antonailog.com/more/travel/media/p-ea3e48ed25cf0615f648.webp",
+  "https://antonailog.com/more/travel/media/p-571339d1009dd30b4600.webp",
+  "https://antonailog.com/more/travel/media/p-e9972f925fb7f11da105.webp",
+  "https://antonailog.com/more/travel/media/p-544d5c2c91e8f13ee0dd.webp",
+  "https://antonailog.com/more/travel/media/p-cf479c2d5ae9d21ff408.webp",
+  "https://antonailog.com/more/travel/media/p-c1c1e48b4afbcd7daa6c.webp",
+  "https://antonailog.com/more/travel/media/p-344f3dc9f608094542f7.webp",
+  "https://antonailog.com/more/travel/media/p-535108bad0309be32c61.webp",
+  "https://antonailog.com/more/travel/media/p-55c9c4ecf069f8dc7ae1.webp",
+  "https://antonailog.com/more/travel/media/p-efa88b46c407783c168d.webp",
+  "https://antonailog.com/more/travel/media/p-3b61611a03e382d6ff80.webp",
+  "https://antonailog.com/more/travel/media/p-baaff86a89aa315911ae.webp",
+  "https://antonailog.com/more/travel/media/p-1ea47da78040f3948f56.webp",
+  "https://antonailog.com/more/travel/media/p-f0de38c5a9ef3d56b3d3.webp",
+  "https://antonailog.com/more/travel/media/p-11835639bdb9f5086d2a.webp",
+  "https://antonailog.com/more/travel/media/p-79aea952214fa854d38c.webp",
+  "https://antonailog.com/more/travel/media/p-96061d66252d8dfcd5ac.webp",
+  "https://antonailog.com/more/travel/media/p-b71237e6a5920e358042.webp",
+  "https://antonailog.com/more/travel/media/p-e38f88c1d5c59010ebff.webp",
+  "https://antonailog.com/more/travel/media/p-d12fb63b3b62bd3d81fb.webp",
+  "https://antonailog.com/more/travel/media/p-28b8637c33e696a9f208.webp",
+  "https://antonailog.com/more/travel/media/p-68f747ad81c82250d78d.webp",
+  "https://antonailog.com/more/travel/media/p-2b27802027990ea1a3b1.webp",
+  "https://antonailog.com/more/travel/media/p-59e94ddf8672764eee61.webp",
+  "https://antonailog.com/more/travel/media/p-8200a61051ae1bf231e1.webp",
+  "https://antonailog.com/more/travel/media/p-a7b1eb8e12a4a5f7a2ed.webp",
+  "https://antonailog.com/more/travel/media/p-0a0a6dc88cb29cc648d6.webp",
+  "https://antonailog.com/more/travel/media/p-17fe5bfbeab68c962171.webp",
+  "https://antonailog.com/more/travel/media/p-6171e96fa4a154d19b58.webp",
+  "https://antonailog.com/more/travel/media/p-5abf18b821df24b96b57.webp",
+  "https://antonailog.com/more/travel/media/p-9611f3ae6f712a2df547.webp",
+  "https://antonailog.com/more/travel/media/p-e50dbe6a6b174506c3e6.webp",
+  "https://antonailog.com/more/travel/media/p-c138063328a0a0d14d84.webp",
+  "https://antonailog.com/more/travel/media/p-0297738f9c4a40266f41.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "腾冲热海风景区",
+   "what": "地热沸泉景区",
+   "loc": [
+    98.440236,
+    24.947291
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-535108bad0309be32c61.webp",
+    "https://antonailog.com/more/travel/media/p-55c9c4ecf069f8dc7ae1.webp",
+    "https://antonailog.com/more/travel/media/p-efa88b46c407783c168d.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "和顺古镇景区",
+   "what": "侨乡古镇",
+   "loc": [
+    98.456754,
+    25.009423
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-3b61611a03e382d6ff80.webp",
+    "https://antonailog.com/more/travel/media/p-baaff86a89aa315911ae.webp",
+    "https://antonailog.com/more/travel/media/p-1ea47da78040f3948f56.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "和顺柏联温泉",
+   "what": "和顺古镇里的温泉",
+   "loc": [
+    98.447863,
+    25.003444
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-f0de38c5a9ef3d56b3d3.webp",
+    "https://antonailog.com/more/travel/media/p-11835639bdb9f5086d2a.webp",
+    "https://antonailog.com/more/travel/media/p-79aea952214fa854d38c.webp"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "荷花温泉",
+   "what": "布景式温泉",
+   "loc": [
+    98.3877,
+    24.908621
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-96061d66252d8dfcd5ac.webp",
+    "https://antonailog.com/more/travel/media/p-b71237e6a5920e358042.webp",
+    "https://antonailog.com/more/travel/media/p-e38f88c1d5c59010ebff.webp"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "黄瓜箐温泉",
+   "what": "本地人去的温泉，有裸泡包间",
+   "loc": [
+    98.439768,
+    24.938179
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-d12fb63b3b62bd3d81fb.webp",
+    "https://antonailog.com/more/travel/media/p-28b8637c33e696a9f208.webp",
+    "https://antonailog.com/more/travel/media/p-68f747ad81c82250d78d.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "腾冲洞山温泉村",
+   "what": "森林里的温泉",
+   "loc": [
+    98.536564,
+    24.954282
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-2b27802027990ea1a3b1.webp",
+    "https://antonailog.com/more/travel/media/p-59e94ddf8672764eee61.webp",
+    "https://antonailog.com/more/travel/media/p-8200a61051ae1bf231e1.webp"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "银杏村",
+   "what": "固东镇江东古银杏村",
+   "loc": [
+    98.518409,
+    25.302175
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-a7b1eb8e12a4a5f7a2ed.webp",
+    "https://antonailog.com/more/travel/media/p-0a0a6dc88cb29cc648d6.webp",
+    "https://antonailog.com/more/travel/media/p-5dc2cf3dccec51271bc6.webp"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "火山地热国家地质公园",
+   "what": "火山群和热气球",
+   "loc": [
+    98.491989,
+    25.21147
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-6171e96fa4a154d19b58.webp",
+    "https://antonailog.com/more/travel/media/p-5abf18b821df24b96b57.webp",
+    "https://antonailog.com/more/travel/media/p-9611f3ae6f712a2df547.webp"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "国殇墓园",
+   "what": "滇西抗战阵亡将士墓园",
+   "loc": [
+    98.481143,
+    25.025941
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-e50dbe6a6b174506c3e6.webp",
+    "https://antonailog.com/more/travel/media/p-c138063328a0a0d14d84.webp",
+    "https://antonailog.com/more/travel/media/p-0297738f9c4a40266f41.webp"
+   ]
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "去过大理丽江的话对这个古镇应该不敏感 规划的比较乱 给我感觉是一个村镇里加入了一些商业店铺就营业了",
+   "问": null,
+   "点赞": 1557,
+   "平台": "小红书",
+   "帖子": "小红书笔记（和顺古镇很好 下次不来了，1557赞）",
+   "链接": "https://www.xiaohongshu.com/explore/69a2f9da000000001b01fad4",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "元旦去芒市-腾冲4日游，先不写完整的游记，单独为腾冲火山地质公园的热气球发一篇，太赞了！！！",
+   "问": null,
+   "点赞": 424,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲火山地质公园太赞了！！！424赞）",
+   "链接": "https://www.xiaohongshu.com/explore/69589119000000001e010fec",
+   "时间": "2026-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "高黎贡山，毛毛球不绿。银杏村的银杏，到都很绿。真是，该绿的不绿，该黄的不黄。",
+   "问": null,
+   "点赞": 164,
+   "平台": "小红书",
+   "帖子": "小红书笔记（冬天的腾冲啥也没有，164赞）",
+   "链接": "https://www.xiaohongshu.com/explore/6af81d87000000001f0165bc",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "大理我不理，腾冲我想死在这里，这是对一个古镇最高的赞誉。 本来想路过腾冲，结果太舒服，躺在这不走。",
+   "问": null,
+   "点赞": 120,
+   "平台": "小红书",
+   "帖子": "小红书笔记（和顺古镇 真想死在这啊，120赞）",
+   "链接": "https://www.xiaohongshu.com/explore/697b6682000000000a02ccab",
+   "时间": "2026-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "到了新的温泉酒店，独门独户带大院子，院子里单独泡温泉,酒店民宿在半身腰，我老公一度以为是走错路了那么荒凉，幸好我们云南一直租车，去哪里都方便，也是本次云南入住最贵的酒店了",
+   "问": null,
+   "点赞": 102,
+   "平台": "小红书",
+   "帖子": "小红书笔记（今年元旦的腾冲，真的难忘，102赞）",
+   "链接": "https://www.xiaohongshu.com/explore/6b1a69d4000000000202e2ea",
+   "时间": "2026-12（写的是 2026 年元旦）",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "然后老公抱着我和我说这本书这个故事，真的觉得好难忘,出来旅游有恋爱的感觉重新回来了，一直一直和我讲了很多，现在回想都觉得那个时候状态太温馨了。",
+   "问": null,
+   "点赞": 102,
+   "平台": "小红书",
+   "帖子": "小红书笔记（同上）",
+   "链接": "https://www.xiaohongshu.com/explore/6b1a69d4000000000202e2ea",
+   "时间": "2026-12（写的是 2026 年元旦）",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "随便搜了一家铜锅涮肉，量很大很好吃特别是一堆调料，吃美了。",
+   "问": null,
+   "点赞": 102,
+   "平台": "小红书",
+   "帖子": "小红书笔记（今年元旦的腾冲，真的难忘）",
+   "链接": "https://www.xiaohongshu.com/explore/6b1a69d4000000000202e2ea",
+   "时间": "2026-12（写的是 2026 年元旦）",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "第一次来腾冲泡汤，最容易踩的坑就是只去热海。 热海胜在地热奇观，96℃大滚锅、温泉煮蛋很有特色，门票几十块，看景两三个小",
+   "问": null,
+   "点赞": 78,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲泡温泉别只盯着热海，78赞，原文在此截断）",
+   "链接": "https://www.xiaohongshu.com/explore/6b1807450000000026013ab7",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "在腾冲！每次路过都会去吃的早点！五块钱满满一大碗真的太好吃～",
+   "问": null,
+   "点赞": 67,
+   "平台": "小红书",
+   "帖子": "小红书笔记（67赞）",
+   "链接": "https://www.xiaohongshu.com/explore/6a8fa295000000001f01ed95",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "来腾冲，避雷最多的两个地方就是：银杏村，和顺古镇。 [捂脸R][捂脸R]和顺被吐槽多，主要还是因为收门票，停车贵",
+   "问": null,
+   "点赞": 66,
+   "平台": "小红书",
+   "帖子": "小红书笔记（和顺古镇值得来吗？66赞）",
+   "链接": "https://www.xiaohongshu.com/explore/6b1183e9000000001100d82b",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "想省钱就20元包间，一人一池不限时；想舒服就30元露天，一个泳池加四个小泡池，冬天蒸汽糊满院子，本地人周末扎堆的就是这片",
+   "问": null,
+   "点赞": 55,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲腊幸20元，住店免费泡汤，55赞）",
+   "链接": "https://www.xiaohongshu.com/explore/6b194cd8000000001401a97f",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "腾冲的温泉确实顶，但是问题是一定要早上去。。。一天接待几千人。。。上面那一层[吃瓜]呕！！！云南温泉体验最差的地方。。。",
+   "问": null,
+   "点赞": 19,
+   "平台": "B站",
+   "帖子": "B站评论（19赞）",
+   "链接": "https://www.bilibili.com/video/BV1mBFszYEMc",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "首先我需要替火山地质公园正名[星R][星R][星R][星R][星R] 因为火山，热气球，大草坪所有元素组合起来就是非常出",
+   "问": null,
+   "点赞": 13,
+   "平台": "小红书",
+   "帖子": "小红书笔记（冬天的腾冲，火山的热气球居然是MVP！，原文在此截断）",
+   "链接": "https://www.xiaohongshu.com/explore/6995a988000000001a032d2b",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "#热气球  腾冲火山地质公园的热气球我们是坐上了🎈✌️体验感还是不错的 时间6～8分钟。",
+   "问": null,
+   "点赞": 12,
+   "平台": "小红书",
+   "帖子": "小红书笔记（除夕当天）",
+   "链接": "https://www.xiaohongshu.com/explore/699d68f3000000000903b914",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "如果你要的是“原生态/野汤/本地人泡的那种” 好像黄瓜菁温泉会更合适——我们同行的团友特别推荐 她还去泡了两次，那边还有专门的裸泡池 只是装修风格有点“纯狱风”",
+   "问": null,
+   "点赞": 11,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲荷花温泉 不太local但很好拍）",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d1bb2000000000901f6a4",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "一开始定的热海 但网上立马就给我推了避雷帖 说是人很多 且臭鸡蛋味很重",
+   "问": null,
+   "点赞": 11,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲荷花温泉 不太local但很好拍）",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d1bb2000000000901f6a4",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我十多年前去的时候是可以自己去找个冒泡的泉眼煮鸡蛋的，硫磺味超级浓",
+   "问": null,
+   "点赞": 9,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV1de4y1F7jq",
+   "时间": "2023-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "第一天第一站打卡火山地质公园，门票需要提前买，春节期间一定要早点到（九点前），排队人挺多 ，这里的热气球是靠人工拉线的",
+   "问": null,
+   "点赞": 8,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲D1）",
+   "链接": "https://www.xiaohongshu.com/explore/69918a69000000001a02bd0f",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "商业化太严重",
+   "问": null,
+   "点赞": 6,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲和顺古镇不值得去！）",
+   "链接": "https://www.xiaohongshu.com/explore/6992a39a000000001a0228b9",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "来腾冲四天 泡了两次温泉 前天去了悦椿 今天又去了柏联 两家都很好，但一定要选一个的话，个人更推荐柏联 在和顺古镇",
+   "问": null,
+   "点赞": 6,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲温泉，我来啦）",
+   "链接": "https://www.xiaohongshu.com/explore/6b00665d000000000902062c",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "不要被门票劝退，因为有门票所以即便春节这里也是安静舒适的。 推开窗帘就是遍地的油菜花，环绕的火山堆",
+   "问": null,
+   "点赞": 2,
+   "平台": "小红书",
+   "帖子": "小红书笔记（一定要在和顺古镇住几天）",
+   "链接": "https://www.xiaohongshu.com/explore/699d37d9000000001b0152a4",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "刚到腾冲，到民宿放下东西，随便找了一家路边边小店，试探性的要了一个小碗腾冲饵丝，超好吃！！",
+   "问": null,
+   "点赞": 2,
+   "平台": "小红书",
+   "帖子": "小红书笔记（腾冲饵丝好吃到爆！）",
+   "链接": "https://www.xiaohongshu.com/explore/6acefc66000000001c02ff4e",
+   "时间": "2026-10",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我们去腾冲就是每天泡温泉，然后躺平和闲逛，没有去景点",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "小红书评论（冬天的腾冲啥也没有 笔记下）",
+   "链接": "https://www.xiaohongshu.com/explore/6af81d87000000001f0165bc",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "12.5号去银杏叶子基本掉差不多了，想着去都去了，还是去看了，好在村里面有些院子还有些叶子没掉，能拍拍照。不过当做去露营做院里了晒晒太阳，吃着银杏果炖鸡也是不错的。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程点评（3分）",
+   "链接": "https://m.ctrip.com/webapp/you/comment/detail/133916/11/891630930.html",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "真的不值得看，都凋谢，停车还要排队，",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程点评（1分）",
+   "链接": "https://m.ctrip.com/webapp/you/comment/detail/133916/11/893337908.html",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "但凡有叶子好一点的景色都被圈起来需要消费才能拍照，有的树上还是绑的假叶子。现场管理混乱，私人拉客的到处串",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程点评（2分，11月30日到）",
+   "链接": "https://m.ctrip.com/webapp/you/comment/detail/133916/11/890215866.html",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "对于家乡很少见银杏的朋友们来说银杏村值得一来，满地金黄的银杏叶很美很浪漫。现在来银杏村叶子已经掉的七七八八了，但是个别地方还是可以出片。村子里做生意的村民比较质朴，对游客很热情。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程点评（4分）",
+   "链接": "https://m.ctrip.com/webapp/you/comment/detail/133916/11/893307521.html",
+   "时间": "2026-12",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7663447654084529450",
+   "title": "探索全国唯一不接待日本人的城市！",
+   "likes": 246798,
+   "saves": 18134,
+   "cover": "https://antonailog.com/more/travel/media/p-c19cfc6a70fb5cc33b65.webp",
+   "by": "暴走兄弟",
+   "href": "https://www.douyin.com/video/7663447654084529450",
+   "dur": 303
+  },
+  {
+   "kind": "抖音",
+   "id": "7680921093842574538",
+   "title": "不讨好我的城市",
+   "likes": 102104,
+   "saves": 5907,
+   "cover": "https://antonailog.com/more/travel/media/p-29a22ce089638db04610.webp",
+   "by": "猪宝子",
+   "href": "https://www.douyin.com/video/7680921093842574538",
+   "dur": 169
+  },
+  {
+   "kind": "抖音",
+   "id": "7658539811292155170",
+   "title": "腾冲，一座不接纳日本人的小城，藏着永不弯折的民族骨气",
+   "likes": 55046,
+   "saves": 2801,
+   "cover": "https://antonailog.com/more/travel/media/p-2549478c38c0bab6ad90.webp",
+   "by": "翁杉杉",
+   "href": "https://www.douyin.com/video/7658539811292155170",
+   "dur": 266
+  },
+  {
+   "kind": "抖音",
+   "id": "7716189679334651786",
+   "title": "去原始森林里生活一天",
+   "likes": 49980,
+   "saves": 8271,
+   "cover": "https://antonailog.com/more/travel/media/p-5ad42319fb2150152213.webp",
+   "by": "今天出长沙了莓",
+   "href": "https://www.douyin.com/video/7716189679334651786",
+   "dur": 172
+  },
+  {
+   "kind": "抖音",
+   "id": "7684163307250519347",
+   "title": "一口气看完！滇西南线：保山、腾冲、芒市、瑞丽该怎么玩！",
+   "likes": 37413,
+   "saves": 34716,
+   "cover": "https://antonailog.com/more/travel/media/p-6491e7ed5610e4f96de5.webp",
+   "by": "程了个程",
+   "href": "https://www.douyin.com/video/7684163307250519347",
+   "dur": 1068
+  },
+  {
+   "kind": "抖音",
+   "id": "7681662853295660772",
+   "title": "我在云南腾冲，发现了一个很想好好呆一阵的山谷～",
+   "likes": 36375,
+   "saves": 392,
+   "cover": "https://antonailog.com/more/travel/media/p-0d34813c7f58c9b3bc7c.webp",
+   "by": "刘熙墨",
+   "href": "https://www.douyin.com/video/7681662853295660772",
+   "dur": 73
+  },
+  {
+   "kind": "抖音",
+   "id": "7663488370174474161",
+   "title": "原本只是想来腾冲避暑，没想到这里比我想象中好玩太多了！",
+   "likes": 31959,
+   "saves": 14164,
+   "cover": "https://antonailog.com/more/travel/media/p-9caa2b3c9a78f7ec0723.webp",
+   "by": "赛文也是seven｜深度游百城",
+   "href": "https://www.douyin.com/video/7663488370174474161",
+   "dur": 402
+  },
+  {
+   "kind": "抖音",
+   "id": "7707985766831426816",
+   "title": "我唯一四刷的云南宝地：腾冲保姆级攻略 给你住宿&温泉红黑榜，封自己为最全腾冲攻略，看完再出发，没有弯路，全是坦途",
+   "likes": 20479,
+   "saves": 20404,
+   "cover": "https://antonailog.com/more/travel/media/p-ded21b86b713f0f13574.webp",
+   "by": "粉儿嘟嘟粉",
+   "href": "https://www.douyin.com/video/7707985766831426816",
+   "dur": 393
+  },
+  {
+   "kind": "B站",
+   "id": "BV1sqrjBtEQf",
+   "title": "第1156期你的异地恋女友日常报备：腾冲八点天没亮+酒店早饭+和顺古镇+热海看温泉好臭+回酒店泡温泉+山上看腾冲",
+   "plays": 411313,
+   "at": "2026-01",
+   "see": "一月的腾冲一天：天亮晚、和顺、热海的味道、酒店泡汤",
+   "cover": "https://antonailog.com/more/travel/media/p-f87ea1c117a00be1f638.webp",
+   "href": "https://www.bilibili.com/video/BV1sqrjBtEQf"
+  },
+  {
+   "kind": "B站",
+   "id": "BV14xj76TEtL",
+   "title": "腾冲Vlog| 云南的第5站，太适合疗养了 | 温泉和饵丝修复旅途的疲惫 | 和顺古镇、绮罗早市、荒野厨房、黄瓜菁温泉",
+   "plays": 166777,
+   "at": "未标注",
+   "see": "住在和顺民宿里，每天在弯巷子里溜达",
+   "cover": "https://antonailog.com/more/travel/media/p-6d0656dfd61330f4dc3c.webp",
+   "href": "https://www.bilibili.com/video/BV14xj76TEtL"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1mBFszYEMc",
+   "title": "来腾冲热海泡温泉，体验中国唯一地热沸泉，泉眼温度接近100度，门票200块值不值？",
+   "plays": 41392,
+   "at": "2026-02",
+   "see": "冬天的热海和浴谷泡汤实拍，正面回答值不值",
+   "cover": "https://antonailog.com/more/travel/media/p-4d29f5f2f70e087ee7f3.webp",
+   "href": "https://www.bilibili.com/video/BV1mBFszYEMc"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1AT4y1h79F",
+   "title": "只吃本地人推荐的！云南腾冲三大名小吃，和顺头脑、赶马肉、大救驾都是啥？",
+   "plays": 12123,
+   "at": "2024-01",
+   "see": "冬天拍的，三种本地小吃从头讲",
+   "cover": "https://antonailog.com/more/travel/media/p-a311d2d20724972caa8f.webp",
+   "href": "https://www.bilibili.com/video/BV1AT4y1h79F"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1T6KnzME4n",
+   "title": "泡到不想走 腾冲小众野温泉测评",
+   "plays": 4853,
+   "at": "2025-06",
+   "see": "几家本地小温泉长什么样",
+   "cover": "https://antonailog.com/more/travel/media/p-6c271807df1c22503839.webp",
+   "href": "https://www.bilibili.com/video/BV1T6KnzME4n"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1se411D7vu",
+   "title": "腾冲最推荐的荷花温泉以及踩雷银杏村！退旅31",
+   "plays": 3222,
+   "at": "2023-11",
+   "see": "一个负面体验：踩雷银杏村，同时推荐荷花温泉",
+   "cover": "https://antonailog.com/more/travel/media/p-30c6312f126f06eebd34.webp",
+   "href": "https://www.bilibili.com/video/BV1se411D7vu"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "📍今年冬天，我只带孩子去一个地方：腾冲",
+   "likes": 1383,
+   "href": "https://www.xiaohongshu.com/explore/6b181864000000001203fb92"
+  },
+  {
+   "title": "可以再让我去一次芒市吗。。感觉我没发挥好",
+   "likes": 1315,
+   "href": "https://www.xiaohongshu.com/explore/6af149d50000000033037a24"
+  },
+  {
+   "title": "腾冲热气球｜俯瞰火山群🌋必看注意事项",
+   "likes": 1048,
+   "href": "https://www.xiaohongshu.com/explore/69affb20000000000c009e75"
+  },
+  {
+   "title": "人生建议📍带孩子去腾冲,一定要11-12月去",
+   "likes": 868,
+   "href": "https://www.xiaohongshu.com/explore/6afbba23000000002500a4f4"
+  },
+  {
+   "title": "今年冬天🌴跟闺蜜只去一个地方：芒市！",
+   "likes": 866,
+   "href": "https://www.xiaohongshu.com/explore/6afd15ae000000002b01a029"
+  },
+  {
+   "title": "5天4晚芒市腾冲一家老小游玩攻略❗️",
+   "likes": 655,
+   "href": "https://www.xiaohongshu.com/explore/6b1cb60100000002140293f2"
+  },
+  {
+   "title": "腾冲火山地质公园太赞了！！！",
+   "likes": 424,
+   "href": "https://www.xiaohongshu.com/explore/69589119000000001e010fec"
+  },
+  {
+   "title": "根本泡不腻保山腾冲山野温泉",
+   "likes": 416,
+   "href": "https://www.xiaohongshu.com/explore/6b193bf6000000000902d429"
+  },
+  {
+   "title": "12-1月冬季去腾冲 芒市 瑞丽正确游玩攻略",
+   "likes": 252,
+   "href": "https://www.xiaohongshu.com/explore/6b17a3a8000000002a007dfc"
+  },
+  {
+   "title": "Live实况直出📸泡温泉也可以拍出人生照片♨️",
+   "likes": 170,
+   "href": "https://www.xiaohongshu.com/explore/6b114c9500000000150245a1"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "逛",
+   "名字": "和顺古镇",
+   "副题": "住在侨乡老镇里",
+   "为什么": "口碑两极；好评几乎都来自住下来、早晚在镇边走的人",
+   "花费短": "古镇门票55元",
+   "预订短": "镇内好位置的民…",
+   "花费": "古镇门票55元（小红书 2026-01 提到）；住镇内的客人也要买票（小红书，2026-12）。",
+   "耗时": "住两三晚慢慢逛",
+   "预订": "镇内好位置的民宿元旦要订",
+   "小心": "口碑两极。常见吐槽（一位博主汇总）：「门票55太贵」「石板路废箱子」「全是爬坡断腿」「主街全是义乌小商品」（小红书，2026-01）。去过丽江的人可能会觉得主街似曾相识；好评几乎都来自住下来、早晚在镇子边上走的人。",
+   "正文": "腾冲城外三公里的侨乡，历史上很多人去缅甸做生意又回乡盖房（未核实），所以有中西合璧的宗祠、老宅和一座乡村图书馆（和顺图书馆），镇前是荷塘、稻田和洗衣亭，背后是火山。很多人在这里连住几天，早上看田野日出、去早市吃饵丝、晚上在巷子里散步。主街有商铺，但比丽江大理小、生活气更重。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-3b61611a03e382d6ff80.webp",
+    "https://antonailog.com/more/travel/media/p-baaff86a89aa315911ae.webp",
+    "https://antonailog.com/more/travel/media/p-1ea47da78040f3948f56.webp",
+    "https://antonailog.com/more/travel/media/p-6d0656dfd61330f4dc3c.webp"
+   ],
+   "地图": [
+    2
+   ],
+   "视频": [
+    "BV14xj76TEtL"
+   ],
+   "原话": [
+    {
+     "原话": "去过大理丽江的话对这个古镇应该不敏感 规划的比较乱 给我感觉是一个村镇里加入了一些商业店铺就营业了",
+     "点赞": 1557,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69a2f9da000000001b01fad4"
+    },
+    {
+     "原话": "大理我不理，腾冲我想死在这里，这是对一个古镇最高的赞誉。 本来想路过腾冲，结果太舒服，躺在这不走。",
+     "点赞": 120,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/697b6682000000000a02ccab"
+    },
+    {
+     "原话": "来腾冲，避雷最多的两个地方就是：银杏村，和顺古镇。 [捂脸R][捂脸R]和顺被吐槽多，主要还是因为收门票，停车贵",
+     "点赞": 66,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1183e9000000001100d82b"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "玩",
+   "名字": "换着泡各家温泉，或住带私汤的院子",
+   "副题": "",
+   "为什么": "风格差别大：精致度假、布景拍照、本地野汤，先想好要哪种",
+   "花费短": "荷花温泉门票加双程观光车178…",
+   "预订短": "热门温泉提前一…",
+   "花费": "荷花温泉门票加双程观光车178元/人（小红书，2026-12）；住和顺的民宿客人有约78元/人的优惠价（小红书，2026-12）；腊幸包间20元、露天30元（小红书，2026-12）；柏联有人写「一百多玩一整天」（小红书，2025-09）。带私汤的住处价格未查到。",
+   "耗时": "每天泡一两个小时，可以泡好几天",
+   "预订": "热门温泉提前一天买票即可；带私汤的住处元旦前要订。",
+   "小心": "温泉分散在城郊，很多带私汤的院子在山腰上，不租车不方便；荷花温泉的免费班车回程只有两班（12:40 和 18:10，小红书 2026-12）。不同温泉风格差别大（精致度假、布景拍照、本地野汤），值得先想清楚要哪种。",
+   "正文": "腾冲的温泉多到可以每天换一家：和顺古镇里的柏联（精致、园林式）、荷花温泉（布景好、人少）、黄瓜箐（本地人去、有裸泡包间）、洞山温泉村（森林里）、腊幸这种二三十块的本地汤池；也可以直接住带独立温泉池的酒店或民宿，院子里自己泡。冬天早上泡在冒白汽的池子里，是这里最核心的体验。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-f0de38c5a9ef3d56b3d3.webp",
+    "https://antonailog.com/more/travel/media/p-11835639bdb9f5086d2a.webp",
+    "https://antonailog.com/more/travel/media/p-79aea952214fa854d38c.webp",
+    "https://antonailog.com/more/travel/media/p-96061d66252d8dfcd5ac.webp",
+    "https://antonailog.com/more/travel/media/p-b71237e6a5920e358042.webp",
+    "https://antonailog.com/more/travel/media/p-e38f88c1d5c59010ebff.webp"
+   ],
+   "地图": [
+    3,
+    4,
+    5
+   ],
+   "视频": [
+    "BV1T6KnzME4n",
+    "BV1AD4y1T72Z",
+    "BV14xj76TEtL"
+   ],
+   "原话": [
+    {
+     "原话": "到了新的温泉酒店，独门独户带大院子，院子里单独泡温泉,酒店民宿在半身腰，我老公一度以为是走错路了那么荒凉，幸好我们云南一直租车，去哪里都方便，也是本次云南入住最贵的酒店了",
+     "点赞": 102,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1a69d4000000000202e2ea"
+    },
+    {
+     "原话": "然后老公抱着我和我说这本书这个故事，真的觉得好难忘,出来旅游有恋爱的感觉重新回来了，一直一直和我讲了很多，现在回想都觉得那个时候状态太温馨了。",
+     "点赞": 102,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1a69d4000000000202e2ea"
+    },
+    {
+     "原话": "想省钱就20元包间，一人一池不限时；想舒服就30元露天，一个泳池加四个小泡池，冬天蒸汽糊满院子，本地人周末扎堆的就是这片",
+     "点赞": 55,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b194cd8000000001401a97f"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "吃",
+   "名字": "饵丝、大救驾和早市",
+   "副题": "",
+   "为什么": "饵丝五块钱一大碗；偏家常主食，不是一桌惊艳的菜系",
+   "花费短": "饵丝五块钱一大碗",
+   "预订短": "不用订",
+   "花费": "饵丝五块钱一大碗（小红书，2026-08）",
+   "耗时": "每天早餐就能吃",
+   "预订": "不用",
+   "小心": "没找到骂或提醒的原话。腾冲吃的偏家常、主食为主，不是那种一桌惊艳的菜系；和西双版纳的傣味比，新鲜感要弱一些（这是判断，非引用）。",
+   "正文": "腾冲的主食是饵丝（大米蒸熟舂成块再切成丝，比米线更糯更有嚼劲），早上一碗稀豆粉饵丝或杂酱饵丝；「大救驾」是炒饵块，加火腿、青菜；「和顺头脑」是一种甜的蛋酒早点（未核实）；还有铜瓢牛肉、土锅子、菌子火锅，以及绮罗等地的早市。饭馆便宜、分量大。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-a9e8098d55270fe50143.webp"
+   ],
+   "地图": [],
+   "视频": [
+    "BV1AT4y1h79F"
+   ],
+   "原话": [
+    {
+     "原话": "随便搜了一家铜锅涮肉，量很大很好吃特别是一堆调料，吃美了。",
+     "点赞": 102,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1a69d4000000000202e2ea"
+    },
+    {
+     "原话": "在腾冲！每次路过都会去吃的早点！五块钱满满一大碗真的太好吃～",
+     "点赞": 67,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6a8fa295000000001f01ed95"
+    },
+    {
+     "原话": "刚到腾冲，到民宿放下东西，随便找了一家路边边小店，试探性的要了一个小碗腾冲饵丝，超好吃！！",
+     "点赞": 2,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6acefc66000000001c02ff4e"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "玩",
+   "名字": "火山地热国家地质公园",
+   "副题": "坐热气球看火山口",
+   "为什么": "火山是长草的小山包；热气球只有6–8分钟，要赶早",
+   "花费短": "价格还没查到",
+   "预订短": "热气球建议提前约",
+   "花费": "门票和热气球价格未查到可靠数字（热气球近期恢复运营，携程点评 2026-12-07 提到）。",
+   "耗时": "半天，热气球要赶早",
+   "预订": "热气球建议提前约；春节有人说门票要提前买、九点前到",
+   "小心": "火山本身是长草的小山包，不是喷发场面；没有热气球的话观感一般（网上说法，需要更多证据）。热气球只有几分钟、看天气，晨雾和风大时可能停飞（未核实）。没找到骂的原话。",
+   "正文": "城北马站一带的休眠火山群，大空山、小空山是长满草的锥形火山，可以爬台阶到火山口边上。最吸引人的是清晨坐系留热气球升到空中（不是自由飞，靠人工拉线），看晨雾里的火山锥和草坪，几分钟。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-6171e96fa4a154d19b58.webp",
+    "https://antonailog.com/more/travel/media/p-5abf18b821df24b96b57.webp",
+    "https://antonailog.com/more/travel/media/p-9611f3ae6f712a2df547.webp"
+   ],
+   "地图": [
+    8
+   ],
+   "视频": [
+    "BV14ukQzjEg2"
+   ],
+   "原话": [
+    {
+     "原话": "元旦去芒市-腾冲4日游，先不写完整的游记，单独为腾冲火山地质公园的热气球发一篇，太赞了！！！",
+     "点赞": 424,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69589119000000001e010fec"
+    },
+    {
+     "原话": "首先我需要替火山地质公园正名[星R][星R][星R][星R][星R] 因为火山，热气球，大草坪所有元素组合起来就是非常出",
+     "点赞": 13,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6995a988000000001a032d2b"
+    },
+    {
+     "原话": "#热气球  腾冲火山地质公园的热气球我们是坐上了🎈✌️体验感还是不错的 时间6～8分钟。",
+     "点赞": 12,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/699d68f3000000000903b914"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "大滚锅和地热沸泉",
+   "副题": "",
+   "为什么": "适合看地热奇观；泡汤人多、硫磺味重，要早去",
+   "花费短": "只看景门票几十元",
+   "预订短": "不用订",
+   "花费": "只看景门票几十元（小红书，2026-12）；含泡汤的票约200元（B站视频标题，2026-02，细项未核实）。",
+   "耗时": "看景两三个小时；连泡汤半天",
+   "预订": "不用",
+   "小心": "热海适合「看」地热奇观，泡汤体验争议大：人多、要早去。介意硫磺味的人会难受。",
+   "正文": "腾冲最有名的景区：一条山谷里到处是冒泡的泉眼和喷气孔，最大的「大滚锅」水温九十多度、翻滚冒白汽，可以买温泉煮的鸡蛋；景区里另有泡汤的「浴谷」。整个山谷弥漫硫磺（臭鸡蛋）味，冬天早上热气最壮观。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-535108bad0309be32c61.webp",
+    "https://antonailog.com/more/travel/media/p-55c9c4ecf069f8dc7ae1.webp",
+    "https://antonailog.com/more/travel/media/p-efa88b46c407783c168d.webp"
+   ],
+   "地图": [
+    1
+   ],
+   "视频": [
+    "BV1mBFszYEMc",
+    "BV1sqrjBtEQf"
+   ],
+   "原话": [
+    {
+     "原话": "第一次来腾冲泡汤，最容易踩的坑就是只去热海。 热海胜在地热奇观，96℃大滚锅、温泉煮蛋很有特色，门票几十块，看景两三个小",
+     "点赞": 78,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1807450000000026013ab7"
+    },
+    {
+     "原话": "腾冲的温泉确实顶，但是问题是一定要早上去。。。一天接待几千人。。。上面那一层[吃瓜]呕！！！云南温泉体验最差的地方。。。",
+     "点赞": 19,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1mBFszYEMc"
+    },
+    {
+     "原话": "一开始定的热海 但网上立马就给我推了避雷帖 说是人很多 且臭鸡蛋味很重",
+     "点赞": 11,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1d1bb2000000000901f6a4"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "银杏村",
+   "副题": "十二月下旬基本掉光了",
+   "为什么": "12-19后出发基本看不到满树黄叶，不必专门去",
+   "花费短": "门票30元",
+   "预订短": "不用订",
+   "花费": "门票30元（携程景点页）",
+   "耗时": "半天，离城区约一小时车程",
+   "预订": "不用",
+   "小心": "若十二月下旬才出发，银杏村基本看不到满树黄叶，不建议专门为它去。银杏季管理乱、要「消费入座」才能拍好位置（携程点评 2026-11/12）。",
+   "正文": "城北固东镇江东村，几千棵古银杏和村舍混在一起，十一月中下旬满村金黄、地上铺满落叶。今年（2026）的点评显示，十一月底已落一半、十二月初「银杏王」已经秃了，到十二月下旬大概率只剩地上的叶子和个别院子。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-a7b1eb8e12a4a5f7a2ed.webp",
+    "https://antonailog.com/more/travel/media/p-0a0a6dc88cb29cc648d6.webp",
+    "https://antonailog.com/more/travel/media/p-17fe5bfbeab68c962171.webp"
+   ],
+   "地图": [
+    7
+   ],
+   "视频": [
+    "BV1bd4w6oENq",
+    "BV1se411D7vu"
+   ],
+   "原话": [
+    {
+     "原话": "高黎贡山，毛毛球不绿。银杏村的银杏，到都很绿。真是，该绿的不绿，该黄的不黄。",
+     "点赞": 164,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6af81d87000000001f0165bc"
+    },
+    {
+     "原话": "12.5号去银杏叶子基本掉差不多了，想着去都去了，还是去看了，好在村里面有些院子还有些叶子没掉，能拍拍照。不过当做去露营做院里了晒晒太阳，吃着银杏果炖鸡也是不错的。",
+     "点赞": 0,
+     "平台": "其他",
+     "链接": "https://m.ctrip.com/webapp/you/comment/detail/133916/11/891630930.html"
+    },
+    {
+     "原话": "真的不值得看，都凋谢，停车还要排队，",
+     "点赞": 0,
+     "平台": "其他",
+     "链接": "https://m.ctrip.com/webapp/you/comment/detail/133916/11/893337908.html"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "每天换一家温泉泡，可住带私汤的院子",
+    "弊": "温泉分散城郊，私汤院子多在山腰，要租车"
+   },
+   "吃": {
+    "等级": "",
+    "利": "饵丝五块钱一大碗，路边小店就好吃",
+    "弊": "以家常饵丝为主，不算专门去吃的地方"
+   },
+   "风景": {
+    "等级": "",
+    "利": "火山草坪上坐热气球看晨雾，6–8分钟",
+    "弊": "十二月下旬银杏已掉光，错过最出圈的风景"
+   },
+   "人文": {
+    "等级": "",
+    "利": "和顺侨乡：中西合璧的宗祠老宅和乡村图书馆",
+    "弊": "和顺主街被吐槽「全是义乌小商品」"
+   }
+  },
+  "介意": [
+   "和顺主街被吐槽「全是义乌小商品」，去过丽江会觉似曾相识",
+   "热海一天接待几千人，泡汤要早去",
+   "银杏村要「消费入座」才能拍好位置，私人拉客多"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 18.9,
+   "lo": 6.3,
+   "sh": 9.9,
+   "hu": 72,
+   "wind": 9.5,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 18.9,
+   "lo": 5.5,
+   "sh": 10.0,
+   "hu": 71,
+   "wind": 10.2,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 19.1,
+   "lo": 5.7,
+   "sh": 9.6,
+   "hu": 70,
+   "wind": 9.7,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 18.8,
+   "lo": 4.9,
+   "sh": 10.0,
+   "hu": 67,
+   "wind": 9.6,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 18.2,
+   "lo": 5.2,
+   "sh": 8.9,
+   "hu": 66,
+   "wind": 9.0,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 18.5,
+   "lo": 4.7,
+   "sh": 9.2,
+   "hu": 66,
+   "wind": 9.8,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 17.5,
+   "lo": 5.5,
+   "sh": 8.0,
+   "hu": 69,
+   "wind": 9.6,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 18.2,
+   "lo": 5.7,
+   "sh": 9.1,
+   "hu": 70,
+   "wind": 9.2,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 18.4,
+   "lo": 5.5,
+   "sh": 9.5,
+   "hu": 72,
+   "wind": 9.5,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 18.8,
+   "lo": 4.8,
+   "sh": 9.8,
+   "hu": 70,
+   "wind": 10.6,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 17.8,
+   "lo": 4.9,
+   "sh": 8.9,
+   "hu": 70,
+   "wind": 9.1,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 18.5,
+   "lo": 5.2,
+   "sh": 9.6,
+   "hu": 70,
+   "wind": 9.6,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 18.9,
+   "lo": 5.0,
+   "sh": 9.9,
+   "hu": 69,
+   "wind": 9.5,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 19.0,
+   "lo": 5.0,
+   "sh": 9.7,
+   "hu": 70,
+   "wind": 10.9,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 18.6,
+   "lo": 5.1,
+   "sh": 9.2,
+   "hu": 70,
+   "wind": 10.5,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 18.5,
+   "lo": 4.7,
+   "sh": 9.4,
+   "hu": 67,
+   "wind": 9.7,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 18.7,
+   "lo": 5.0,
+   "sh": 9.4,
+   "hu": 65,
+   "wind": 10.8,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 17.6,
+   "lo": 5.2,
+   "sh": 9.0,
+   "hu": 70,
+   "wind": 10.6,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 17.4,
+   "lo": 4.9,
+   "sh": 8.8,
+   "hu": 74,
+   "wind": 10.0,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 17.1,
+   "lo": 4.4,
+   "sh": 9.7,
+   "hu": 70,
+   "wind": 9.9,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 16.8,
+   "lo": 3.9,
+   "sh": 8.8,
+   "hu": 69,
+   "wind": 9.0,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 4.5,
+   "sh": 9.6,
+   "hu": 72,
+   "wind": 11.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 17.3,
+   "lo": 3.7,
+   "sh": 9.9,
+   "hu": 72,
+   "wind": 11.2,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 17.6,
+   "lo": 4.4,
+   "sh": 9.7,
+   "hu": 70,
+   "wind": 10.3,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 17.0,
+   "lo": 4.4,
+   "sh": 9.2,
+   "hu": 73,
+   "wind": 10.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 3.6,
+   "sh": 9.7,
+   "hu": 70,
+   "wind": 10.5,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 15.7,
+   "lo": 4.2,
+   "sh": 8.8,
+   "hu": 70,
+   "wind": 9.2,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 16.4,
+   "lo": 3.6,
+   "sh": 9.8,
+   "hu": 72,
+   "wind": 9.8,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 16.9,
+   "lo": 3.2,
+   "sh": 9.9,
+   "hu": 70,
+   "wind": 10.2,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 16.9,
+   "lo": 3.4,
+   "sh": 10.0,
+   "hu": 67,
+   "wind": 9.9,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 17.1,
+   "lo": 4.2,
+   "sh": 9.9,
+   "hu": 69,
+   "wind": 10.3,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 4.5,
+   "sh": 9.8,
+   "hu": 69,
+   "wind": 9.9,
+   "rate": 80
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 16.7,
+   "lo": 4.5,
+   "sh": 8.9,
+   "hu": 71,
+   "wind": 9.5,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 15.8,
+   "lo": 4.5,
+   "sh": 8.0,
+   "hu": 75,
+   "wind": 9.6,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 16.6,
+   "lo": 3.9,
+   "sh": 8.8,
+   "hu": 74,
+   "wind": 10.7,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 16.9,
+   "lo": 3.3,
+   "sh": 9.6,
+   "hu": 68,
+   "wind": 10.2,
+   "rate": 80
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 17.4,
+   "lo": 4.0,
+   "sh": 9.9,
+   "hu": 66,
+   "wind": 11.7,
+   "rate": 80
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 17.5,
+   "lo": 3.3,
+   "sh": 10.0,
+   "hu": 68,
+   "wind": 11.8,
+   "rate": 90
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 16.6,
+   "lo": 3.5,
+   "sh": 8.8,
+   "hu": 72,
+   "wind": 11.2,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 2.8,
+   "sh": 10.0,
+   "hu": 68,
+   "wind": 11.4,
+   "rate": 90
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 16.9,
+   "lo": 3.3,
+   "sh": 9.6,
+   "hu": 70,
+   "wind": 11.9,
+   "rate": 70
+  }
+ ]
+}

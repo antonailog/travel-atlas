@@ -1,0 +1,1284 @@
+{
+ "key": "澳门",
+ "prov": "澳门特别行政区",
+ "region": "港澳",
+ "lead": "澳门很小，一边是葡式老城的石板路、教堂和街坊小店，一边是金光闪闪的酒店赌场，两样隔着一座桥贴在一起；十二月底晚上全城有免费光影节，一天能走个大概，但走下来脚会很累。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "深圳坐船60-80分钟，需澳门签注",
+   "full": "要单独的澳门签注（和香港签注分开），每进一次用一次。从深圳：蛇口邮轮母港或深圳机场码头坐船到澳门外港或氹仔，约 60 到 80 分钟，机场码头普通舱单程 150 元（本地宝，2026）；或坐 OK 巴士从罗湖、福田经深中通道到珠海拱北口岸约 1.5 小时、19.8 元，再步行过关（星岛，2026）。从香港：港珠澳大桥香港口岸坐金巴到澳门，24 小时、日间约 65 港币，过桥约 40 分钟（第三方攻略，2026，未核实官方）；或从上环、尖沙咀码头坐船，约一小时（未核实）。如果从深圳经香港去，要同时用掉一次香港签注和一次澳门签注。北京直飞澳门或飞珠海再过拱北，时长未核实。"
+  },
+  {
+   "k": "建议",
+   "v": "1 天",
+   "full": "一天到一天半。老城半天、氹仔和酒店区半天、晚上看光影节，一天能走完主要的，但几万步、很累；知乎有人说「旅游的话，一天就够了，玩两天就觉得没什么逛的了」。想晚上看完灯不赶船赶口岸，可以住一晚，按不赶的节奏算一天半。"
+  },
+  {
+   "k": "人和价格",
+   "v": "圣诞跨年人挤到站不住",
+   "full": "圣诞和跨年是人流高峰：有人说「去年圣诞去澳门，人挤到站不住」，建议提前两周去「人还没来，酒店也没涨价」（小红书 2026-11）。2026 澳门国际光影节 12-05 到 2027-01-10，每晚 18:00-22:00，免费。B站高赞评论也提醒节假日别按攻略路线走，氹仔公交会挤不上去（2025-05）。酒店价格未查到。"
+  },
+  {
+   "k": "要注意",
+   "v": "圣诞跨年人挤到站不住，节假日氹仔公交挤不上",
+   "full": "圣诞跨年人挤到站不住，节假日氹仔公交挤不上；大三巴手信街试吃、推销多，景点周边吃饭贵"
+  }
+ ],
+ "center": [
+  113.60747442857142,
+  22.210445857142854
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-4aa14beffd8ed2c1eae4.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-bb63182baa1dd56feba3.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-4698af95e0ad75876ed2.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-02c8384a9c0df7369795.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-a6f99060bb4c81c3c113.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 104,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-a6f99060bb4c81c3c113.webp",
+  "https://antonailog.com/more/travel/media/p-6903d1a77d73cf7965f2.webp",
+  "https://antonailog.com/more/travel/media/p-1de4d20fe582f94c104f.webp",
+  "https://antonailog.com/more/travel/media/p-83a80ce00760a7bc71a8.webp",
+  "https://antonailog.com/more/travel/media/p-c0f7481bbe3c184fb0e1.webp",
+  "https://antonailog.com/more/travel/media/p-779059070464102f07ba.webp",
+  "https://antonailog.com/more/travel/media/p-ecfe7bb9f93c8f4609a9.webp",
+  "https://antonailog.com/more/travel/media/p-2be65f68645c7c033b87.webp",
+  "https://antonailog.com/more/travel/media/p-afb35662eb5aac43f5b9.webp",
+  "https://antonailog.com/more/travel/media/p-0bcad04d0550337069d3.webp",
+  "https://antonailog.com/more/travel/media/p-818b024535486ff82e21.webp",
+  "https://antonailog.com/more/travel/media/p-a01ccc164343071d24cf.webp",
+  "https://antonailog.com/more/travel/media/p-d0c1f0d0fe8b74331645.webp",
+  "https://antonailog.com/more/travel/media/p-b9be5c7e00e06e3ee9cc.webp",
+  "https://antonailog.com/more/travel/media/p-74fb18f3e1f722392372.webp",
+  "https://antonailog.com/more/travel/media/p-9c9b2476e4ec05d98176.webp",
+  "https://antonailog.com/more/travel/media/p-45fd7e1d457e07fd04d8.webp",
+  "https://antonailog.com/more/travel/media/p-02c8384a9c0df7369795.webp",
+  "https://antonailog.com/more/travel/media/p-2f1add80c19ec3357970.webp",
+  "https://antonailog.com/more/travel/media/p-b96d5360d2a9633c0d7f.webp",
+  "https://antonailog.com/more/travel/media/p-d2c00b96dbcf057ee1c2.webp",
+  "https://antonailog.com/more/travel/media/p-5f14cf631529b01353d4.webp",
+  "https://antonailog.com/more/travel/media/p-d8701a7cbc7e78476c1f.webp",
+  "https://antonailog.com/more/travel/media/p-09ee7630f41b8704400b.webp",
+  "https://antonailog.com/more/travel/media/p-5a5b407e16c5fa1a9fd7.webp",
+  "https://antonailog.com/more/travel/media/p-e26633125ee887049b54.webp",
+  "https://antonailog.com/more/travel/media/p-caff4fc46b136536f0f2.webp",
+  "https://antonailog.com/more/travel/media/p-bb63182baa1dd56feba3.webp",
+  "https://antonailog.com/more/travel/media/p-83b0a0137666718d35da.webp",
+  "https://antonailog.com/more/travel/media/p-89d73bbe4be2a57dda97.webp",
+  "https://antonailog.com/more/travel/media/p-4a0e226327c2f5a5e000.webp",
+  "https://antonailog.com/more/travel/media/p-6cd85266dd064f969a69.webp",
+  "https://antonailog.com/more/travel/media/p-74a9d78c2bd9cbe4eb64.webp",
+  "https://antonailog.com/more/travel/media/p-0ffb9df017789c80dde3.webp",
+  "https://antonailog.com/more/travel/media/p-81b8d12e8b084de1c8ab.webp",
+  "https://antonailog.com/more/travel/media/p-beef1ab6ed5ef7e07405.webp",
+  "https://antonailog.com/more/travel/media/p-14f0db1ab5bbdb3f74c5.webp",
+  "https://antonailog.com/more/travel/media/p-aac3c801e98145cb8f3a.webp",
+  "https://antonailog.com/more/travel/media/p-431c18d699bb87e3b6ee.webp",
+  "https://antonailog.com/more/travel/media/p-6b560834e25057a67b16.webp",
+  "https://antonailog.com/more/travel/media/p-4aa14beffd8ed2c1eae4.webp",
+  "https://antonailog.com/more/travel/media/p-c0b80b272e161dcb1623.webp",
+  "https://antonailog.com/more/travel/media/p-f807fe1a501ce01c88b7.webp",
+  "https://antonailog.com/more/travel/media/p-4698af95e0ad75876ed2.webp",
+  "https://antonailog.com/more/travel/media/p-89d79651f14f6bd06699.webp",
+  "https://antonailog.com/more/travel/media/p-4ac165723fa232424ffe.webp",
+  "https://antonailog.com/more/travel/media/p-f528ee7cfd00d17ca155.webp",
+  "https://antonailog.com/more/travel/media/p-7c400dfb11e15f161d3a.webp",
+  "https://antonailog.com/more/travel/media/p-3f1cdcd7ce579a28a657.webp",
+  "https://antonailog.com/more/travel/media/p-6817f09e80729db3c0f0.webp",
+  "https://antonailog.com/more/travel/media/p-0164f3ed66271f751fd1.webp",
+  "https://antonailog.com/more/travel/media/p-e914ec53a7c05f12310e.webp",
+  "https://antonailog.com/more/travel/media/p-a4fa6164f6092576a6ba.webp",
+  "https://antonailog.com/more/travel/media/p-e8d84b076040a4ed60f1.webp",
+  "https://antonailog.com/more/travel/media/p-c3b0c15302e56c1efcb3.webp",
+  "https://antonailog.com/more/travel/media/p-31132d16cc6ea4c9349c.webp",
+  "https://antonailog.com/more/travel/media/p-4ff01d2da7ca1407d38b.webp",
+  "https://antonailog.com/more/travel/media/p-87cdd7d176f9a876844a.webp",
+  "https://antonailog.com/more/travel/media/p-809920a1118b572bc83b.webp",
+  "https://antonailog.com/more/travel/media/p-082579bb018c3aabe1ba.webp",
+  "https://antonailog.com/more/travel/media/p-2c8f7f3996026d09e4c0.webp",
+  "https://antonailog.com/more/travel/media/p-e7d8f863ff5ec9920d98.webp",
+  "https://antonailog.com/more/travel/media/p-9b41135428cac861c54e.webp",
+  "https://antonailog.com/more/travel/media/p-e4ee8bc911eaba9a589f.webp",
+  "https://antonailog.com/more/travel/media/p-0aadd1146a5546a5bdb3.webp",
+  "https://antonailog.com/more/travel/media/p-e2bad830e70f6b90a294.webp",
+  "https://antonailog.com/more/travel/media/p-6e084e82c834d83e07c4.webp",
+  "https://antonailog.com/more/travel/media/p-44968f13766007d51881.webp",
+  "https://antonailog.com/more/travel/media/p-9582bc3db3593d6c64c4.webp",
+  "https://antonailog.com/more/travel/media/p-c66f6165cef5322a3b43.webp",
+  "https://antonailog.com/more/travel/media/p-0bbbbb2e5c34b61a7c77.webp",
+  "https://antonailog.com/more/travel/media/p-73d0289b762a9c17bac8.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "大三巴牌坊",
+   "what": "老城核心，只剩正墙的圣保禄教堂",
+   "loc": [
+    113.545883,
+    22.194627
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-4aa14beffd8ed2c1eae4.webp",
+    "https://antonailog.com/more/travel/media/p-c0b80b272e161dcb1623.webp",
+    "https://antonailog.com/more/travel/media/p-f807fe1a501ce01c88b7.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "议事亭前地",
+   "what": "黑白波浪石板路广场，老城起点",
+   "loc": [
+    113.545322,
+    22.191104
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-4698af95e0ad75876ed2.webp",
+    "https://antonailog.com/more/travel/media/p-89d79651f14f6bd06699.webp",
+    "https://antonailog.com/more/travel/media/p-4ac165723fa232424ffe.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "大炮台",
+   "what": "大三巴旁的炮台，看半岛全景",
+   "loc": [
+    113.547215,
+    22.194171
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-f528ee7cfd00d17ca155.webp",
+    "https://antonailog.com/more/travel/media/p-7c400dfb11e15f161d3a.webp",
+    "https://antonailog.com/more/travel/media/p-3f1cdcd7ce579a28a657.webp"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "恋爱巷",
+   "what": "大三巴旁彩色小巷",
+   "loc": [
+    113.545592,
+    22.194272
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-6817f09e80729db3c0f0.webp",
+    "https://antonailog.com/more/travel/media/p-0164f3ed66271f751fd1.webp",
+    "https://antonailog.com/more/travel/media/p-e914ec53a7c05f12310e.webp"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "东望洋灯塔",
+   "what": "半岛最高处的灯塔和炮台",
+   "loc": [
+    113.554727,
+    22.193465
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-a4fa6164f6092576a6ba.webp",
+    "https://antonailog.com/more/travel/media/p-e8d84b076040a4ed60f1.webp",
+    "https://antonailog.com/more/travel/media/p-c3b0c15302e56c1efcb3.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "南湾湖",
+   "what": "光影节主展区之一",
+   "loc": [
+    113.54597,
+    22.184046
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-31132d16cc6ea4c9349c.webp",
+    "https://antonailog.com/more/travel/media/p-4ff01d2da7ca1407d38b.webp",
+    "https://antonailog.com/more/travel/media/p-87cdd7d176f9a876844a.webp"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "澳门科学馆",
+   "what": "光影节 3D 光雕所在的海边广场",
+   "loc": [
+    113.562083,
+    22.183351
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-809920a1118b572bc83b.webp",
+    "https://antonailog.com/more/travel/media/p-082579bb018c3aabe1ba.webp",
+    "https://antonailog.com/more/travel/media/p-2c8f7f3996026d09e4c0.webp"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "塔石广场",
+   "what": "圣诞市集",
+   "loc": [
+    113.552215,
+    22.195165
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-e7d8f863ff5ec9920d98.webp",
+    "https://antonailog.com/more/travel/media/p-9b41135428cac861c54e.webp",
+    "https://antonailog.com/more/travel/media/p-e4ee8bc911eaba9a589f.webp"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "官也街",
+   "what": "氹仔旧城的小吃街",
+   "loc": [
+    113.562215,
+    22.150111
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-0aadd1146a5546a5bdb3.webp",
+    "https://antonailog.com/more/travel/media/p-e2bad830e70f6b90a294.webp",
+    "https://antonailog.com/more/travel/media/p-6e084e82c834d83e07c4.webp"
+   ]
+  },
+  {
+   "n": 10,
+   "name": "龙环葡韵",
+   "what": "氹仔海边的葡式绿房子",
+   "loc": [
+    113.564998,
+    22.15105
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-44968f13766007d51881.webp",
+    "https://antonailog.com/more/travel/media/p-9582bc3db3593d6c64c4.webp",
+    "https://antonailog.com/more/travel/media/p-c66f6165cef5322a3b43.webp"
+   ]
+  },
+  {
+   "n": 11,
+   "name": "澳门威尼斯人",
+   "what": "路氹酒店区代表，室内运河",
+   "loc": [
+    113.565505,
+    22.144416
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-0bbbbb2e5c34b61a7c77.webp",
+    "https://antonailog.com/more/travel/media/p-73d0289b762a9c17bac8.webp",
+    "https://antonailog.com/more/travel/media/p-ef27b869d2d7d03b1d98.webp"
+   ]
+  },
+  {
+   "n": 12,
+   "name": "下环街市",
+   "what": "本地街市，牛杂等小吃",
+   "loc": [
+    113.539852,
+    22.187865
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-aa9489be5085c63c86e7.webp",
+    "https://antonailog.com/more/travel/media/p-324f6d38f9b78ab9a19a.webp",
+    "https://antonailog.com/more/travel/media/p-1ff03cd2a824e30c58b3.webp"
+   ]
+  },
+  {
+   "n": 13,
+   "name": "蛇口邮轮母港",
+   "what": "坐船去澳门的码头",
+   "loc": [
+    113.913338,
+    22.468754
+   ],
+   "photos": []
+  },
+  {
+   "n": 14,
+   "name": "港珠澳大桥香港口岸",
+   "what": "坐金巴去澳门的上车点",
+   "loc": [
+    113.959727,
+    22.313845
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-f967473e22d97d3e3ee5.webp",
+    "https://antonailog.com/more/travel/media/p-226f839ffc2a6b3dfb0f.webp",
+    "https://antonailog.com/more/travel/media/p-0ebf1ee9bb120a99e7ba.webp"
+   ]
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "去年圣诞去澳门，人挤到站不住😅 后来发现不用等平安夜，提前两周：装置摆好了，人还没来，酒店也没涨价！",
+   "问": null,
+   "点赞": 250,
+   "平台": "小红书",
+   "帖子": "澳门圣诞2天1夜，不挤人的错峰玩法",
+   "链接": "https://www.xiaohongshu.com/explore/6b07fb770000000022038f67",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "昨晚到南湾湖畔已见部份已开灯，这个坐着的作品名叫《向海而新》，在印象中几年前在厦门曾有类似作品",
+   "问": null,
+   "点赞": 87,
+   "平台": "小红书",
+   "帖子": "澳门光影节搶先看",
+   "链接": "https://www.xiaohongshu.com/explore/6b12446b000000002a00d69f",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "如果是节假日尽量不要按照小红书攻略的一日游路线，因为大伙多半都那样走根本挤不上去氹仔的公交[doge]",
+   "问": null,
+   "点赞": 67,
+   "平台": "B站",
+   "帖子": "B站评论（澳门新手攻略视频下）",
+   "链接": "https://www.bilibili.com/video/BV1k1VzzwEyN",
+   "时间": "2025-05",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "6月5日一个人在澳门走了3万2千步，打卡了大三巴和大炮台，也去了东望洋新街，氹仔官也街吃了晚饭。去了6个娱乐场，花了40分钟等待幸运树表演，我对澳门的评价就是极致的奢华与当地普通人平静生活的对比非常强烈，蛮喜欢它。",
+   "问": null,
+   "点赞": 60,
+   "平台": "B站",
+   "帖子": "B站评论（澳门新手攻略视频下）",
+   "链接": "https://www.bilibili.com/video/BV1k1VzzwEyN",
+   "时间": "2025-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "下周带娃去澳门半岛逛逛世遗建筑，本来准备搭发财车去新葡京，看到你这边说不接待普通游客[笑哭]",
+   "问": null,
+   "点赞": 28,
+   "平台": "B站",
+   "帖子": "B站评论（澳门新手攻略视频下）",
+   "链接": "https://www.bilibili.com/video/BV1k1VzzwEyN",
+   "时间": "2025-05",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "珠海人每周都去逛吃 越来越觉得澳门吃的性价比高了 附上澳门下环街市的牛杂和番茄牛尾通[doge]均价40一碗",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（人均200元澳门逛吃视频下）",
+   "链接": "https://www.bilibili.com/video/BV168mwB4E8n",
+   "时间": "未知（视频约 2025-12 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "大三巴炮台后面下山路有一家叫“山海堂”的店，一定要吃一下他们家的椰子冻",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（人均200元澳门逛吃视频下）",
+   "链接": "https://www.bilibili.com/video/BV168mwB4E8n",
+   "时间": "未知（视频约 2025-12 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "飯食只要不去景點就不會很貴 學校區吃飽基本只需要40-60左右 但建議還是不要十二點到兩點去 因為學生要吃（求求了真的別這個時間段去學校區逛 很擠人）😿",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（维森来了澳门视频下，澳门本地人）",
+   "链接": "https://www.bilibili.com/video/BV1qsdAYUE1Q",
+   "时间": "未知（视频约 2025-04 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "不要节假日去   不然你会像我一样的了[笑哭]",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（维森来了澳门视频下）",
+   "链接": "https://www.bilibili.com/video/BV1qsdAYUE1Q",
+   "时间": "未知（视频约 2025-04 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "大三巴店舖認得出本地人跟外地人 本地人伸手試吃會被白眼😭",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（维森来了澳门视频下，澳门本地人）",
+   "链接": "https://www.bilibili.com/video/BV1qsdAYUE1Q",
+   "时间": "未知（视频约 2025-04 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "12 月的澳门夜晚温和舒适，适合逛澳门国际光影节。",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "澳门 12 月夜游攻略｜心形树光影节太浪漫了",
+   "链接": "https://www.xiaohongshu.com/explore/6b1f6a700000000015027f2f",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "澳门等于是一个放大版的游乐场",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站评论（维森来了澳门视频下）",
+   "链接": "https://www.bilibili.com/video/BV1qsdAYUE1Q",
+   "时间": "未知（视频约 2025-04 发布）",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "旅游的话，一天就够了，玩两天就觉得没什么逛的了。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎回答（为什么在澳门玩两天就觉得空虚了?）",
+   "链接": "https://www.zhihu.com/question/5301549766/answer/80255624634",
+   "时间": "2025-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "各厂子距离不大不小，走路比较累，打车又太近，澳门的天气又多变，让你出门就想回去。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎回答（去澳门玩有什么建议?，「厂子」指赌场酒店）",
+   "链接": "https://www.zhihu.com/question/514880264/answer/2063588557478958251",
+   "时间": "2026-07",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7695819570113204081",
+   "title": "去了澳门我才知道什么是“纸醉金迷”",
+   "likes": 546697,
+   "saves": 67058,
+   "cover": "https://antonailog.com/more/travel/media/p-ef70ce6bd74b4c9bf911.webp",
+   "by": "暴走羊",
+   "href": "https://www.douyin.com/video/7695819570113204081",
+   "dur": 354
+  },
+  {
+   "kind": "抖音",
+   "id": "7658643361695288612",
+   "title": "不花一分钱富游澳门！澳门你真能0元GO啊！",
+   "likes": 128034,
+   "saves": 47332,
+   "cover": "https://antonailog.com/more/travel/media/p-ede6c171a4f822b7ec24.webp",
+   "by": "张冘",
+   "href": "https://www.douyin.com/video/7658643361695288612",
+   "dur": 879
+  },
+  {
+   "kind": "抖音",
+   "id": "7691755233843830504",
+   "title": "在澳门逛两天一晚到底要消费多少，又能看到什么不一样的世界",
+   "likes": 75750,
+   "saves": 5608,
+   "cover": "https://antonailog.com/more/travel/media/p-cff5e00f702d4c03c736.webp",
+   "by": "子杭",
+   "href": "https://www.douyin.com/video/7691755233843830504",
+   "dur": 1050
+  },
+  {
+   "kind": "抖音",
+   "id": "7709078809119207631",
+   "title": "📍澳門·Macao 🇲🇴某一天 我終於來到了這個紙醉金迷的城市 连空气都是金钱的味道",
+   "likes": 53933,
+   "saves": 3730,
+   "cover": "https://antonailog.com/more/travel/media/p-5636c55c047b02c24e8a.webp",
+   "by": "浪漫画家",
+   "href": "https://www.douyin.com/video/7709078809119207631",
+   "dur": 19
+  },
+  {
+   "kind": "抖音",
+   "id": "7662961861541210363",
+   "title": "澳门2天2晚保姆级攻略（J人版）！公主请照抄 附详细路线行程和拍照机位",
+   "likes": 49920,
+   "saves": 44145,
+   "cover": "https://antonailog.com/more/travel/media/p-c87e0a31aaaad1b0828e.webp",
+   "by": "半杯可乐不加冰",
+   "href": "https://www.douyin.com/video/7662961861541210363",
+   "dur": 258
+  },
+  {
+   "kind": "抖音",
+   "id": "7705384244965734025",
+   "title": "澳门个人觉得很好吃的8️⃣家小店合集！！！！",
+   "likes": 43258,
+   "saves": 35711,
+   "cover": "https://antonailog.com/more/travel/media/p-8ae45e49a0627e3e1d24.webp",
+   "by": "海南饭香香大王",
+   "href": "https://www.douyin.com/video/7705384244965734025",
+   "dur": 83
+  },
+  {
+   "kind": "B站",
+   "id": "BV1qsdAYUE1Q",
+   "title": "我来到澳门 繁华背后有沧桑 不花钱也很好玩 维森来了",
+   "plays": 3782348,
+   "at": "2025-04（按视频编号推断）",
+   "see": "大三巴、教堂、恋爱巷到赌场，一条片看完澳门的两面",
+   "cover": "https://antonailog.com/more/travel/media/p-eb0b489038f03c57776e.webp",
+   "href": "https://www.bilibili.com/video/BV1qsdAYUE1Q"
+  },
+  {
+   "kind": "B站",
+   "id": "BV168mwB4E8n",
+   "title": "人均花200元在澳门逛吃一天，澳门虽小，但旅行体验感满分！",
+   "plays": 205227,
+   "at": "2025-12（按视频编号推断）",
+   "see": "一天吃了哪些、各花多少钱",
+   "cover": "https://antonailog.com/more/travel/media/p-ba37fdfefa49ef367586.webp",
+   "href": "https://www.bilibili.com/video/BV168mwB4E8n"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1k1VzzwEyN",
+   "title": "澳门｜新手攻略｜被5W步支配的一天｜路线规划+避坑指南+消费实录",
+   "plays": 56908,
+   "at": "2025-05",
+   "see": "一天从老城走到氹仔的真实步数和花费",
+   "cover": "https://antonailog.com/more/travel/media/p-e3179067d9de0873b6cd.webp",
+   "href": "https://www.bilibili.com/video/BV1k1VzzwEyN"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1pW1kzdESZ",
+   "title": "澳门圣诞即将来临！附上2条一日游打卡路线!",
+   "plays": 761,
+   "at": "2026-12",
+   "see": "今年澳门圣诞布置的样子（光影节相关的高播放视频没找到）",
+   "cover": "https://antonailog.com/more/travel/media/p-e281f9d43367366ff12b.webp",
+   "href": "https://www.bilibili.com/video/BV1pW1kzdESZ"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "澳门圣诞2天1夜，不挤人的错峰玩法",
+   "likes": 250,
+   "href": "https://www.xiaohongshu.com/explore/6b07fb770000000022038f67"
+  },
+  {
+   "title": "澳门光影节搶先看",
+   "likes": 87,
+   "href": "https://www.xiaohongshu.com/explore/6b12446b000000002a00d69f"
+  },
+  {
+   "title": "2026澳门光影节攻略，一起开启追光之旅吧～",
+   "likes": 82,
+   "href": "https://www.xiaohongshu.com/explore/6b1006410000000034009ce0"
+  },
+  {
+   "title": "澳门周末｜搭「休」巴逛新口岸，科学馆追光微醺",
+   "likes": 72,
+   "href": "https://www.xiaohongshu.com/explore/6b20adac0000000013004c51"
+  },
+  {
+   "title": "2026澳门光影节，一连37晚免费打卡！",
+   "likes": 53,
+   "href": "https://www.xiaohongshu.com/explore/6b09370e0000000025013007"
+  },
+  {
+   "title": "澳门光影节䌽排準備开锣了",
+   "likes": 36,
+   "href": "https://www.xiaohongshu.com/explore/6b0ec56f000000002c01f5d9"
+  },
+  {
+   "title": "2026澳門國際光影節，好看好出片，還有小活動小任務禮品我先",
+   "likes": 33,
+   "href": "https://www.xiaohongshu.com/explore/6b177d6a000000000901c4dc"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "吃",
+   "名字": "在澳门吃",
+   "副题": "葡国菜、街坊茶餐厅和街市小吃",
+   "为什么": "转进居民区的街市小店，牛杂约40一碗；景点旁贵",
+   "花费短": "街坊店一人 40-60 左右",
+   "预订短": "有名的葡国菜馆…",
+   "花费": "街坊店一人 40-60 左右（B站澳门本地人评论，币种未注明）；葡国菜餐厅价格未查到",
+   "耗时": "随餐",
+   "预订": "有名的葡国菜馆可能要订，未查到",
+   "小心": "景点周边的手信店、餐厅贵且游客多；中午学校区挤。大部分店能用微信支付宝（B站评论），不用特意换澳门元。",
+   "正文": "澳门的吃有两层。一层是葡萄牙殖民留下的：葡国菜和土生葡人菜（葡国鸡、马介休、非洲鸡），葡式蛋挞，猪扒包（面包夹煎猪扒）。另一层是广东街坊的：茶餐厅、粥面、街市里的牛杂、番茄牛尾，学校区一带的小店。景点附近贵、游客多，转进居民区的街市和小店，一碗牛杂四十左右。大三巴后面下山路、官也街、下环街市都有人专门推荐。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-aa9489be5085c63c86e7.webp",
+    "https://antonailog.com/more/travel/media/p-324f6d38f9b78ab9a19a.webp",
+    "https://antonailog.com/more/travel/media/p-1ff03cd2a824e30c58b3.webp",
+    "https://antonailog.com/more/travel/media/p-0aadd1146a5546a5bdb3.webp",
+    "https://antonailog.com/more/travel/media/p-e2bad830e70f6b90a294.webp",
+    "https://antonailog.com/more/travel/media/p-6e084e82c834d83e07c4.webp"
+   ],
+   "地图": [
+    12,
+    9
+   ],
+   "视频": [
+    "BV168mwB4E8n"
+   ],
+   "原话": [
+    {
+     "原话": "珠海人每周都去逛吃 越来越觉得澳门吃的性价比高了 附上澳门下环街市的牛杂和番茄牛尾通[doge]均价40一碗",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV168mwB4E8n"
+    },
+    {
+     "原话": "大三巴炮台后面下山路有一家叫“山海堂”的店，一定要吃一下他们家的椰子冻",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV168mwB4E8n"
+    },
+    {
+     "原话": "飯食只要不去景點就不會很貴 學校區吃飽基本只需要40-60左右 但建議還是不要十二點到兩點去 因為學生要吃（求求了真的別這個時間段去學校區逛 很擠人）😿",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1qsdAYUE1Q"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "逛",
+   "名字": "澳门半岛老城",
+   "副题": "议事亭前地到大三巴、大炮台",
+   "为什么": "全澳最挤的一段，节假日人贴人；坡多，穿舒服的鞋",
+   "花费短": "看老城基本免费",
+   "预订短": "不用订",
+   "花费": "看老城基本免费；大炮台、博物馆门票未查到",
+   "耗时": "半天",
+   "预订": "不用",
+   "小心": "大三巴、议事亭前地是全澳门最挤的地方，节假日人贴人；手信街试吃、推销多。一天下来几万步，坡多，要穿舒服的鞋。",
+   "正文": "澳门历史城区是世界遗产，核心是一条从议事亭前地（黑白波浪石板路的广场）往上走到大三巴牌坊的坡路，两边是葡式黄墙建筑、玫瑰堂、手信街；大三巴只剩一面教堂正墙，旁边爬上大炮台能看整个半岛。往旁边岔进去有恋爱巷、望德堂区的彩色小巷，再远一点东望洋山上有灯塔和炮台。整片老城都靠走，转进居民区就是普通人的生活，和几公里外的赌场酒店对比很强烈。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-4698af95e0ad75876ed2.webp",
+    "https://antonailog.com/more/travel/media/p-89d79651f14f6bd06699.webp",
+    "https://antonailog.com/more/travel/media/p-4ac165723fa232424ffe.webp",
+    "https://antonailog.com/more/travel/media/p-4aa14beffd8ed2c1eae4.webp",
+    "https://antonailog.com/more/travel/media/p-c0b80b272e161dcb1623.webp",
+    "https://antonailog.com/more/travel/media/p-f807fe1a501ce01c88b7.webp"
+   ],
+   "地图": [
+    2,
+    1,
+    3
+   ],
+   "视频": [
+    "BV1qsdAYUE1Q",
+    "BV1k1VzzwEyN"
+   ],
+   "原话": [
+    {
+     "原话": "6月5日一个人在澳门走了3万2千步，打卡了大三巴和大炮台，也去了东望洋新街，氹仔官也街吃了晚饭。去了6个娱乐场，花了40分钟等待幸运树表演，我对澳门的评价就是极致的奢华与当地普通人平静生活的对比非常强烈，蛮喜欢它。",
+     "点赞": 60,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1k1VzzwEyN"
+    },
+    {
+     "原话": "不要节假日去   不然你会像我一样的了[笑哭]",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1qsdAYUE1Q"
+    },
+    {
+     "原话": "大三巴店舖認得出本地人跟外地人 本地人伸手試吃會被白眼😭",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1qsdAYUE1Q"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "澳门国际光影节和圣诞灯饰（晚上）",
+   "副题": "",
+   "为什么": "只在18:00-22:00亮，当天往返要算好船和口岸时间",
+   "花费短": "免费",
+   "预订短": "不用订",
+   "花费": "免费",
+   "耗时": "一个晚上两三小时",
+   "预订": "不用",
+   "小心": "只在晚上 18:00-22:00 亮；如果当天往返深圳或香港，看完灯再回要算好船、巴士和口岸的时间。圣诞、跨年前后人多。有人觉得部分装置和别的城市灯会相似。",
+   "正文": "今年的光影节 12-05 开始、到 2027-01-10，每晚 18:00 到 22:00，全城四个展区免费看：南湾湖畔的大型灯光装置、新口岸科学馆外面的 3D 光雕投影（海边那块，有心形树）、北区的互动装置、还有老城里的一片。加上塔石广场的圣诞市集和各家酒店的圣诞布置，晚上的澳门比白天柔和很多，适合吃完饭沿着南湾湖散步过去。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-31132d16cc6ea4c9349c.webp",
+    "https://antonailog.com/more/travel/media/p-4ff01d2da7ca1407d38b.webp",
+    "https://antonailog.com/more/travel/media/p-87cdd7d176f9a876844a.webp",
+    "https://antonailog.com/more/travel/media/p-809920a1118b572bc83b.webp",
+    "https://antonailog.com/more/travel/media/p-082579bb018c3aabe1ba.webp",
+    "https://antonailog.com/more/travel/media/p-2c8f7f3996026d09e4c0.webp"
+   ],
+   "地图": [
+    6,
+    7,
+    8
+   ],
+   "视频": [
+    "BV1pW1kzdESZ"
+   ],
+   "原话": [
+    {
+     "原话": "去年圣诞去澳门，人挤到站不住😅 后来发现不用等平安夜，提前两周：装置摆好了，人还没来，酒店也没涨价！",
+     "点赞": 250,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b07fb770000000022038f67"
+    },
+    {
+     "原话": "昨晚到南湾湖畔已见部份已开灯，这个坐着的作品名叫《向海而新》，在印象中几年前在厦门曾有类似作品",
+     "点赞": 87,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b12446b000000002a00d69f"
+    },
+    {
+     "原话": "12 月的澳门夜晚温和舒适，适合逛澳门国际光影节。",
+     "点赞": 0,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1f6a700000000015027f2f"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "逛",
+   "名字": "氹仔旧城、官也街和路氹的酒店群",
+   "副题": "",
+   "为什么": "酒店区是人造布景，想看人文的人可能很快就腻",
+   "花费短": "逛免费",
+   "预订短": "不用订",
+   "花费": "逛免费；贡多拉等付费项目价格未查到",
+   "耗时": "半天",
+   "预订": "不用",
+   "小心": "酒店区是人造布景，对想看人文的人可能很快就腻；节假日氹仔公交挤不上；部分酒店穿梭巴士不接普通游客（B站评论）。",
+   "正文": "过桥到氹仔，旧城区是几条安静的小街：官也街卖猪扒包、杏仁饼、葡式蛋挞，旁边龙环葡韵是一排海边的葡式绿房子；走几分钟就到路氹金光大道，威尼斯人、巴黎人（半比例的埃菲尔铁塔）、伦敦人这些巨型酒店一家挨一家，里面有人造运河、贡多拉、室内天空，免费进去逛，酒店之间有免费穿梭巴士（俗称发财车）。一边是小渔村时代留下的街坊，一边是纯粹的拉斯维加斯式布景。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-0aadd1146a5546a5bdb3.webp",
+    "https://antonailog.com/more/travel/media/p-e2bad830e70f6b90a294.webp",
+    "https://antonailog.com/more/travel/media/p-6e084e82c834d83e07c4.webp",
+    "https://antonailog.com/more/travel/media/p-44968f13766007d51881.webp",
+    "https://antonailog.com/more/travel/media/p-9582bc3db3593d6c64c4.webp",
+    "https://antonailog.com/more/travel/media/p-c66f6165cef5322a3b43.webp"
+   ],
+   "地图": [
+    9,
+    10,
+    11
+   ],
+   "视频": [
+    "BV168mwB4E8n"
+   ],
+   "原话": [
+    {
+     "原话": "如果是节假日尽量不要按照小红书攻略的一日游路线，因为大伙多半都那样走根本挤不上去氹仔的公交[doge]",
+     "点赞": 67,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1k1VzzwEyN"
+    },
+    {
+     "原话": "下周带娃去澳门半岛逛逛世遗建筑，本来准备搭发财车去新葡京，看到你这边说不接待普通游客[笑哭]",
+     "点赞": 28,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1k1VzzwEyN"
+    },
+    {
+     "原话": "澳门等于是一个放大版的游乐场",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1qsdAYUE1Q"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "晚上沿南湾湖散步看灯，比白天柔和",
+    "弊": "景点集中，跨年假期人贴人"
+   },
+   "吃": {
+    "等级": "",
+    "利": "葡国菜、街坊小吃都有，比香港便宜",
+    "弊": "景点周边的店贵、游客多"
+   },
+   "风景": {
+    "等级": "",
+    "利": "大炮台上能看整个半岛",
+    "弊": "有人觉得部分灯光装置和别城相似"
+   },
+   "人文": {
+    "等级": "",
+    "利": "葡式老城贴着赌场，反差国内别处没有",
+    "弊": "赌场酒店区是人造布景，不赌易腻"
+   }
+  },
+  "介意": [
+   "圣诞跨年人挤到站不住，节假日氹仔公交挤不上",
+   "大三巴手信街试吃、推销多，景点周边吃饭贵"
+  ]
+ },
+ "limit": "赴澳前核对所需证件和澳门签注",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 22.1,
+   "lo": 15.5,
+   "sh": 9.1,
+   "hu": 67,
+   "wind": 21.2,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 21.4,
+   "lo": 15.4,
+   "sh": 8.9,
+   "hu": 67,
+   "wind": 20.3,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 21.9,
+   "lo": 15.7,
+   "sh": 8.2,
+   "hu": 67,
+   "wind": 19.2,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 22.5,
+   "lo": 16.1,
+   "sh": 9.2,
+   "hu": 67,
+   "wind": 17.8,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 21.6,
+   "lo": 16.0,
+   "sh": 7.9,
+   "hu": 68,
+   "wind": 19.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 21.6,
+   "lo": 15.8,
+   "sh": 9.0,
+   "hu": 66,
+   "wind": 18.9,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 22.2,
+   "lo": 14.6,
+   "sh": 8.9,
+   "hu": 64,
+   "wind": 19.4,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 21.3,
+   "lo": 14.2,
+   "sh": 9.9,
+   "hu": 62,
+   "wind": 20.3,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 21.0,
+   "lo": 14.5,
+   "sh": 8.2,
+   "hu": 69,
+   "wind": 17.5,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 22.2,
+   "lo": 15.4,
+   "sh": 7.9,
+   "hu": 73,
+   "wind": 16.3,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 22.6,
+   "lo": 15.8,
+   "sh": 8.2,
+   "hu": 70,
+   "wind": 18.6,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 21.5,
+   "lo": 16.0,
+   "sh": 8.0,
+   "hu": 70,
+   "wind": 20.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 21.2,
+   "lo": 15.5,
+   "sh": 6.8,
+   "hu": 73,
+   "wind": 20.2,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 20.1,
+   "lo": 14.3,
+   "sh": 5.8,
+   "hu": 72,
+   "wind": 20.7,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 19.9,
+   "lo": 14.4,
+   "sh": 6.3,
+   "hu": 72,
+   "wind": 18.9,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 19.8,
+   "lo": 14.1,
+   "sh": 6.6,
+   "hu": 70,
+   "wind": 22.1,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 19.1,
+   "lo": 13.0,
+   "sh": 7.2,
+   "hu": 64,
+   "wind": 22.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 19.8,
+   "lo": 13.3,
+   "sh": 9.0,
+   "hu": 60,
+   "wind": 21.0,
+   "rate": 90
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 19.3,
+   "lo": 13.1,
+   "sh": 8.4,
+   "hu": 62,
+   "wind": 21.1,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 20.0,
+   "lo": 13.8,
+   "sh": 8.7,
+   "hu": 64,
+   "wind": 20.6,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 20.4,
+   "lo": 14.0,
+   "sh": 7.7,
+   "hu": 66,
+   "wind": 21.2,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 20.4,
+   "lo": 13.6,
+   "sh": 8.4,
+   "hu": 65,
+   "wind": 18.9,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 19.8,
+   "lo": 14.6,
+   "sh": 4.8,
+   "hu": 69,
+   "wind": 18.3,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 21.1,
+   "lo": 14.7,
+   "sh": 8.4,
+   "hu": 68,
+   "wind": 19.1,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 20.3,
+   "lo": 14.6,
+   "sh": 8.1,
+   "hu": 68,
+   "wind": 19.6,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 21.0,
+   "lo": 14.1,
+   "sh": 8.4,
+   "hu": 72,
+   "wind": 19.8,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 20.0,
+   "lo": 13.2,
+   "sh": 8.6,
+   "hu": 69,
+   "wind": 19.9,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 19.8,
+   "lo": 13.4,
+   "sh": 8.3,
+   "hu": 67,
+   "wind": 19.8,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 19.8,
+   "lo": 13.2,
+   "sh": 8.3,
+   "hu": 70,
+   "wind": 19.7,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 20.1,
+   "lo": 12.8,
+   "sh": 8.6,
+   "hu": 67,
+   "wind": 20.0,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 19.7,
+   "lo": 12.9,
+   "sh": 8.7,
+   "hu": 65,
+   "wind": 21.2,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 19.2,
+   "lo": 13.4,
+   "sh": 7.9,
+   "hu": 70,
+   "wind": 18.1,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 19.5,
+   "lo": 14.0,
+   "sh": 7.2,
+   "hu": 68,
+   "wind": 17.9,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 13.7,
+   "sh": 9.1,
+   "hu": 70,
+   "wind": 18.9,
+   "rate": 90
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 20.7,
+   "lo": 14.7,
+   "sh": 7.4,
+   "hu": 71,
+   "wind": 16.4,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 22.4,
+   "lo": 15.5,
+   "sh": 8.2,
+   "hu": 72,
+   "wind": 16.5,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 21.2,
+   "lo": 14.8,
+   "sh": 8.8,
+   "hu": 73,
+   "wind": 18.1,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 20.6,
+   "lo": 14.6,
+   "sh": 8.1,
+   "hu": 73,
+   "wind": 17.8,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 20.6,
+   "lo": 13.7,
+   "sh": 7.4,
+   "hu": 69,
+   "wind": 20.5,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 19.5,
+   "lo": 13.3,
+   "sh": 8.0,
+   "hu": 68,
+   "wind": 19.0,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 19.3,
+   "lo": 14.0,
+   "sh": 7.7,
+   "hu": 65,
+   "wind": 19.2,
+   "rate": 60
+  }
+ ]
+}

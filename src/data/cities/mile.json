@@ -1,0 +1,1317 @@
+{
+ "key": "弥勒",
+ "prov": "云南·红河州（昆明高铁半小时到一小时）",
+ "region": "云南",
+ "lead": "离昆明很近的温泉小城，加上一片红砖艺术建筑（东风韵），适合住一两晚泡汤、发呆；冬天没有花，景点撑不起来，想看东西的人会觉得单薄。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "昆明南高铁约半小时到一小时",
+   "full": "昆明南高铁到弥勒，各帖说「35分钟」「半小时」「一小时」不等（小红书 2026-11、2026-12），以 12306 为准；昆明自驾约 1 小时出头（小红书 2026-12）。弥勒在昆明—建水—元阳这条线的东边，到建水开车约 2 小时（未核实）。乘飞机抵达昆明后可转高铁。"
+  },
+  {
+   "k": "建议",
+   "v": "1–2 天",
+   "full": "1–2 晚。主要内容是泡温泉加东风韵半天，住一晚够，想彻底放松住两晚。它更像昆明和建水之间的一个歇脚点，而不是一个值得专程来的地方。"
+  },
+  {
+   "k": "人和价格",
+   "v": "半山温泉168元/人，节假日人挤",
+   "full": "冬天是温泉的季节，但不是旺季；节假日湖泉半山温泉「人多到无语」（小红书 2026-04）。半山温泉单买 168 元/人（小红书 2025-08）。美憬阁等温泉酒店十二月实价未查。"
+  },
+  {
+   "k": "要注意",
+   "v": "节假日半山温泉「人多到无语」，泡池不全开",
+   "full": "节假日半山温泉「人多到无语」，泡池不全开"
+  }
+ ],
+ "center": [
+  103.40919016666668,
+  24.372494
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-c938e204306e30cf40c1.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-631e20a955411b99b8d2.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-c3b829066ede03f5944f.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-3987d34cc0f14d634a5f.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-56a962e1deaa6209d732.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 113,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-957d812e43bf185f1129.webp",
+  "https://antonailog.com/more/travel/media/p-65c609df16d4f24b9cb3.webp",
+  "https://antonailog.com/more/travel/media/p-0a37772b2a7531f67cca.webp",
+  "https://antonailog.com/more/travel/media/p-30a7f488bcc55f93bb12.webp",
+  "https://antonailog.com/more/travel/media/p-0741c8ab1ac068623c5e.webp",
+  "https://antonailog.com/more/travel/media/p-8b0d93a915d0e26ff349.webp",
+  "https://antonailog.com/more/travel/media/p-446f7a86a963a810324c.webp",
+  "https://antonailog.com/more/travel/media/p-8452c82715ae5c233421.webp",
+  "https://antonailog.com/more/travel/media/p-541610807091d880ba57.webp",
+  "https://antonailog.com/more/travel/media/p-87aa0da266e8cb4a9fb4.webp",
+  "https://antonailog.com/more/travel/media/p-08247b9bd8bb28b198a9.webp",
+  "https://antonailog.com/more/travel/media/p-f8cf493d539a0b57b9a6.webp",
+  "https://antonailog.com/more/travel/media/p-1b6a76b415cfcb14b23b.webp",
+  "https://antonailog.com/more/travel/media/p-2c1c44f49afd57016f56.webp",
+  "https://antonailog.com/more/travel/media/p-640e2bced88f44eb6e88.webp",
+  "https://antonailog.com/more/travel/media/p-823217ee3933215387fe.webp",
+  "https://antonailog.com/more/travel/media/p-8a35763da58b5d729499.webp",
+  "https://antonailog.com/more/travel/media/p-293295cee02e4d474e24.webp",
+  "https://antonailog.com/more/travel/media/p-cd0618c27ef3ed7981f5.webp",
+  "https://antonailog.com/more/travel/media/p-ef5756d15b6402032074.webp",
+  "https://antonailog.com/more/travel/media/p-cb961695a20411dea99e.webp",
+  "https://antonailog.com/more/travel/media/p-631e20a955411b99b8d2.webp",
+  "https://antonailog.com/more/travel/media/p-65f17a038e794ba571f6.webp",
+  "https://antonailog.com/more/travel/media/p-7bf9a6e85bbef4965c4d.webp",
+  "https://antonailog.com/more/travel/media/p-8581556735646b071a79.webp",
+  "https://antonailog.com/more/travel/media/p-0d99354687eca41b8ca0.webp",
+  "https://antonailog.com/more/travel/media/p-e24dd02e44091e9a7683.webp",
+  "https://antonailog.com/more/travel/media/p-bbb579c6e3642dd73eef.webp",
+  "https://antonailog.com/more/travel/media/p-344b8931a9c329495fef.webp",
+  "https://antonailog.com/more/travel/media/p-3987d34cc0f14d634a5f.webp",
+  "https://antonailog.com/more/travel/media/p-31c66876197cb5b012ef.webp",
+  "https://antonailog.com/more/travel/media/p-d045fdf4c410a6055d53.webp",
+  "https://antonailog.com/more/travel/media/p-0914f41b3279c0c11de3.webp",
+  "https://antonailog.com/more/travel/media/p-cbe4e97faf60628a6c56.webp",
+  "https://antonailog.com/more/travel/media/p-8b18c92d66fe026ed8df.webp",
+  "https://antonailog.com/more/travel/media/p-d074d3ce8732b21aa8d0.webp",
+  "https://antonailog.com/more/travel/media/p-6a907de8e61a63c2e02e.webp",
+  "https://antonailog.com/more/travel/media/p-d8124144b03b1c85bc41.webp",
+  "https://antonailog.com/more/travel/media/p-39d26281c80e5b453d52.webp",
+  "https://antonailog.com/more/travel/media/p-58fd81df889a72bd9ef1.webp",
+  "https://antonailog.com/more/travel/media/p-04b62a90fbd9e2ba4e92.webp",
+  "https://antonailog.com/more/travel/media/p-a7b38942d3ea27ad1197.webp",
+  "https://antonailog.com/more/travel/media/p-8591577123d11ef3b689.webp",
+  "https://antonailog.com/more/travel/media/p-f642b66e7eeaa3dc87ac.webp",
+  "https://antonailog.com/more/travel/media/p-911300066681c3bf78e4.webp",
+  "https://antonailog.com/more/travel/media/p-90d6840b878c136246ce.webp",
+  "https://antonailog.com/more/travel/media/p-47bf78bca95a6167d86e.webp",
+  "https://antonailog.com/more/travel/media/p-17ce5dabd98399a2c5d8.webp",
+  "https://antonailog.com/more/travel/media/p-ec1a748af7b9eac13e70.webp",
+  "https://antonailog.com/more/travel/media/p-8ee386e1ed956c00e8b3.webp",
+  "https://antonailog.com/more/travel/media/p-5070e75476878afa4420.webp",
+  "https://antonailog.com/more/travel/media/p-19a41d11ac77eba778d6.webp",
+  "https://antonailog.com/more/travel/media/p-63b7d17dbdeea26dfd10.webp",
+  "https://antonailog.com/more/travel/media/p-3b18f0d787b0786d1d70.webp",
+  "https://antonailog.com/more/travel/media/p-7d534df227883226e2a0.webp",
+  "https://antonailog.com/more/travel/media/p-7793cdf7dda9c582527d.webp",
+  "https://antonailog.com/more/travel/media/p-1c17b8ea38f20125121d.webp",
+  "https://antonailog.com/more/travel/media/p-d39833713a1fa68f0e66.webp",
+  "https://antonailog.com/more/travel/media/p-0dbb73d65f89960500a3.webp",
+  "https://antonailog.com/more/travel/media/p-915f62adc7c58c3dec50.webp",
+  "https://antonailog.com/more/travel/media/p-e00c807582a157465bdc.webp",
+  "https://antonailog.com/more/travel/media/p-7f224f0c002413ee82f8.webp",
+  "https://antonailog.com/more/travel/media/p-e543bf5566def24b3d35.webp",
+  "https://antonailog.com/more/travel/media/p-8ea6c0281be005d92276.webp",
+  "https://antonailog.com/more/travel/media/p-f1a1ccacd8f1cf454036.webp",
+  "https://antonailog.com/more/travel/media/p-47992d808f80c7efae2e.webp",
+  "https://antonailog.com/more/travel/media/p-ce8ea478cfe3f37b2f5b.webp",
+  "https://antonailog.com/more/travel/media/p-958a9b323a834e2f93a8.webp",
+  "https://antonailog.com/more/travel/media/p-56887eca905d618ee998.webp",
+  "https://antonailog.com/more/travel/media/p-3065e91d6da28211777e.webp",
+  "https://antonailog.com/more/travel/media/p-6cb373505cc376976f0f.webp",
+  "https://antonailog.com/more/travel/media/p-c938e204306e30cf40c1.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "东风韵",
+   "what": "红砖艺术建筑群景区",
+   "loc": [
+    103.38475,
+    24.313135
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-c938e204306e30cf40c1.webp",
+    "https://antonailog.com/more/travel/media/p-791911c231381e467b9e.webp",
+    "https://antonailog.com/more/travel/media/p-53117425dd7a7058960e.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "东风韵美憬阁酒店",
+   "what": "红砖设计温泉酒店",
+   "loc": [
+    103.380365,
+    24.314058
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-c3b829066ede03f5944f.webp",
+    "https://antonailog.com/more/travel/media/p-b337bc41da9214fe3e97.webp",
+    "https://antonailog.com/more/travel/media/p-f5d3e3c6e11632f52a40.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "湖泉生态园",
+   "what": "温泉酒店区，半山温泉",
+   "loc": [
+    103.408522,
+    24.403323
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-b958c25b61cece40dfd6.webp",
+    "https://antonailog.com/more/travel/media/p-e82d25a745c22ff45767.webp",
+    "https://antonailog.com/more/travel/media/p-10f00a50b3f8c1e1aad1.webp"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "太平湖森林小镇",
+   "what": "湖边森林景区，秋天好看",
+   "loc": [
+    103.513505,
+    24.399152
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-6e4ec4f6b5fcab647cea.webp",
+    "https://antonailog.com/more/travel/media/p-a8178e4879a2db8fb1ec.webp",
+    "https://antonailog.com/more/travel/media/p-27dfa33081c9c1cd6f81.webp"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "云南红酒庄",
+   "what": "葡萄酒庄",
+   "loc": [
+    103.387139,
+    24.303995
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-56a962e1deaa6209d732.webp",
+    "https://antonailog.com/more/travel/media/p-360d90443e9d55212c0e.webp",
+    "https://antonailog.com/more/travel/media/p-4a0d6ef7c091baa66389.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "可邑小镇",
+   "what": "彝族阿细人村寨",
+   "loc": [
+    103.38086,
+    24.501301
+   ],
+   "photos": []
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "12月的温泉快乐到模糊了[doge]",
+   "问": null,
+   "点赞": 143,
+   "平台": "小红书",
+   "帖子": "冬天该泡温泉了",
+   "链接": "https://www.xiaohongshu.com/explore/6b13c411000000000e00151c",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "住的美憬阁的温泉房，还带了个私汤♨️。入住就约了管家导览，跟着听红砖建筑故事，还发现几个好拍的角落。",
+   "问": null,
+   "点赞": 129,
+   "平台": "小红书",
+   "帖子": "一个人来弥勒待了两天，住的安逸",
+   "链接": "https://www.xiaohongshu.com/explore/6b1bc460000000002a011bfe",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "湖泉和多年前入住感受差不多，虽然开业多年 但是房间整体细节、品质都很不错",
+   "问": null,
+   "点赞": 58,
+   "平台": "小红书",
+   "帖子": "湖泉酒店",
+   "链接": "https://www.xiaohongshu.com/explore/69c68e09000000002302598b",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "错峰来弥勒 在湖泉和美憬阁之间纠结了很久",
+   "问": null,
+   "点赞": 58,
+   "平台": "小红书",
+   "帖子": "湖泉酒店",
+   "链接": "https://www.xiaohongshu.com/explore/69c68e09000000002302598b",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "【竹园贾记卤鸡卷粉】好吃",
+   "问": null,
+   "点赞": 42,
+   "平台": "小红书",
+   "帖子": "弥勒的冬天有点冷",
+   "链接": "https://www.xiaohongshu.com/explore/6af32a0b000000002b00671d",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "佛成商都大家就不要去了，很普通的菜市场",
+   "问": null,
+   "点赞": 42,
+   "平台": "小红书",
+   "帖子": "小红书·小禹",
+   "链接": "https://www.xiaohongshu.com/explore/6af32a0b000000002b00671d",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "走进弥勒美憬阁的下午 我站在阳台的窗边愣了好几秒 红砖、坡地、远处连绵的绿意",
+   "问": null,
+   "点赞": 31,
+   "平台": "小红书",
+   "帖子": "云南是另一个意大利",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d26a6000000000f03071d",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "东风韵：核心景点几乎只剩下万花筒了，配合旁边的酒店拍照挺出片的，但仅仅是出片而已。",
+   "问": null,
+   "点赞": 13,
+   "平台": "小红书",
+   "帖子": "弥勒｜冬日景点简评",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d6819000000000f030d19",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "冬天适合去弥勒吗？我觉得不适合，因为没有花海的景色逊色太多，除了网红打卡，不适合年轻人。",
+   "问": null,
+   "点赞": 13,
+   "平台": "小红书",
+   "帖子": "弥勒｜冬日景点简评",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d6819000000000f030d19",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "太平湖：银杏叶落得很快，秋色彩树不够大也不够集中，空旷的景区几乎都是旅游团",
+   "问": null,
+   "点赞": 13,
+   "平台": "小红书",
+   "帖子": "小红书·诗人浪子",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d6819000000000f030d19",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "红酒庄：跟着讲解也就三十分钟逛完，也许来这里就是品酒买酒的吧。",
+   "问": null,
+   "点赞": 13,
+   "平台": "小红书",
+   "帖子": "小红书·诗人浪子",
+   "链接": "https://www.xiaohongshu.com/explore/6b1d6819000000000f030d19",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "半山温泉对外开放 节假日人多到无语 还有泡池不开放",
+   "问": null,
+   "点赞": 12,
+   "平台": "小红书",
+   "帖子": "弥勒游",
+   "链接": "https://www.xiaohongshu.com/explore/69d3b72b000000002200cf4b",
+   "时间": "2026-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "说走就走的旅行这次是滇东南，昆明逛吃一天，🚄一小时就到了这座温泉小城。22°的天气，温暖的阳光，低廉的物价，旅居的老人",
+   "问": null,
+   "点赞": 8,
+   "平台": "小红书",
+   "帖子": "小城弥勒，冬日快乐！",
+   "链接": "https://www.xiaohongshu.com/explore/6b20df7c0000000006026c77",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "如图的泉眼是半山温泉的，个人感觉非常好非常干净。",
+   "问": null,
+   "点赞": 5,
+   "平台": "小红书",
+   "帖子": "对比湖泉半山温泉和沐心谷温泉",
+   "链接": "https://www.xiaohongshu.com/explore/6a914236000000000a009cd0",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "看了云南红河州，弥勒县的温泉产业，有一种感觉，他们想靠温泉发展地方特色经济产业，愿望很好，但是不得要领，搞得不伦不类，像农村澡堂子，有点可惜！",
+   "问": null,
+   "点赞": 5,
+   "平台": "B站",
+   "帖子": "云南弥勒3日VLOG | 东风韵·绝美的魔幻秘境",
+   "链接": "https://www.bilibili.com/video/BV1dR4y1f7QR",
+   "时间": "2023-05",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "为什么你去的时候人这么少，我们去的时候人好多啊",
+   "问": null,
+   "点赞": 4,
+   "平台": "B站",
+   "帖子": "云南弥勒3日VLOG | 东风韵",
+   "链接": "https://www.bilibili.com/video/BV1dR4y1f7QR",
+   "时间": "2022-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "女生更衣室有臭味，很闷；山上的泡池有四分之一都没开，很多池子看不到入水口，水不多，像个澡堂子",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "弥勒湖泉半山温泉个人感受",
+   "链接": "https://www.xiaohongshu.com/explore/6979ccab0000000009039fa6",
+   "时间": "2026-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "乍甸鲜奶的焦糖布丁好吃到爆啊！",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "小红书评论（同上笔记下）",
+   "链接": "https://www.xiaohongshu.com/explore/6af32a0b000000002b00671d",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "没有刻意的精致，只有原生的艺术张力，小众又独特，让人一眼沦陷。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿点评·未来可美好",
+   "链接": "https://touch.travel.qunar.com/poi/23344740",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "整体而言不值，都是人为景观",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿点评·economicsj",
+   "链接": "https://touch.travel.qunar.com/poi/23344740",
+   "时间": "2021-09",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "门票价观光车100元/人，个人觉得性价比一般",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿点评·梓平",
+   "链接": "https://touch.travel.qunar.com/poi/23344740",
+   "时间": "2024-07",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7667507354670103473",
+   "title": "这怎么还不带胖的 真的超舒服的啊",
+   "likes": 383756,
+   "saves": 126847,
+   "cover": "https://antonailog.com/more/travel/media/p-40c003fd0f95367a7e9d.webp",
+   "by": "猪宝子",
+   "href": "https://www.douyin.com/video/7667507354670103473",
+   "dur": 165
+  },
+  {
+   "kind": "抖音",
+   "id": "7668620533684173041",
+   "title": "光吃不胖？ 弥勒攻略，你们要，你们得到",
+   "likes": 112641,
+   "saves": 51677,
+   "cover": "https://antonailog.com/more/travel/media/p-4f704ddf576209dc21f9.webp",
+   "by": "猪宝子",
+   "href": "https://www.douyin.com/video/7668620533684173041",
+   "dur": 297
+  },
+  {
+   "kind": "抖音",
+   "id": "7690946955689659663",
+   "title": "弥勒这座云南宝藏小城，我看谁还没有来过",
+   "likes": 41169,
+   "saves": 1077,
+   "cover": "https://antonailog.com/more/travel/media/p-552e6c9721417274ae8f.webp",
+   "by": "子芸芸",
+   "href": "https://www.douyin.com/video/7690946955689659663",
+   "dur": 100
+  },
+  {
+   "kind": "抖音",
+   "id": "7701180882840805834",
+   "title": "在弥勒泡温泉吃烧烤，爽得很",
+   "likes": 24372,
+   "saves": 6359,
+   "cover": "https://antonailog.com/more/travel/media/p-12f1214d3efa112193a1.webp",
+   "by": "及及公主",
+   "href": "https://www.douyin.com/video/7701180882840805834",
+   "dur": 334
+  },
+  {
+   "kind": "抖音",
+   "id": "7660054724490315387",
+   "title": "32岁情侣特种兵暑假极限逛吃云南弥勒",
+   "likes": 16738,
+   "saves": 16909,
+   "cover": "https://antonailog.com/more/travel/media/p-d980c7c11a6b3620ccad.webp",
+   "by": "重庆小小李",
+   "href": "https://www.douyin.com/video/7660054724490315387",
+   "dur": 191
+  },
+  {
+   "kind": "抖音",
+   "id": "7700567198176180659",
+   "title": "弥勒真的是个质感很棒的城市，和很多普通小县城的氛围完全不一样。这两天在弥勒，我体验到了好多之前从来没感受过的快乐！",
+   "likes": 15863,
+   "saves": 2303,
+   "cover": "https://antonailog.com/more/travel/media/p-8928980a09063e97c6f5.webp",
+   "by": "小卢同学",
+   "href": "https://www.douyin.com/video/7700567198176180659",
+   "dur": 393
+  },
+  {
+   "kind": "抖音",
+   "id": "7718639538498833727",
+   "title": "打卡弥勒太平湖森林公园。 红河弥勒最大的湖—太平湖森林公园，美景如画",
+   "likes": 7039,
+   "saves": 2151,
+   "cover": "https://antonailog.com/more/travel/media/p-db25d2fa03fbcf8bd73a.webp",
+   "by": "七月王👸",
+   "href": "https://www.douyin.com/video/7718639538498833727",
+   "dur": 50
+  },
+  {
+   "kind": "抖音",
+   "id": "7683463856681298085",
+   "title": "云南过冬旅居四地换住路线给您安排好了，弥勒-建水-普洱-版纳",
+   "likes": 5,
+   "saves": 6,
+   "cover": "https://antonailog.com/more/travel/media/p-b1bb853f0125b6e37c89.webp",
+   "by": "旅居客度假康养",
+   "href": "https://www.douyin.com/video/7683463856681298085",
+   "dur": 80
+  },
+  {
+   "kind": "B站",
+   "id": "BV1G34y187L4",
+   "title": "自驾来到云南弥勒，这里的温泉很有名，去泡温泉喽！",
+   "plays": 21203,
+   "at": "2022-03",
+   "see": "普通游客视角的温泉区实景",
+   "cover": "https://antonailog.com/more/travel/media/p-0a28482a89aa8e1d5089.webp",
+   "href": "https://www.bilibili.com/video/BV1G34y187L4"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1dR4y1f7QR",
+   "title": "云南弥勒3日VLOG | 东风韵·绝美的魔幻秘境",
+   "plays": 13918,
+   "at": "2022-11",
+   "see": "红砖建筑群的整体样子和空间感",
+   "cover": "https://antonailog.com/more/travel/media/p-f772ee886ca6e387febd.webp",
+   "href": "https://www.bilibili.com/video/BV1dR4y1f7QR"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1fx4y1u7KM",
+   "title": "云南弥勒｜东风韵美憬阁酒店开箱，顺便逛逛东风韵景区",
+   "plays": 5132,
+   "at": "2023-01",
+   "see": "房间、温泉、公共区域的样子",
+   "cover": "https://antonailog.com/more/travel/media/p-b272d9572d5c5b4000bf.webp",
+   "href": "https://www.bilibili.com/video/BV1fx4y1u7KM"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1mZ421M7ku",
+   "title": "在弥勒五天泡了四天♨️我最爱的温泉是这🏝️",
+   "plays": 2148,
+   "at": "2024-06",
+   "see": "几家温泉的对比",
+   "cover": "https://antonailog.com/more/travel/media/p-5abb2da88634dfd3867c.webp",
+   "href": "https://www.bilibili.com/video/BV1mZ421M7ku"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "冬天该泡温泉了",
+   "likes": 143,
+   "href": "https://www.xiaohongshu.com/explore/6b13c411000000000e00151c"
+  },
+  {
+   "title": "一个人来弥勒待了两天，住的安逸",
+   "likes": 129,
+   "href": "https://www.xiaohongshu.com/explore/6b1bc460000000002a011bfe"
+  },
+  {
+   "title": "湖泉酒店",
+   "likes": 58,
+   "href": "https://www.xiaohongshu.com/explore/69c68e09000000002302598b"
+  },
+  {
+   "title": "弥勒湖泉半山温泉个人感受",
+   "likes": 54,
+   "href": "https://www.xiaohongshu.com/explore/6979ccab0000000009039fa6"
+  },
+  {
+   "title": "弥勒的冬天有点冷",
+   "likes": 42,
+   "href": "https://www.xiaohongshu.com/explore/6af32a0b000000002b00671d"
+  },
+  {
+   "title": "避雷！东风韵！",
+   "likes": 42,
+   "href": "https://www.xiaohongshu.com/explore/691ef21b000000000d00f1e6"
+  },
+  {
+   "title": "弥勒湖泉酒店C栋房型测评",
+   "likes": 37,
+   "href": "https://www.xiaohongshu.com/explore/68931a9f00000000250138ae"
+  },
+  {
+   "title": "弥勒，其实可以不来",
+   "likes": 35,
+   "href": "https://www.xiaohongshu.com/explore/68a954ad000000001b03c3cf"
+  },
+  {
+   "title": "云南是另一个意大利",
+   "likes": 31,
+   "href": "https://www.xiaohongshu.com/explore/6b1d26a6000000000f03071d"
+  },
+  {
+   "title": "这个冬天！避开人群去弥勒泡天然温泉",
+   "likes": 25,
+   "href": "https://www.xiaohongshu.com/explore/6affa1970000000026024d61"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "玩",
+   "名字": "泡温泉",
+   "副题": "湖泉半山温泉，或住带私汤的酒店",
+   "为什么": "口碑分化：有人说干净，有人说像澡堂子；想安静住私汤房",
+   "花费短": "半山温泉单买 168 元/人",
+   "预订短": "节假日要订",
+   "花费": "半山温泉单买 168 元/人（小红书 2025-08），两人 336 元；住湖泉酒店一般含温泉票（未核实）。",
+   "耗时": "半天",
+   "预订": "节假日要订；平时现场买（未核实）",
+   "小心": "公共温泉池常有部分泡池不开、节假日人挤，冬天也有人觉得「像澡堂子」；想安静就住带私汤的房间。自带泳裤（小红书 2026-11 提醒）。湖泉一带夏秋小黑虫多的投诉集中在 9–10 月，十二月是否还有未核实。",
+   "正文": "弥勒城边的湖泉一带是温泉酒店区，最出名的是湖泉的半山温泉，山坡上十几个露天泡池，还有游泳池。另一种泡法是住带私汤的房间，不用和别人挤。冬天晒着太阳泡是这里最主要的乐趣；口碑分化大，有人觉得干净舒服，有人觉得像澡堂子。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-b958c25b61cece40dfd6.webp",
+    "https://antonailog.com/more/travel/media/p-e82d25a745c22ff45767.webp",
+    "https://antonailog.com/more/travel/media/p-10f00a50b3f8c1e1aad1.webp"
+   ],
+   "地图": [
+    3
+   ],
+   "视频": [
+    "BV1G34y187L4",
+    "BV1mZ421M7ku"
+   ],
+   "原话": [
+    {
+     "原话": "12月的温泉快乐到模糊了[doge]",
+     "点赞": 143,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b13c411000000000e00151c"
+    },
+    {
+     "原话": "湖泉和多年前入住感受差不多，虽然开业多年 但是房间整体细节、品质都很不错",
+     "点赞": 58,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69c68e09000000002302598b"
+    },
+    {
+     "原话": "半山温泉对外开放 节假日人多到无语 还有泡池不开放",
+     "点赞": 12,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69d3b72b000000002200cf4b"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "住",
+   "名字": "住东风韵美憬阁",
+   "副题": "红砖设计酒店带私汤",
+   "为什么": "夸奖多带推广味，没找到住过的人的差评，价格待查",
+   "花费短": "价格还没查到",
+   "预订短": "要提前订",
+   "花费": "未查到十二月实价，待补",
+   "耗时": "一到两晚",
+   "预订": "要",
+   "小心": "找到的夸奖多带推广味，没找到入住过的人的负面原话；价格和真实口碑待补。",
+   "正文": "东风韵园区里的雅高美憬阁酒店，整栋红砖拱廊围成圆形院子，房间有带私汤的温泉房，园区里能散步看砖塔、湖边有海鸥。是弥勒「住着就是玩」的那种选择：不出门，泡汤、吃饭、在院子里晒太阳。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-c3b829066ede03f5944f.webp",
+    "https://antonailog.com/more/travel/media/p-b337bc41da9214fe3e97.webp",
+    "https://antonailog.com/more/travel/media/p-f5d3e3c6e11632f52a40.webp",
+    "https://antonailog.com/more/travel/media/p-c938e204306e30cf40c1.webp",
+    "https://antonailog.com/more/travel/media/p-791911c231381e467b9e.webp",
+    "https://antonailog.com/more/travel/media/p-53117425dd7a7058960e.webp"
+   ],
+   "地图": [
+    2,
+    1
+   ],
+   "视频": [
+    "BV1fx4y1u7KM"
+   ],
+   "原话": [
+    {
+     "原话": "住的美憬阁的温泉房，还带了个私汤♨️。入住就约了管家导览，跟着听红砖建筑故事，还发现几个好拍的角落。",
+     "点赞": 129,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1bc460000000002a011bfe"
+    },
+    {
+     "原话": "错峰来弥勒 在湖泉和美憬阁之间纠结了很久",
+     "点赞": 58,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/69c68e09000000002302598b"
+    },
+    {
+     "原话": "走进弥勒美憬阁的下午 我站在阳台的窗边愣了好几秒 红砖、坡地、远处连绵的绿意",
+     "点赞": 31,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1d26a6000000000f03071d"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "吃",
+   "名字": "吃卤鸡卷粉、喝乍甸鲜奶",
+   "副题": "",
+   "为什么": "不是美食目的地，只有零星推荐，没找到系统评价",
+   "花费短": "价格还没查到",
+   "预订短": "不用订",
+   "花费": "未查到，小店价格低（未核实）",
+   "耗时": "随时",
+   "预订": "不用",
+   "小心": "弥勒不是美食目的地，吃的东西不如昆明和建水丰富；以上只是零星推荐，没找到系统的评价。",
+   "正文": "弥勒和周边的家常吃法：卷粉（米浆蒸成的薄粉皮卷起来）配卤鸡，或者卤鸡米线；附近个旧乍甸的牛奶出名，鲜奶吧里有布丁、奶白酒。都是小店，便宜，适合泡完温泉随便吃。",
+   "图": [],
+   "地图": [],
+   "视频": [],
+   "原话": [
+    {
+     "原话": "【竹园贾记卤鸡卷粉】好吃",
+     "点赞": 42,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6af32a0b000000002b00671d"
+    },
+    {
+     "原话": "佛成商都大家就不要去了，很普通的菜市场",
+     "点赞": 42,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6af32a0b000000002b00671d"
+    },
+    {
+     "原话": "乍甸鲜奶的焦糖布丁好吃到爆啊！",
+     "点赞": 0,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6af32a0b000000002b00671d"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "东风韵",
+   "副题": "一片红砖烧出来的艺术小镇",
+   "为什么": "冬天没花，核心只剩万花筒砖塔，「仅仅是出片而已」",
+   "花费短": "门票加观光车约 80–100 …",
+   "预订短": "不用订",
+   "花费": "门票加观光车约 80–100 元/人（去哪儿页面显示 80 元起，2026-12-15 读取；2024-07 点评写 100 元/人含观光车）。",
+   "耗时": "半天",
+   "预订": "不用",
+   "小心": "冬天没有薰衣草、三角梅也少，主要就是砖塔；网上大片多是夏天拍的。园区大，要坐观光车。",
+   "正文": "艺术家罗旭（未核实）在弥勒城郊用红砖手工垒出来的建筑群，最有名的是一组像窑炉又像竹笋的「万花筒」砖塔，没有钢筋，墙上留着三角孔洞，阳光从洞里穿过去。整个园区是前国营农场改的，有酒店、餐厅、艺术空间。照片很出片；去过的人对它的评价是「好看，但看完就完了」。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-c938e204306e30cf40c1.webp",
+    "https://antonailog.com/more/travel/media/p-791911c231381e467b9e.webp",
+    "https://antonailog.com/more/travel/media/p-53117425dd7a7058960e.webp"
+   ],
+   "地图": [
+    1
+   ],
+   "视频": [
+    "BV1dR4y1f7QR"
+   ],
+   "原话": [
+    {
+     "原话": "东风韵：核心景点几乎只剩下万花筒了，配合旁边的酒店拍照挺出片的，但仅仅是出片而已。",
+     "点赞": 13,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1d6819000000000f030d19"
+    },
+    {
+     "原话": "为什么你去的时候人这么少，我们去的时候人好多啊",
+     "点赞": 4,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1dR4y1f7QR"
+    },
+    {
+     "原话": "没有刻意的精致，只有原生的艺术张力，小众又独特，让人一眼沦陷。",
+     "点赞": 0,
+     "平台": "其他",
+     "链接": "https://touch.travel.qunar.com/poi/23344740"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "冬天的太平湖、红酒庄（名气有、冬天弱）",
+   "副题": "",
+   "为什么": "十二月去的人评价不高，名气大但冬天可能不值",
+   "花费短": "价格还没查到",
+   "预订短": "不用订",
+   "花费": "未查到",
+   "耗时": "各一两个小时",
+   "预订": "不用",
+   "小心": "可邑小镇、阿细跳月冬天是否有演出没查到。这一项正面原话很少。",
+   "正文": "弥勒周边常被推荐的太平湖森林小镇（秋天彩树）、云南红酒庄（葡萄酒厂参观品酒）、可邑小镇（彝族阿细跳月）。这几处都是季节性或团队游性质，十二月去的人评价不高，放在这里是让你知道「名气大但冬天可能不值」。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-6e4ec4f6b5fcab647cea.webp",
+    "https://antonailog.com/more/travel/media/p-a8178e4879a2db8fb1ec.webp",
+    "https://antonailog.com/more/travel/media/p-27dfa33081c9c1cd6f81.webp",
+    "https://antonailog.com/more/travel/media/p-56a962e1deaa6209d732.webp",
+    "https://antonailog.com/more/travel/media/p-360d90443e9d55212c0e.webp",
+    "https://antonailog.com/more/travel/media/p-4a0d6ef7c091baa66389.webp"
+   ],
+   "地图": [
+    4,
+    5,
+    6
+   ],
+   "视频": [],
+   "原话": [
+    {
+     "原话": "冬天适合去弥勒吗？我觉得不适合，因为没有花海的景色逊色太多，除了网红打卡，不适合年轻人。",
+     "点赞": 13,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1d6819000000000f030d19"
+    },
+    {
+     "原话": "太平湖：银杏叶落得很快，秋色彩树不够大也不够集中，空旷的景区几乎都是旅游团",
+     "点赞": 13,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1d6819000000000f030d19"
+    },
+    {
+     "原话": "红酒庄：跟着讲解也就三十分钟逛完，也许来这里就是品酒买酒的吧。",
+     "点赞": 13,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1d6819000000000f030d19"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "美憬阁有私汤温泉房，院子里晒太阳",
+    "弊": "公共温泉常有池子不开，有人嫌像澡堂子"
+   },
+   "吃": {
+    "等级": "",
+    "利": "竹园贾记卤鸡卷粉、乍甸鲜奶焦糖布丁",
+    "弊": "不是美食目的地，不如昆明和建水丰富"
+   },
+   "风景": {
+    "等级": "",
+    "利": "东风韵红砖砖塔，阳光从三角孔洞穿过",
+    "弊": "冬天没有花海，网上大片多是夏天拍的"
+   },
+   "人文": {
+    "等级": "",
+    "利": "红砖建筑是少见的当代建筑，和古镇不一样",
+    "弊": "冬天景点少，看人文给得不多"
+   }
+  },
+  "介意": [
+   "节假日半山温泉「人多到无语」，泡池不全开"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 18.1,
+   "lo": 7.8,
+   "sh": 6.9,
+   "hu": 78,
+   "wind": 13.2,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 18.1,
+   "lo": 8.2,
+   "sh": 6.6,
+   "hu": 78,
+   "wind": 14.6,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 18.2,
+   "lo": 8.7,
+   "sh": 6.8,
+   "hu": 77,
+   "wind": 13.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 18.1,
+   "lo": 8.4,
+   "sh": 5.2,
+   "hu": 77,
+   "wind": 12.6,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 17.8,
+   "lo": 7.7,
+   "sh": 6.2,
+   "hu": 78,
+   "wind": 14.6,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 17.9,
+   "lo": 8.8,
+   "sh": 6.0,
+   "hu": 76,
+   "wind": 13.3,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 17.3,
+   "lo": 7.2,
+   "sh": 6.0,
+   "hu": 77,
+   "wind": 11.3,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 17.5,
+   "lo": 7.6,
+   "sh": 5.7,
+   "hu": 79,
+   "wind": 13.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 19.3,
+   "lo": 8.4,
+   "sh": 7.4,
+   "hu": 77,
+   "wind": 14.1,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 19.1,
+   "lo": 8.5,
+   "sh": 7.0,
+   "hu": 77,
+   "wind": 13.5,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 17.8,
+   "lo": 7.7,
+   "sh": 6.1,
+   "hu": 79,
+   "wind": 12.4,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 17.5,
+   "lo": 8.0,
+   "sh": 5.6,
+   "hu": 76,
+   "wind": 14.1,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 17.9,
+   "lo": 8.7,
+   "sh": 6.3,
+   "hu": 78,
+   "wind": 14.5,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 8.2,
+   "sh": 5.0,
+   "hu": 80,
+   "wind": 14.6,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 18.2,
+   "lo": 8.0,
+   "sh": 6.2,
+   "hu": 79,
+   "wind": 15.0,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 16.4,
+   "lo": 7.2,
+   "sh": 6.8,
+   "hu": 76,
+   "wind": 12.2,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 16.6,
+   "lo": 6.5,
+   "sh": 5.1,
+   "hu": 77,
+   "wind": 14.9,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 15.4,
+   "lo": 6.8,
+   "sh": 5.3,
+   "hu": 76,
+   "wind": 14.4,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 16.4,
+   "lo": 6.6,
+   "sh": 6.7,
+   "hu": 77,
+   "wind": 15.1,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 16.9,
+   "lo": 6.3,
+   "sh": 8.0,
+   "hu": 76,
+   "wind": 14.2,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 15.7,
+   "lo": 6.4,
+   "sh": 6.5,
+   "hu": 76,
+   "wind": 12.2,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 16.7,
+   "lo": 6.3,
+   "sh": 7.2,
+   "hu": 74,
+   "wind": 14.5,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 6.6,
+   "sh": 7.5,
+   "hu": 76,
+   "wind": 12.0,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 7.2,
+   "sh": 7.1,
+   "hu": 76,
+   "wind": 14.1,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 17.8,
+   "lo": 6.4,
+   "sh": 7.9,
+   "hu": 76,
+   "wind": 15.9,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 17.4,
+   "lo": 7.0,
+   "sh": 6.8,
+   "hu": 78,
+   "wind": 14.4,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 14.9,
+   "lo": 6.5,
+   "sh": 4.2,
+   "hu": 80,
+   "wind": 12.5,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 16.2,
+   "lo": 7.1,
+   "sh": 6.0,
+   "hu": 80,
+   "wind": 14.0,
+   "rate": 10
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 16.9,
+   "lo": 6.7,
+   "sh": 5.8,
+   "hu": 78,
+   "wind": 13.4,
+   "rate": 10
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 14.8,
+   "lo": 5.5,
+   "sh": 5.6,
+   "hu": 79,
+   "wind": 12.4,
+   "rate": 10
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 15.4,
+   "lo": 5.9,
+   "sh": 5.7,
+   "hu": 78,
+   "wind": 13.1,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 17.4,
+   "lo": 7.7,
+   "sh": 5.8,
+   "hu": 80,
+   "wind": 13.9,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 17.2,
+   "lo": 7.8,
+   "sh": 4.8,
+   "hu": 82,
+   "wind": 13.7,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 16.2,
+   "lo": 8.4,
+   "sh": 5.5,
+   "hu": 83,
+   "wind": 15.0,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 17.9,
+   "lo": 7.6,
+   "sh": 6.7,
+   "hu": 80,
+   "wind": 16.0,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 18.0,
+   "lo": 7.3,
+   "sh": 8.0,
+   "hu": 79,
+   "wind": 14.8,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 17.7,
+   "lo": 6.8,
+   "sh": 7.7,
+   "hu": 77,
+   "wind": 16.5,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 17.9,
+   "lo": 6.6,
+   "sh": 7.2,
+   "hu": 77,
+   "wind": 16.1,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 15.3,
+   "lo": 6.4,
+   "sh": 5.2,
+   "hu": 78,
+   "wind": 14.6,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 14.9,
+   "lo": 6.4,
+   "sh": 5.0,
+   "hu": 77,
+   "wind": 12.3,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 15.5,
+   "lo": 6.0,
+   "sh": 6.1,
+   "hu": 78,
+   "wind": 13.6,
+   "rate": 30
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+name: 资料勘误
+description: 补充营业时间、交通、地图位置或来源变更
+title: "[勘误] "
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 目的地、章节和地点名称
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 哪一条信息需要修正？
+      description: 请写明原文、建议改法和确认日期。请勿附带订单、个人证件或定位记录。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 可公开核实的来源
+      placeholder: 官网、场馆公告或运营方的公开链接

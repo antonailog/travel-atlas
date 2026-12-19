@@ -1,0 +1,1430 @@
+{
+ "key": "万宁",
+ "prov": "海南",
+ "region": "海南",
+ "lead": "三亚往北一个多小时车程、更散更年轻的一段海：冬天正好是冲浪旺季，日月湾有一群晒得黝黑的冲浪客，石梅湾、神州半岛是安静的度假酒店区；代价是十二月差不多每两天就有一天会下点雨，没有三亚那么暖那么晒。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "万宁站或神州站",
+   "full": "可飞海口美兰或三亚凤凰机场，再转乘环岛动车，按所在海湾选万宁站或神州站。自驾可走 G98 环岛高速，日月湾等片区之间需单独考虑接驳。"
+  },
+  {
+   "k": "建议",
+   "v": "3–4 天",
+   "full": "3 到 4 天。冲浪、石梅湾加浮潜、神州半岛住酒店、兴隆半天，大约 3 到 4 个点；按慢游节奏，再给 12 月的雨留一天余地。如果对冲浪没兴趣，2 天就够。"
+  },
+  {
+   "k": "人和价格",
+   "v": "人比三亚少，元旦游客同比涨五成",
+   "full": "元旦是万宁近两年最火的时段：2026 年元旦假期万宁接待游客 26.64 万人次，同比涨 52.72%（转引自什么值得买 2026-02 汇总）。日月湾田新村的冲浪民宿旺季「一房难求」。12-11 至 12-19 日月湾在办 WSL 世界冲浪积分赛（QS6000），19 号前后人和车都会多。整体人流比三亚亚龙湾、海棠湾少，但元旦前后酒店涨价幅度没查到实价，见待补。"
+  },
+  {
+   "k": "要注意",
+   "v": "元旦前后人多，田新村晚到大概率没免费车位",
+   "full": "元旦前后人多，田新村晚到大概率没免费车位；有本地人说海鲜被宰，海边餐吧饮品溢价高"
+  }
+ ],
+ "center": [
+  110.2545085,
+  18.658713
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-99e629d13bf9ba1b9ffb.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-7cfbc9e4c80be2c50eea.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-f7c3d3c48f17f075baec.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-4be8c6fe32bde2e369e7.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-89f61bd16cde3d461332.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 94,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-232737847fa54658c093.webp",
+  "https://antonailog.com/more/travel/media/p-b1d7f8b1605d109b5565.webp",
+  "https://antonailog.com/more/travel/media/p-bd62365c2be242d1008c.webp",
+  "https://antonailog.com/more/travel/media/p-a9844e8157285d8113db.webp",
+  "https://antonailog.com/more/travel/media/p-7cfbc9e4c80be2c50eea.webp",
+  "https://antonailog.com/more/travel/media/p-09f85bf272e390212ee1.webp",
+  "https://antonailog.com/more/travel/media/p-087664e9506b8ebfb0d5.webp",
+  "https://antonailog.com/more/travel/media/p-2a3dddeb3e1c4e8f3f5a.webp",
+  "https://antonailog.com/more/travel/media/p-1aea976d59b19d90b0f9.webp",
+  "https://antonailog.com/more/travel/media/p-0a3a1a52ef19de2a260f.webp",
+  "https://antonailog.com/more/travel/media/p-3d652bf7098b56290c55.webp",
+  "https://antonailog.com/more/travel/media/p-7e51dc6c64e7883bf68f.webp",
+  "https://antonailog.com/more/travel/media/p-4cc5b14c0938063df23f.webp",
+  "https://antonailog.com/more/travel/media/p-0f92e78ceab91a5b2263.webp",
+  "https://antonailog.com/more/travel/media/p-a1a8a7ac2c98356cee2f.webp",
+  "https://antonailog.com/more/travel/media/p-92ac711090a50aaf49c9.webp",
+  "https://antonailog.com/more/travel/media/p-45320b31c49778e0a99c.webp",
+  "https://antonailog.com/more/travel/media/p-7ee73ad7e41f2469b75e.webp",
+  "https://antonailog.com/more/travel/media/p-327341aff39957a44070.webp",
+  "https://antonailog.com/more/travel/media/p-e3545a988a64219155ea.webp",
+  "https://antonailog.com/more/travel/media/p-5ef965012625a395e2fa.webp",
+  "https://antonailog.com/more/travel/media/p-f7c3d3c48f17f075baec.webp",
+  "https://antonailog.com/more/travel/media/p-3c5ef690f1beeb04d3ca.webp",
+  "https://antonailog.com/more/travel/media/p-8a58b0e66dffbb2b57a6.webp",
+  "https://antonailog.com/more/travel/media/p-75b1a45de036184390d2.webp",
+  "https://antonailog.com/more/travel/media/p-d3552ee85f06fae7a93d.webp",
+  "https://antonailog.com/more/travel/media/p-d0bdf1b0598a2645e08a.webp",
+  "https://antonailog.com/more/travel/media/p-d9082d86f5904e59b867.webp",
+  "https://antonailog.com/more/travel/media/p-69d7c3352adb7b184963.webp",
+  "https://antonailog.com/more/travel/media/p-6938e62ee5c8757fcb96.webp",
+  "https://antonailog.com/more/travel/media/p-89f61bd16cde3d461332.webp",
+  "https://antonailog.com/more/travel/media/p-5c6141bcf643341c4996.webp",
+  "https://antonailog.com/more/travel/media/p-b114cac8f19c01d74824.webp",
+  "https://antonailog.com/more/travel/media/p-d5200e1f4c494b1c5fb4.webp",
+  "https://antonailog.com/more/travel/media/p-11b53175b46b27bd2e47.webp",
+  "https://antonailog.com/more/travel/media/p-44e18161a5799632da1d.webp",
+  "https://antonailog.com/more/travel/media/p-a3d1ad31101ce4e59ded.webp",
+  "https://antonailog.com/more/travel/media/p-b7a07cf893351a6a6c9f.webp",
+  "https://antonailog.com/more/travel/media/p-7d13790d91b55faf15d3.webp",
+  "https://antonailog.com/more/travel/media/p-b2381b5a7df89f0719aa.webp",
+  "https://antonailog.com/more/travel/media/p-af9c89e876a40a2f8dc4.webp",
+  "https://antonailog.com/more/travel/media/p-fad2e345dbba42f6308e.webp",
+  "https://antonailog.com/more/travel/media/p-f8b314667389d38acec2.webp",
+  "https://antonailog.com/more/travel/media/p-82a8ee2fce0e6479e71f.webp",
+  "https://antonailog.com/more/travel/media/p-99e629d13bf9ba1b9ffb.webp",
+  "https://antonailog.com/more/travel/media/p-73ce0a2c9b843be00584.webp",
+  "https://antonailog.com/more/travel/media/p-e493981bd313daba3855.webp",
+  "https://antonailog.com/more/travel/media/p-88e59f271431dc40f3ee.webp",
+  "https://antonailog.com/more/travel/media/p-6e952eda3459473ab515.webp",
+  "https://antonailog.com/more/travel/media/p-9e10604e9b4719f61b17.webp",
+  "https://antonailog.com/more/travel/media/p-30f4de45513d079c42e1.webp",
+  "https://antonailog.com/more/travel/media/p-950c2da552ae25be844a.webp",
+  "https://antonailog.com/more/travel/media/p-60b91dbb957dc8fd2ffe.webp",
+  "https://antonailog.com/more/travel/media/p-4be8c6fe32bde2e369e7.webp",
+  "https://antonailog.com/more/travel/media/p-3a3e0c0a4d4e23e76e3d.webp",
+  "https://antonailog.com/more/travel/media/p-fea98b72fb360cb53dba.webp",
+  "https://antonailog.com/more/travel/media/p-b10107961936d9752561.webp",
+  "https://antonailog.com/more/travel/media/p-8097d6eb1b48e6e40255.webp",
+  "https://antonailog.com/more/travel/media/p-cbc0c69926adf334b19f.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "日月湾",
+   "what": "冲浪的海湾，路边一排冲浪店",
+   "loc": [
+    110.216248,
+    18.628143
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-7d13790d91b55faf15d3.webp",
+    "https://antonailog.com/more/travel/media/p-b2381b5a7df89f0719aa.webp",
+    "https://antonailog.com/more/travel/media/p-af9c89e876a40a2f8dc4.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "中旅逐浪冲浪乐园",
+   "what": "日月湾的人工造浪池",
+   "loc": [
+    110.221225,
+    18.632975
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-fad2e345dbba42f6308e.webp",
+    "https://antonailog.com/more/travel/media/p-f8b314667389d38acec2.webp",
+    "https://antonailog.com/more/travel/media/p-82a8ee2fce0e6479e71f.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "田新村",
+   "what": "日月湾旁的渔村，冲浪民宿和海鲜店集中",
+   "loc": [
+    110.198975,
+    18.624175
+   ],
+   "photos": []
+  },
+  {
+   "n": 4,
+   "name": "石梅湾",
+   "what": "安静的长沙滩和度假酒店区",
+   "loc": [
+    110.27209,
+    18.661922
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-99e629d13bf9ba1b9ffb.webp",
+    "https://antonailog.com/more/travel/media/p-73ce0a2c9b843be00584.webp",
+    "https://antonailog.com/more/travel/media/p-e493981bd313daba3855.webp"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "凤凰九里书屋",
+   "what": "石梅湾海边的玻璃书屋",
+   "loc": [
+    110.271226,
+    18.662764
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-88e59f271431dc40f3ee.webp",
+    "https://antonailog.com/more/travel/media/p-6e952eda3459473ab515.webp",
+    "https://antonailog.com/more/travel/media/p-9e10604e9b4719f61b17.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "加井岛",
+   "what": "石梅湾对面的无人岛，浮潜点",
+   "loc": [
+    110.2906,
+    18.648177
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-30f4de45513d079c42e1.webp",
+    "https://antonailog.com/more/travel/media/p-950c2da552ae25be844a.webp",
+    "https://antonailog.com/more/travel/media/p-60b91dbb957dc8fd2ffe.webp"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "神州半岛旅游区-灯塔",
+   "what": "看日落的红白灯塔",
+   "loc": [
+    110.368032,
+    18.676047
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-4be8c6fe32bde2e369e7.webp",
+    "https://antonailog.com/more/travel/media/p-3a3e0c0a4d4e23e76e3d.webp",
+    "https://antonailog.com/more/travel/media/p-fea98b72fb360cb53dba.webp"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "兴隆热带植物园",
+   "what": "咖啡、可可、香草兰等热带植物",
+   "loc": [
+    110.197672,
+    18.735501
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-b10107961936d9752561.webp",
+    "https://antonailog.com/more/travel/media/p-8097d6eb1b48e6e40255.webp",
+    "https://antonailog.com/more/travel/media/p-cbc0c69926adf334b19f.webp"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "兴隆镇",
+   "what": "华侨小镇，南洋口味的咖啡和点心",
+   "loc": null,
+   "photos": []
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "都别去，海鲜本地同事都被宰，不如去吃老爸茶。",
+   "问": null,
+   "点赞": 200,
+   "平台": "B站",
+   "帖子": "B站评论（海南东线攻略视频下）",
+   "链接": "https://www.bilibili.com/video/BV1YwyfBwEMX",
+   "时间": "2025-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "海南产水果的，并不盛产海鲜的，海捕成本并不低养殖业又不发达。海鲜还得是东海渤海大湾。",
+   "问": null,
+   "点赞": 139,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV1YwyfBwEMX",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "去海里玩尽量不要涂防晒霜，因为市面上大多数的防嗮霜都会造成珊瑚白化，最好的就是涂这种防晒泥",
+   "问": null,
+   "点赞": 135,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV1vq4y1y7vg",
+   "时间": "2022-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "这里最重头的，还是一大片一大片的度假楼盘的开发，然后烂尾。周边设施的不完整，人口的稀少，服务的缺失，都注定万宁要成为一流的海滨度假城市（乡镇）还有很长的路要走[OK]",
+   "问": null,
+   "点赞": 84,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV1Fs4y1P7gy",
+   "时间": "2023-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "这是我第二次来万宁 上次住在石梅湾，但这次我们住的日月湾，有预算的直接住在石梅湾，环境更好一点",
+   "问": null,
+   "点赞": 35,
+   "平台": "小红书",
+   "帖子": "二刷万宁！学生党攻略",
+   "链接": "https://www.xiaohongshu.com/explore/6b1ea4f10000000009014014",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "今年春节这个酒店外面沙滩拍的夕阳，远处就是视频开头提到的灯塔",
+   "问": null,
+   "点赞": 27,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV1Fs4y1P7gy",
+   "时间": "2023-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "在神州半岛买了公寓，春节去过，跟我说餐厅要等一个小时，估计是刚放开啥都没有，位置确实不错，在刚上岛那里，喜来登还得开进去",
+   "问": null,
+   "点赞": 22,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV1Fs4y1P7gy",
+   "时间": "2023-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "万宁的天说变就变，刚到就下起大雨",
+   "问": null,
+   "点赞": 20,
+   "平台": "小红书",
+   "帖子": "以为要失望！阴天日月湾的冲浪太绝",
+   "链接": "https://www.xiaohongshu.com/explore/6b211e36000000001203c7e9",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "下了两天暴雨 终于放晴了 幸运儿当天上午就出太阳☀️ 立马带娃冲日月湾！ 浪很温柔 对小白超友好～",
+   "问": null,
+   "点赞": 9,
+   "平台": "小红书",
+   "帖子": "和女儿在万宁解锁人生第一道浪！",
+   "链接": "https://www.xiaohongshu.com/explore/6af96622000000002b03662c",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我俩差不多两三次左右就上板了，所以成就感很好hhh然后感觉人工造浪池真的比较安全，浪的方向稳定，大小可控",
+   "问": null,
+   "点赞": 8,
+   "平台": "小红书",
+   "帖子": "我在万宁冲浪的天（暴雨天）",
+   "链接": "https://www.xiaohongshu.com/explore/6b168de6000000001203998f",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "整体偏贵，一个人加上租衣服可能要四五百块钱",
+   "问": null,
+   "点赞": 8,
+   "平台": "小红书",
+   "帖子": "我在万宁冲浪的天（暴雨天）",
+   "链接": "https://www.xiaohongshu.com/explore/6b168de6000000001203998f",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "到之前一直在狂风暴雨，冲浪的一个小时也是不间断暴雨，虽说雨水海水都是湿，但雨还是时不时让人睁不开眼",
+   "问": null,
+   "点赞": 8,
+   "平台": "小红书",
+   "帖子": "我在万宁冲浪的天（暴雨天）",
+   "链接": "https://www.xiaohongshu.com/explore/6b168de6000000001203998f",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "那么多个湾，都说自己是最美的湾，其实，全都一个样，看一个就够了[笑哭]",
+   "问": null,
+   "点赞": 6,
+   "平台": "B站",
+   "帖子": "B站评论（神州半岛和石梅湾二选一视频下）",
+   "链接": "https://www.bilibili.com/video/BV1pT421y7Pt",
+   "时间": "2025-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "来兴隆一周才有机会喝一次咖啡！ 在中心市场北门，算是当地人去的早餐店！店主姐姐说话很温柔！ 加奶（炼乳）咖啡6块",
+   "问": null,
+   "点赞": 3,
+   "平台": "小红书",
+   "帖子": "来兴隆的第一杯咖啡",
+   "链接": "https://www.xiaohongshu.com/explore/6ae59d190000000006021af5",
+   "时间": "2026-10",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "万宁兴隆南洋旗舰店 避雷吧！11:30之后基本都要排队，各大吃喝平台无团购、优惠券，也罢关键是菜品真心难吃",
+   "问": null,
+   "点赞": 1,
+   "平台": "小红书",
+   "帖子": "小红书笔记",
+   "链接": "https://www.xiaohongshu.com/explore/6b0125a6000000002b006ac5",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "这次运气很好，去加井岛浮潜的时候赶上了一个好天气，看到了好多美丽的小鱼，整体体验还是很不错的。不过比起百福湾，不能上岛确实是一个劣势",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站视频简介（UP主 Maxic老咪）",
+   "链接": "https://www.bilibili.com/video/BV1BggazwEtd",
+   "时间": "未查到",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "11月的天气有点像开盲盒，偶尔会有台风尾巴扫过，如果你非要执着于那种透亮的“果冻玻璃海”，最好把预期稍微放平一点",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程攻略页·日月湾下的用户内容（讲石梅湾冬天）",
+   "链接": "https://gs.ctrip.com/html5/you/sight/846/3204.html",
+   "时间": "未查到（2026-12-15 页面）",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "我们12月到的海南，那时候三亚热得难受，万宁的温度却刚好。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "海南三亚和万宁哪个地方比较适合度假",
+   "链接": "https://www.zhihu.com/question/337740200/answer/2348257233",
+   "时间": "未查到",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "人比三亚少，海滩也比较朴实自然，如果你有车，还会找到不少小众野滩，不能太美",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "海南三亚和万宁哪个地方比较适合度假",
+   "链接": "https://www.zhihu.com/question/337740200/answer/2348257233",
+   "时间": "未查到",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "教练很好，很有耐心，讲解很详细，我和小伙伴基本3-4次就能站起来了",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿·后浪冲浪俱乐部(日月湾店)用户点评",
+   "链接": "https://touch.piao.qunar.com/touch/detail.htm?id=519988",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "旺季人流量极大，沿海公路电动车、车辆往来频繁，拍照不要站马路中间，注意避让车辆。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿攻略帖",
+   "链接": "https://touch.travel.qunar.com/comment/110756233",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "没有碰到那个博学的义务讲解工作人员，吃到了比上海那个进口超市便宜还好吃的生巧，45块两个球的香草兰和椰子口味冰淇淋，逛完回镇上排队吃了南洋风味（除了售罄的都挺好",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站视频简介（UP主自述）",
+   "链接": "https://www.bilibili.com/video/BV12DFXeUEJ4",
+   "时间": "2025-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "兴隆南洋风味 来的时候还排队了5桌 点完餐 没有5分钟就开始上菜了 点的乳鸽不脆皮 咖喱也不浓郁 其他的更是一言难尽",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "小红书笔记",
+   "链接": "https://www.xiaohongshu.com/explore/6b1111c3000000000f0328c1",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "蚊虫泛滥：雨林植被多，小虫蚊子随处可见，不做好防护很容易被咬",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿点评帖",
+   "链接": "https://touch.travel.qunar.com/comment/110563763",
+   "时间": "2026-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "早上在浪点旁边吃碗后安粉，猪骨胡椒汤底鲜辣上头，粉条滑溜溜滚进胃里瞬间清醒",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "携程攻略页·日月湾下的用户内容",
+   "链接": "https://gs.ctrip.com/html5/you/sight/846/3204.html",
+   "时间": "未查到（2026-12-15 页面）",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "网红咖啡、海边餐吧饮品简餐溢价偏高，追求性价比正餐建议去田新村海鲜店。",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿攻略帖",
+   "链接": "https://touch.travel.qunar.com/comment/110756233",
+   "时间": "2026-06",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7714226530708906212",
+   "title": "《那个天天在外面玩的人，究竟有几块钱？》 🥱其实不用太努力，因为只要你开心就会变成‘’有钱人‘’ 《朋友圈》才是目前红眼病高发区🫪",
+   "likes": 268559,
+   "saves": 33736,
+   "cover": "https://antonailog.com/more/travel/media/p-98a3260683c12092f9be.webp",
+   "by": "卡里仁",
+   "href": "https://www.douyin.com/video/7714226530708906212",
+   "dur": 120
+  },
+  {
+   "kind": "抖音",
+   "id": "7690066493488262843",
+   "title": "9月27日中午 万宁这条海边公路真的很美",
+   "likes": 60135,
+   "saves": 5179,
+   "cover": "https://antonailog.com/more/travel/media/p-4d9c55458bed45b4c095.webp",
+   "by": "不懂缘由",
+   "href": "https://www.douyin.com/video/7690066493488262843",
+   "dur": 7
+  },
+  {
+   "kind": "抖音",
+   "id": "7665686383440275115",
+   "title": "万宁真是全国最适合运动旅居的地方了",
+   "likes": 54255,
+   "saves": 15193,
+   "cover": "https://antonailog.com/more/travel/media/p-54b4a207d5bab4069a5f.webp",
+   "by": "直男张涵骁",
+   "href": "https://www.douyin.com/video/7665686383440275115",
+   "dur": 239
+  },
+  {
+   "kind": "抖音",
+   "id": "7680430299616648933",
+   "title": "花1000元找本地人旅行，这一站:海南万宁",
+   "likes": 50834,
+   "saves": 2112,
+   "cover": "https://antonailog.com/more/travel/media/p-3225d273d4afdb8dddc6.webp",
+   "by": "高川",
+   "href": "https://www.douyin.com/video/7680430299616648933",
+   "dur": 491
+  },
+  {
+   "kind": "抖音",
+   "id": "7678223438117046885",
+   "title": "万宁！无意间在海南发现的松弛小城，这种美好很难用语言形容",
+   "likes": 21495,
+   "saves": 1741,
+   "cover": "https://antonailog.com/more/travel/media/p-c9d551a39f57d5c02271.webp",
+   "by": "混市井的小H",
+   "href": "https://www.douyin.com/video/7678223438117046885",
+   "dur": 188
+  },
+  {
+   "kind": "抖音",
+   "id": "7680083674800442665",
+   "title": "我要怎样才能让你知道万宁有多好玩？！完胜东南亚！",
+   "likes": 20450,
+   "saves": 8585,
+   "cover": "https://antonailog.com/more/travel/media/p-ebeff3a584c314b1ca4d.webp",
+   "by": "宋欣华",
+   "href": "https://www.douyin.com/video/7680083674800442665",
+   "dur": 258
+  },
+  {
+   "kind": "抖音",
+   "id": "7688678434633882090",
+   "title": "杭漂穷鬼反向旅游之海南万宁！我发现除了三亚，海南还藏了个淡季消费不高，人少景美体验感拉满的度假海岛！花小钱装大杯景点都免费！如果你也是第一次来万宁不知道怎么玩，那这份巨出片还吃了超多特色美食的三日游三湾攻略快收好！包含吃穿住行文字版放最后啦！",
+   "likes": 20401,
+   "saves": 10296,
+   "cover": "https://antonailog.com/more/travel/media/p-8664e554c2c39d5cdefe.webp",
+   "by": "向东吹的风风",
+   "href": "https://www.douyin.com/video/7688678434633882090",
+   "dur": 322
+  },
+  {
+   "kind": "抖音",
+   "id": "7707230237168177638",
+   "title": "我真的要每年都复刻这次旅行！！！ 感谢",
+   "likes": 6623,
+   "saves": 6354,
+   "cover": "https://antonailog.com/more/travel/media/p-356334656f4575cb0e4c.webp",
+   "by": "天上拍下个金妹妹",
+   "href": "https://www.douyin.com/video/7707230237168177638",
+   "dur": 553
+  },
+  {
+   "kind": "B站",
+   "id": "BV1euABewEeZ",
+   "title": "万宁vlog🏝️ | 在万宁躺平的每一天 | 超chill旅行 | 很爱到二刷的糟粕醋火锅! | 海南酸粉 | 椰子鸡 | 美食攻略",
+   "plays": 356133,
+   "at": "2025-02",
+   "see": "糟粕醋火锅、海南酸粉、椰子鸡端上桌的样子，整支片子就是「在万宁躺平」的节奏",
+   "cover": "https://antonailog.com/more/travel/media/p-6bc304793a2f2f7afb3e.webp",
+   "href": "https://www.bilibili.com/video/BV1euABewEeZ"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1pv411L7Tb",
+   "title": "遇到帅哥教练，她随即对我起了杀心...｜万宁冲浪vlog",
+   "plays": 160348,
+   "at": "2021-05",
+   "see": "一对情侣第一次在万宁上冲浪课，能看到教练怎么在水里推板、新手站起来和摔下去的真实样子",
+   "cover": "https://antonailog.com/more/travel/media/p-0d32942b51537fc96113.webp",
+   "href": "https://www.bilibili.com/video/BV1pv411L7Tb"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1Fs4y1P7gy",
+   "title": "在万宁长住以后，三亚真的不香了：万宁神州半岛君悦深度体验",
+   "plays": 52955,
+   "at": "2023-04",
+   "see": "君悦的海景泳池、房间和半岛上的海湾，长住者视角对比三亚",
+   "cover": "https://antonailog.com/more/travel/media/p-40b5f5e39804dedfa9c7.webp",
+   "href": "https://www.bilibili.com/video/BV1Fs4y1P7gy"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1qoF2enEoa",
+   "title": "万宁vlog-神州半岛4天3晚躺平日记",
+   "plays": 18637,
+   "at": "2025-01",
+   "see": "冬天去的，能看到 1 月神州半岛真实的天色和海",
+   "cover": "https://antonailog.com/more/travel/media/p-f371f32643a3eefa6f65.webp",
+   "href": "https://www.bilibili.com/video/BV1qoF2enEoa"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1BggazwEtd",
+   "title": "万宁加井岛，国内浮潜天花板？",
+   "plays": 18015,
+   "at": "未查到",
+   "see": "加井岛水下的珊瑚和小鱼，好天气时的能见度",
+   "cover": "https://antonailog.com/more/travel/media/p-9582e346615da00d5fc2.webp",
+   "href": "https://www.bilibili.com/video/BV1BggazwEtd"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1jCVh6HEaF",
+   "title": "【万宁】大学生2天玩转万宁-冲浪 深潜 浮潜人均不到800！",
+   "plays": 5442,
+   "at": "2026-05",
+   "see": "两天里冲浪、浮潜、潜水都试了一遍，能看到日月湾、石梅湾的海和吃的糟粕醋火锅",
+   "cover": "https://antonailog.com/more/travel/media/p-19e3303dec83ffdd1b3c.webp",
+   "href": "https://www.bilibili.com/video/BV1jCVh6HEaF"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "我变美的那个夏天",
+   "likes": 3879,
+   "href": "https://www.xiaohongshu.com/explore/6a4cc055000000001602691c"
+  },
+  {
+   "title": "来海边度假就喜欢在酒店躺平🏝️",
+   "likes": 1021,
+   "href": "https://www.xiaohongshu.com/explore/68c3ba15000000001d01fd45"
+  },
+  {
+   "title": "年假清零计划｜万宁冬日旅居",
+   "likes": 706,
+   "href": "https://www.xiaohongshu.com/explore/6b17c38f000000001401872d"
+  },
+  {
+   "title": "海南环岛：东线驻车营地合集",
+   "likes": 555,
+   "href": "https://www.xiaohongshu.com/explore/6b0e52b6000000002c014277"
+  },
+  {
+   "title": "陵水酒店｜孩子从早玩到晚❗️",
+   "likes": 253,
+   "href": "https://www.xiaohongshu.com/explore/685babdf00000000130119f1"
+  },
+  {
+   "title": "🌊海南环岛旅游公路（东线）自驾攻略",
+   "likes": 215,
+   "href": "https://www.xiaohongshu.com/explore/69ad738b000000001b0178de"
+  },
+  {
+   "title": "去了N次三亚｜我的年度度假酒店合集",
+   "likes": 150,
+   "href": "https://www.xiaohongshu.com/explore/6b1fbeba000000001b0287c7"
+  },
+  {
+   "title": "吐槽万宁艾美酒店",
+   "likes": 147,
+   "href": "https://www.xiaohongshu.com/explore/68956c2f000000002500fcdb"
+  },
+  {
+   "title": "文昌段🚗自驾海南环岛旅游公路东线",
+   "likes": 147,
+   "href": "https://www.xiaohongshu.com/explore/6a51fad0000000001102f6c4"
+  },
+  {
+   "title": "海南环岛自驾攻略｜东线篇",
+   "likes": 141,
+   "href": "https://www.xiaohongshu.com/explore/6b1e32d70000000009015200"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "玩",
+   "名字": "石梅湾的安静沙滩和加井岛浮潜",
+   "副题": "",
+   "为什么": "加井岛不能上岛；冬天能否出海、水清不清看当天",
+   "花费短": "沙滩、书屋免费",
+   "预订短": "浮潜要提前一天约",
+   "花费": "沙滩、书屋免费。加井岛浮潜：去哪儿浮潜加双体帆船出海成人 488 元起，永安旅游 Wingon 上摩托艇/香蕉船出海加浮潜单票 156 港币起（均为 2026-12-15 搜索结果显示的标价）。两人约 300 到 1000 元。",
+   "耗时": "浮潜半天；石梅湾散步加书屋半天",
+   "预订": "浮潜要提前一天约，但冬天要看当天风浪能不能出海，最好订能改期的。",
+   "小心": "冬季东北风，加井岛能不能出海、水清不清全看当天，没找到冬天停航频率的数据（见待补）。万宁 12 月平均近 13 个雨天，阴天时海水颜色远不如照片。",
+   "正文": "石梅湾是一段约 6 公里的白沙滩，背后是一片老青皮林，海边有一座玻璃房子的凤凰九里书屋，湾里住着艾美、威斯汀这类度假酒店，人比日月湾少很多，就是散步、发呆、看海的地方。对面的加井岛是无人岛，不能上岛，坐快艇十来分钟到岛边，在船边下水浮潜看珊瑚和热带鱼。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-99e629d13bf9ba1b9ffb.webp",
+    "https://antonailog.com/more/travel/media/p-73ce0a2c9b843be00584.webp",
+    "https://antonailog.com/more/travel/media/p-e493981bd313daba3855.webp",
+    "https://antonailog.com/more/travel/media/p-30f4de45513d079c42e1.webp",
+    "https://antonailog.com/more/travel/media/p-950c2da552ae25be844a.webp",
+    "https://antonailog.com/more/travel/media/p-60b91dbb957dc8fd2ffe.webp"
+   ],
+   "地图": [
+    4,
+    6,
+    5
+   ],
+   "视频": [
+    "BV1BggazwEtd"
+   ],
+   "原话": [
+    {
+     "原话": "这是我第二次来万宁 上次住在石梅湾，但这次我们住的日月湾，有预算的直接住在石梅湾，环境更好一点",
+     "点赞": 35,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1ea4f10000000009014014"
+    },
+    {
+     "原话": "那么多个湾，都说自己是最美的湾，其实，全都一个样，看一个就够了[笑哭]",
+     "点赞": 6,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1pT421y7Pt"
+    },
+    {
+     "原话": "这次运气很好，去加井岛浮潜的时候赶上了一个好天气，看到了好多美丽的小鱼，整体体验还是很不错的。不过比起百福湾，不能上岛确实是一个劣势",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1BggazwEtd"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "住",
+   "名字": "神州半岛",
+   "副题": "灯塔日落和海边度假酒店",
+   "为什么": "大片度假楼盘，酒店外吃饭选择少",
+   "花费短": "灯塔免费",
+   "预订短": "元旦前后的酒店…",
+   "花费": "灯塔免费（携程攻略内容）。酒店元旦前后实价未查到。",
+   "耗时": "灯塔日落 2 小时；住的话 2 到 3 晚",
+   "预订": "元旦前后的酒店要提前订（未查实价）。",
+   "小心": "半岛上大片是度假楼盘，酒店外吃饭选择少，春节期间有人遇到餐厅等一小时。灯塔开车到不了门口，据携程游记要停在附近停车场再走约 20 分钟（转引自搜索摘要，未核实）。",
+   "正文": "神州半岛是伸进海里的一块半岛，上面一湾接一湾，喜来登、君悦、假日等度假酒店沿海排开，带海景泳池。半岛尽头有一座红白灯塔，傍晚在礁石上看日落。适合住两三晚，白天泳池和海滩之间来回，不出半岛也行。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-4be8c6fe32bde2e369e7.webp",
+    "https://antonailog.com/more/travel/media/p-3a3e0c0a4d4e23e76e3d.webp",
+    "https://antonailog.com/more/travel/media/p-fea98b72fb360cb53dba.webp"
+   ],
+   "地图": [
+    7
+   ],
+   "视频": [
+    "BV1Fs4y1P7gy",
+    "BV1qoF2enEoa"
+   ],
+   "原话": [
+    {
+     "原话": "这里最重头的，还是一大片一大片的度假楼盘的开发，然后烂尾。周边设施的不完整，人口的稀少，服务的缺失，都注定万宁要成为一流的海滨度假城市（乡镇）还有很长的路要走[OK]",
+     "点赞": 84,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1Fs4y1P7gy"
+    },
+    {
+     "原话": "今年春节这个酒店外面沙滩拍的夕阳，远处就是视频开头提到的灯塔",
+     "点赞": 27,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1Fs4y1P7gy"
+    },
+    {
+     "原话": "在神州半岛买了公寓，春节去过，跟我说餐厅要等一个小时，估计是刚放开啥都没有，位置确实不错，在刚上岛那里，喜来登还得开进去",
+     "点赞": 22,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1Fs4y1P7gy"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "玩",
+   "名字": "日月湾学冲浪",
+   "副题": "",
+   "为什么": "冬天天然浪偏大，零基础能否下海看当天，可转造浪池",
+   "花费短": "两人体验课大约 300 到 9…",
+   "预订短": "冬天是旺季",
+   "花费": "两人体验课大约 300 到 900 元。去哪儿门票页（2026-12-15 搜索结果显示）：浮浪冲浪零基础 1V4 体验课 145 元/人，后浪冲浪俱乐部 1V1 私教 432 元/人、1V2 双人 456 元；一篇携程攻略写「冲浪体验课298元/2小时，含教练板和保险」（未注明日期）。造浪池（中旅逐浪冲浪乐园）零基础 1v4 初级浪套餐 3 次卡 1208 元，折合约 400 元/次（我按 3 次卡换算，去哪儿 2026-12-15）；一位 11 月去造浪池的人说「一个人加上租衣服可能要四五百块钱」，教练拍的照片另买 25 元一张（小红书 2026-12）。",
+   "耗时": "半天（2 小时课加冲洗、换衣服、在海边坐一会儿）",
+   "预订": "冬天是旺季，元旦前后建议提前一两天约课；造浪池按场次卖票，去哪儿显示当天 21:15 前可订。",
+   "小心": "冬天天然浪偏大，携程攻略页写「10月–次年3月常现2米大浪」，新华社也说天然海湾浪况「不稳定」；零基础能不能下海要看当天浪，浪大的日子可能被劝去造浪池。12-11 至 12-19 有 WSL 比赛，赛期末尾人和车多。田新村一带路窄，去哪儿攻略提醒旺季「晚到大概率无免费车位」。冬天水温低时可能要租防寒服（一篇新浪攻略提到，未核实）。",
+   "正文": "日月湾是一个半月形的海湾，路边一排冲浪店。零基础一般上 2 小时体验课：先在沙滩上练趴板、划水、起身，再下到白浪区，教练在身后帮你推板赶浪，顺利的话几次就能在板上站起来冲回岸边，然后不停地摔。冬天（10 月到次年 3 月）是天然浪最好的季节，浪比夏天大；2025 年 11 月起湾边还多了一个人工造浪池，可以把浪调到 0.3 到 0.6 米专门给新手，像一个可控的大泳池。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-7d13790d91b55faf15d3.webp",
+    "https://antonailog.com/more/travel/media/p-b2381b5a7df89f0719aa.webp",
+    "https://antonailog.com/more/travel/media/p-af9c89e876a40a2f8dc4.webp",
+    "https://antonailog.com/more/travel/media/p-fad2e345dbba42f6308e.webp",
+    "https://antonailog.com/more/travel/media/p-f8b314667389d38acec2.webp",
+    "https://antonailog.com/more/travel/media/p-82a8ee2fce0e6479e71f.webp"
+   ],
+   "地图": [
+    1,
+    2,
+    3
+   ],
+   "视频": [
+    "BV1pv411L7Tb",
+    "BV1jCVh6HEaF"
+   ],
+   "原话": [
+    {
+     "原话": "去海里玩尽量不要涂防晒霜，因为市面上大多数的防嗮霜都会造成珊瑚白化，最好的就是涂这种防晒泥",
+     "点赞": 135,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1vq4y1y7vg"
+    },
+    {
+     "原话": "万宁的天说变就变，刚到就下起大雨",
+     "点赞": 20,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b211e36000000001203c7e9"
+    },
+    {
+     "原话": "下了两天暴雨 终于放晴了 幸运儿当天上午就出太阳☀️ 立马带娃冲日月湾！ 浪很温柔 对小白超友好～",
+     "点赞": 9,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6af96622000000002b03662c"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "逛",
+   "名字": "南洋口味的咖啡和热带植物园",
+   "副题": "",
+   "为什么": "南洋风味老店被吐槽，菜市场早餐店、越南咖啡口碑好",
+   "花费短": "植物园成人票 41 元、电瓶车…",
+   "预订短": "不用订",
+   "花费": "植物园成人票 41 元、电瓶车 20 元；门票加越南滴滤咖啡体验双人 158 元（携程/去哪儿标价，2026-12-15 搜索结果）。两人约 100 到 200 元，加吃的。",
+   "耗时": "半天",
+   "预订": "不用",
+   "小心": "植物园蚊子多，园区大，纯走要两小时以上。镇上名气最大的「南洋风味」类老店近期在小红书被连着吐槽排队久、菜一般；本地人去的菜市场早餐店、越南咖啡小店反而口碑好。2024 年有人在万宁的咖啡豆店被热情拉进去试喝推销（小红书），进店前心里有数。",
+   "正文": "兴隆是归国华侨聚居的小镇（小红书本地店家笔记这样介绍），镇上有越南咖啡、印尼家常菜、越南法棍小店，还有有南洋口味的咖啡、咖喱和糕点店。热带植物园里能看到挂着红果的咖啡树、可可、香草兰、见血封喉，园里可以试喝兴隆咖啡、买生巧克力和香草兰冰淇淋。是海边之外换口气的半天。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-b10107961936d9752561.webp",
+    "https://antonailog.com/more/travel/media/p-8097d6eb1b48e6e40255.webp",
+    "https://antonailog.com/more/travel/media/p-cbc0c69926adf334b19f.webp"
+   ],
+   "地图": [
+    9,
+    8
+   ],
+   "视频": [
+    "BV12DFXeUEJ4",
+    "BV17mtx65Ef3"
+   ],
+   "原话": [
+    {
+     "原话": "来兴隆一周才有机会喝一次咖啡！ 在中心市场北门，算是当地人去的早餐店！店主姐姐说话很温柔！ 加奶（炼乳）咖啡6块",
+     "点赞": 3,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6ae59d190000000006021af5"
+    },
+    {
+     "原话": "万宁兴隆南洋旗舰店 避雷吧！11:30之后基本都要排队，各大吃喝平台无团购、优惠券，也罢关键是菜品真心难吃",
+     "点赞": 1,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b0125a6000000002b006ac5"
+    },
+    {
+     "原话": "没有碰到那个博学的义务讲解工作人员，吃到了比上海那个进口超市便宜还好吃的生巧，45块两个球的香草兰和椰子口味冰淇淋，逛完回镇上排队吃了南洋风味（除了售罄的都挺好",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV12DFXeUEJ4"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "吃",
+   "名字": "糟粕醋火锅、后安粉和渔村海鲜",
+   "副题": "",
+   "为什么": "吃海鲜去田新村渔村店，先问清单价和加工费",
+   "花费短": "价格还没查到",
+   "预订短": "不用订",
+   "花费": "未查到具体店价",
+   "耗时": "一顿饭",
+   "预订": "不用",
+   "小心": "海鲜按斤称的店先问清单价和加工费；海南海鲜并不便宜，有本地人直说「海鲜还得是东海渤海」。",
+   "正文": "糟粕醋是用酿酒剩下的酒糟再发酵出来的酸汤，酸里带辣，万宁人拿它当火锅底涮海鲜、牛肉、海南粉，是这边最有辨识度的一口。后安粉是万宁后安镇的早餐粉，猪骨加胡椒的汤底，一般在路边小店吃。想吃海鲜，攻略里多推荐日月湾旁田新村这类渔村的海鲜加工店，比冲浪街上的网红餐吧便宜。",
+   "图": [],
+   "地图": [
+    3
+   ],
+   "视频": [
+    "BV1euABewEeZ"
+   ],
+   "原话": [
+    {
+     "原话": "都别去，海鲜本地同事都被宰，不如去吃老爸茶。",
+     "点赞": 200,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1YwyfBwEMX"
+    },
+    {
+     "原话": "海南产水果的，并不盛产海鲜的，海捕成本并不低养殖业又不发达。海鲜还得是东海渤海大湾。",
+     "点赞": 139,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1YwyfBwEMX"
+    },
+    {
+     "原话": "早上在浪点旁边吃碗后安粉，猪骨胡椒汤底鲜辣上头，粉条滑溜溜滚进胃里瞬间清醒",
+     "点赞": 0,
+     "平台": "其他",
+     "链接": "https://gs.ctrip.com/html5/you/sight/846/3204.html"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "石梅湾、神州半岛是住下来发呆的地方",
+    "弊": "无边泳池度假酒店选择不如三亚多"
+   },
+   "吃": {
+    "等级": "",
+    "利": "糟粕醋火锅、后安粉，三亚吃不到这么地道",
+    "弊": "兴隆南洋风味老店近期被吐槽排队久、菜一般"
+   },
+   "风景": {
+    "等级": "",
+    "利": "神州半岛灯塔礁石上看日落",
+    "弊": "12月日照只有三亚一半，阴天海色差"
+   },
+   "人文": {
+    "等级": "",
+    "利": "兴隆是华侨小镇，南洋口味咖啡和糕点",
+    "弊": "楼盘感强、配套弱，晚上可去的地方少"
+   }
+  },
+  "介意": [
+   "元旦前后人多，田新村晚到大概率没免费车位",
+   "有本地人说海鲜被宰，海边餐吧饮品溢价高"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 24.6,
+   "lo": 20.2,
+   "sh": 6.8,
+   "hu": 83,
+   "wind": 22.1,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 24.0,
+   "lo": 19.8,
+   "sh": 7.3,
+   "hu": 82,
+   "wind": 22.6,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 24.4,
+   "lo": 19.9,
+   "sh": 8.1,
+   "hu": 81,
+   "wind": 21.5,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 24.9,
+   "lo": 20.0,
+   "sh": 9.2,
+   "hu": 78,
+   "wind": 21.3,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 23.9,
+   "lo": 19.5,
+   "sh": 8.8,
+   "hu": 78,
+   "wind": 21.9,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 24.1,
+   "lo": 19.4,
+   "sh": 9.0,
+   "hu": 76,
+   "wind": 21.1,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 24.3,
+   "lo": 19.3,
+   "sh": 9.0,
+   "hu": 77,
+   "wind": 21.0,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 24.1,
+   "lo": 18.9,
+   "sh": 9.4,
+   "hu": 76,
+   "wind": 21.9,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 23.7,
+   "lo": 18.4,
+   "sh": 8.2,
+   "hu": 78,
+   "wind": 19.6,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 24.5,
+   "lo": 19.1,
+   "sh": 8.2,
+   "hu": 82,
+   "wind": 18.1,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 24.3,
+   "lo": 19.7,
+   "sh": 7.8,
+   "hu": 83,
+   "wind": 18.6,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 24.2,
+   "lo": 19.7,
+   "sh": 8.5,
+   "hu": 83,
+   "wind": 20.1,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 23.9,
+   "lo": 19.7,
+   "sh": 8.3,
+   "hu": 84,
+   "wind": 19.6,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 23.5,
+   "lo": 19.5,
+   "sh": 8.3,
+   "hu": 82,
+   "wind": 21.6,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 23.9,
+   "lo": 19.2,
+   "sh": 6.9,
+   "hu": 83,
+   "wind": 20.6,
+   "rate": 10
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 23.2,
+   "lo": 18.7,
+   "sh": 7.2,
+   "hu": 83,
+   "wind": 22.1,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 22.3,
+   "lo": 17.6,
+   "sh": 7.2,
+   "hu": 80,
+   "wind": 23.4,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 22.7,
+   "lo": 17.5,
+   "sh": 9.6,
+   "hu": 77,
+   "wind": 23.5,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 22.4,
+   "lo": 17.6,
+   "sh": 7.9,
+   "hu": 79,
+   "wind": 21.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 22.2,
+   "lo": 17.6,
+   "sh": 8.4,
+   "hu": 81,
+   "wind": 23.8,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 22.6,
+   "lo": 17.9,
+   "sh": 7.5,
+   "hu": 79,
+   "wind": 21.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 22.9,
+   "lo": 18.2,
+   "sh": 7.2,
+   "hu": 80,
+   "wind": 21.4,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 22.8,
+   "lo": 18.7,
+   "sh": 6.9,
+   "hu": 82,
+   "wind": 20.2,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 23.2,
+   "lo": 18.7,
+   "sh": 7.1,
+   "hu": 81,
+   "wind": 20.1,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 23.3,
+   "lo": 18.4,
+   "sh": 7.6,
+   "hu": 81,
+   "wind": 19.8,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 23.3,
+   "lo": 18.7,
+   "sh": 6.8,
+   "hu": 85,
+   "wind": 19.3,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 22.6,
+   "lo": 18.5,
+   "sh": 7.5,
+   "hu": 82,
+   "wind": 22.6,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 22.6,
+   "lo": 18.2,
+   "sh": 7.4,
+   "hu": 80,
+   "wind": 22.6,
+   "rate": 20
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 22.6,
+   "lo": 18.3,
+   "sh": 6.8,
+   "hu": 81,
+   "wind": 22.3,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 22.4,
+   "lo": 17.3,
+   "sh": 7.3,
+   "hu": 81,
+   "wind": 23.2,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 22.1,
+   "lo": 17.0,
+   "sh": 8.1,
+   "hu": 78,
+   "wind": 22.5,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 21.7,
+   "lo": 17.4,
+   "sh": 7.0,
+   "hu": 80,
+   "wind": 22.1,
+   "rate": 10
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 21.9,
+   "lo": 17.8,
+   "sh": 6.9,
+   "hu": 82,
+   "wind": 22.0,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 22.6,
+   "lo": 17.6,
+   "sh": 8.6,
+   "hu": 81,
+   "wind": 22.7,
+   "rate": 10
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 23.2,
+   "lo": 18.4,
+   "sh": 7.6,
+   "hu": 83,
+   "wind": 18.9,
+   "rate": 10
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 24.0,
+   "lo": 18.9,
+   "sh": 8.0,
+   "hu": 85,
+   "wind": 18.1,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 24.1,
+   "lo": 18.7,
+   "sh": 8.4,
+   "hu": 83,
+   "wind": 18.3,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 23.8,
+   "lo": 18.8,
+   "sh": 8.3,
+   "hu": 84,
+   "wind": 18.0,
+   "rate": 10
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 23.4,
+   "lo": 17.9,
+   "sh": 9.0,
+   "hu": 84,
+   "wind": 19.6,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 22.6,
+   "lo": 17.6,
+   "sh": 7.8,
+   "hu": 83,
+   "wind": 19.0,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 22.2,
+   "lo": 17.7,
+   "sh": 7.8,
+   "hu": 82,
+   "wind": 17.7,
+   "rate": 20
+  }
+ ]
+}

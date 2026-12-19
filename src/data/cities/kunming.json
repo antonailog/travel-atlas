@@ -1,0 +1,1563 @@
+{
+ "key": "昆明",
+ "prov": "云南",
+ "region": "云南",
+ "lead": "一座晒太阳、喂海鸥、吃米线的舒服省城，没有一个让人非来不可的大景点；当作两三天的慢节奏落脚点合适，期待「好玩」的人常觉得失望。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "长水机场或高铁",
+   "full": "可直飞昆明长水国际机场，或乘高铁到昆明南站。昆明站和昆明南站分处不同区域，联程前先看清站名。"
+  },
+  {
+   "k": "建议",
+   "v": "2–3 天",
+   "full": "2–3 天。按不赶的节奏：一天翠湖、讲武堂、文林街和老街吃吃逛逛；半天到一天滇池（海埂大坝喂鸥 + 西山）；斗南只值一个晚上。昆明本身撑不起更长时间，去过的人里「半天就逛完」和「住二十天不想走」两种都有，差别在于是想玩景点还是想过日子。再往外是一天往返的抚仙湖、高铁 2 小时的建水、1 小时左右的弥勒。"
+  },
+  {
+   "k": "人和价格",
+   "v": "冬天不算旺季，海埂大坝元旦人多",
+   "full": "十二月是观鸥季，海埂大坝周末和元旦人多、拉客拍照的摊多；翠湖相对人少。昆明冬天不算旅游旺季，元旦假期会热一阵。酒店实价未查（携程不可用），写进待补。"
+  },
+  {
+   "k": "要注意",
+   "v": "南强街、昆明老街是改造商业街，和丽江古城有相似处",
+   "full": "南强街、昆明老街是改造商业街，和丽江古城有相似处；海埂大坝摄影摊抓拍喂鸥，拍了就要你买；游客区老街线下点单很贵，团购才便宜"
+  }
+ ],
+ "center": [
+  102.71571388888889,
+  24.94712488888889
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-0932af6e1022383053b6.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-635eddcd1097ab94a152.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-baf96bb71625efa18741.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-2021ea893d5188ca9b39.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-82c533cec6ae58585361.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 165,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-82c533cec6ae58585361.webp",
+  "https://antonailog.com/more/travel/media/p-635eddcd1097ab94a152.webp",
+  "https://antonailog.com/more/travel/media/p-7bcbe5f554ee9625a788.webp",
+  "https://antonailog.com/more/travel/media/p-bb810dd2a90487e452dc.webp",
+  "https://antonailog.com/more/travel/media/p-2e009ff1a60db6a3d629.webp",
+  "https://antonailog.com/more/travel/media/p-5c6b370ecbd8685049de.webp",
+  "https://antonailog.com/more/travel/media/p-af5891758319aff4d3b3.webp",
+  "https://antonailog.com/more/travel/media/p-8b396b6362850d55a5bb.webp",
+  "https://antonailog.com/more/travel/media/p-3c8c2da3012972ae1773.webp",
+  "https://antonailog.com/more/travel/media/p-3ea83da3a573a1fd8c44.webp",
+  "https://antonailog.com/more/travel/media/p-a22b12498f2609a87902.webp",
+  "https://antonailog.com/more/travel/media/p-36ff343c753e655aa777.webp",
+  "https://antonailog.com/more/travel/media/p-51f6e136e27403f0b0fb.webp",
+  "https://antonailog.com/more/travel/media/p-f8fd28bad1058dd7a17c.webp",
+  "https://antonailog.com/more/travel/media/p-3a297c810a8a429b075b.webp",
+  "https://antonailog.com/more/travel/media/p-8a8e39227ba81aad536c.webp",
+  "https://antonailog.com/more/travel/media/p-171758e07525e207313b.webp",
+  "https://antonailog.com/more/travel/media/p-36ef30d1ae7bce5335a9.webp",
+  "https://antonailog.com/more/travel/media/p-fa616d4d147e584ab9e4.webp",
+  "https://antonailog.com/more/travel/media/p-4de9ed1c57f1f8e3570e.webp",
+  "https://antonailog.com/more/travel/media/p-4b71ca0660c3b0966c59.webp",
+  "https://antonailog.com/more/travel/media/p-353bb70a0be4bf39dd73.webp",
+  "https://antonailog.com/more/travel/media/p-1f22d994b7378a4940c4.webp",
+  "https://antonailog.com/more/travel/media/p-55b1312bff8c44f1183d.webp",
+  "https://antonailog.com/more/travel/media/p-716a06769b4ca8c3a60c.webp",
+  "https://antonailog.com/more/travel/media/p-9eb0b9d620f1610bf687.webp",
+  "https://antonailog.com/more/travel/media/p-4de8f7cb72ca56141c3b.webp",
+  "https://antonailog.com/more/travel/media/p-6076685c5b3ff79674a5.webp",
+  "https://antonailog.com/more/travel/media/p-a4846077cd9e35eb80da.webp",
+  "https://antonailog.com/more/travel/media/p-143911e036c60d53405c.webp",
+  "https://antonailog.com/more/travel/media/p-19063d0fedfaa9b17d7b.webp",
+  "https://antonailog.com/more/travel/media/p-bb8873ea9fdddef49f53.webp",
+  "https://antonailog.com/more/travel/media/p-8238cf031ea6899ba386.webp",
+  "https://antonailog.com/more/travel/media/p-ced202a3d8ca5d84ab6a.webp",
+  "https://antonailog.com/more/travel/media/p-9a794cbf167f655bc6e9.webp",
+  "https://antonailog.com/more/travel/media/p-1ff281b2d4ba4073229a.webp",
+  "https://antonailog.com/more/travel/media/p-283f8326bdb22fa954d5.webp",
+  "https://antonailog.com/more/travel/media/p-ef7c6fc739bfce05d22b.webp",
+  "https://antonailog.com/more/travel/media/p-96493bcb5db4b5e06ece.webp",
+  "https://antonailog.com/more/travel/media/p-0a5d7859780dfd0d9942.webp",
+  "https://antonailog.com/more/travel/media/p-c3bbd1116a40f0fbe7d5.webp",
+  "https://antonailog.com/more/travel/media/p-1df18c890c659d352392.webp",
+  "https://antonailog.com/more/travel/media/p-ba2a6a2c37a6f684aef1.webp",
+  "https://antonailog.com/more/travel/media/p-8a55487fffeeb6f08525.webp",
+  "https://antonailog.com/more/travel/media/p-463ce79ed41205d42fd8.webp",
+  "https://antonailog.com/more/travel/media/p-f11ccb3ee99120cc66ae.webp",
+  "https://antonailog.com/more/travel/media/p-8a4813a16e46a7b816ba.webp",
+  "https://antonailog.com/more/travel/media/p-adc83f289c5ef006c03a.webp",
+  "https://antonailog.com/more/travel/media/p-690943c9eda72126cd2f.webp",
+  "https://antonailog.com/more/travel/media/p-5d42aba23acb0bbf846b.webp",
+  "https://antonailog.com/more/travel/media/p-150e62fc9a4ac3736f92.webp",
+  "https://antonailog.com/more/travel/media/p-384db205e3d0d2b4e8f4.webp",
+  "https://antonailog.com/more/travel/media/p-476085768049488f188c.webp",
+  "https://antonailog.com/more/travel/media/p-f391efacc347a265c8ef.webp",
+  "https://antonailog.com/more/travel/media/p-6e0744138a3c6da28f7a.webp",
+  "https://antonailog.com/more/travel/media/p-70424598ed49b7c9ab5b.webp",
+  "https://antonailog.com/more/travel/media/p-58bad4b211e36acf89af.webp",
+  "https://antonailog.com/more/travel/media/p-04053dd1e58c9258b717.webp",
+  "https://antonailog.com/more/travel/media/p-5379d0f81aca807290bd.webp",
+  "https://antonailog.com/more/travel/media/p-43a8c65fb7ad1069d578.webp",
+  "https://antonailog.com/more/travel/media/p-e935a400c6b6b95b2ecb.webp",
+  "https://antonailog.com/more/travel/media/p-add97c6ce35ff3ee38fd.webp",
+  "https://antonailog.com/more/travel/media/p-b8f2ea4806f36a409ff2.webp",
+  "https://antonailog.com/more/travel/media/p-e79cda6cbb3630b42fe0.webp",
+  "https://antonailog.com/more/travel/media/p-ebd1f84493e40ee9d782.webp",
+  "https://antonailog.com/more/travel/media/p-833d64ac81f39ff469f2.webp",
+  "https://antonailog.com/more/travel/media/p-704bc56d40ed5f9bfbb0.webp",
+  "https://antonailog.com/more/travel/media/p-81281186ecaa9e8901a0.webp",
+  "https://antonailog.com/more/travel/media/p-c075be90a702ca11b49b.webp",
+  "https://antonailog.com/more/travel/media/p-75886464903f2311a1cb.webp",
+  "https://antonailog.com/more/travel/media/p-f72bd35c068c7eaf37bd.webp",
+  "https://antonailog.com/more/travel/media/p-b1adfe612fc09cf4e29e.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "翠湖公园",
+   "what": "市中心的湖，冬天喂红嘴鸥，人少",
+   "loc": [
+    102.703621,
+    25.048416
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-baf96bb71625efa18741.webp",
+    "https://antonailog.com/more/travel/media/p-59a7d2698a64df8ec546.webp",
+    "https://antonailog.com/more/travel/media/p-f3fde7b5c448f55c540d.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "海埂大坝",
+   "what": "滇池边大坝，鸥最多，人也最多",
+   "loc": [
+    102.650825,
+    24.973588
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-0932af6e1022383053b6.webp",
+    "https://antonailog.com/more/travel/media/p-17beb789e43bbbcd3f6b.webp",
+    "https://antonailog.com/more/travel/media/p-52ad0eece370e354908a.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "海埂公园",
+   "what": "大坝隔壁，同样有鸥，西山索道入口",
+   "loc": [
+    102.658412,
+    24.958925
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-90c60563621659cecae9.webp",
+    "https://antonailog.com/more/travel/media/p-35794213288df62a178a.webp",
+    "https://antonailog.com/more/travel/media/p-28a201e8d7cdbba3b55f.webp"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "西山龙门",
+   "what": "悬崖石道，俯瞰滇池",
+   "loc": [
+    102.641725,
+    24.956075
+   ],
+   "photos": []
+  },
+  {
+   "n": 5,
+   "name": "云南陆军讲武堂旧址",
+   "what": "翠湖西边的黄色老军校",
+   "loc": [
+    102.700647,
+    25.047875
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-0a6e8df09ed761fd22d8.webp",
+    "https://antonailog.com/more/travel/media/p-ae7862d040a219d8e219.webp",
+    "https://antonailog.com/more/travel/media/p-f9c369005e48a4c28c86.webp"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "文林街",
+   "what": "云大旁的小街，咖啡馆和老小吃",
+   "loc": [
+    102.699376,
+    25.050872
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-d8125594f71ec1ee0349.webp",
+    "https://antonailog.com/more/travel/media/p-c5bea19339c1d0fd00e1.webp",
+    "https://antonailog.com/more/travel/media/p-600fcbbf32af86fcba12.webp"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "南强街",
+   "what": "改造过的老街商业区，晚上热闹",
+   "loc": [
+    102.710457,
+    25.034728
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-6665f95d559711df999f.webp",
+    "https://antonailog.com/more/travel/media/p-342b00ebcf066d32fe0b.webp",
+    "https://antonailog.com/more/travel/media/p-d1176b47113327723e97.webp"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "斗南花市",
+   "what": "鲜花交易市场，晚上 20:30 后看夜市",
+   "loc": [
+    102.788064,
+    24.902676
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-2021ea893d5188ca9b39.webp",
+    "https://antonailog.com/more/travel/media/p-8089f00836544eef0ec6.webp",
+    "https://antonailog.com/more/travel/media/p-3d2ccc765401a08f4d3a.webp"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "抚仙湖",
+   "what": "昆明南边一个多小时车程的清水湖",
+   "loc": [
+    102.888298,
+    24.550969
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-063b3c5add7a0f4431e0.webp",
+    "https://antonailog.com/more/travel/media/p-ce1487edfd0f7c9406f2.webp",
+    "https://antonailog.com/more/travel/media/p-d6e0cb778b4ae508dfd0.webp"
+   ]
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "不着急的话在湖边找个长椅坐坐晒晒太阳真的好安逸（我跟我老婆坐那看了好久的大鹅洗澡[偷笑R]）",
+   "问": null,
+   "点赞": 3964,
+   "平台": "小红书",
+   "帖子": "小红书·Ray",
+   "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "景区商业街，很多小店都很有这边的特色，可以逛 文林街这边刚好是银杏的观叶季，拍照很出片，这几个地方简单逛逛就行",
+   "问": null,
+   "点赞": 3964,
+   "平台": "小红书",
+   "帖子": "小红书·Ray（说昆明老街、南强、文林）",
+   "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "坑",
+   "话题": "",
+   "原话": "菌子这个季节就不要吃了（菌子季节789月）不管哪里的都不推荐，都是冰冻的。这里点名菌彩，小红书全是广子，我们精准踩坑，贵，不好吃。",
+   "问": null,
+   "点赞": 3964,
+   "平台": "小红书",
+   "帖子": "小红书·Ray",
+   "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "从水炉和缇香傣，两家菜品差不多，我选了前者（网上说是排队王）我的评价就是不好吃，不接受反驳。所有菜全是调料味，很不好吃",
+   "问": null,
+   "点赞": 3964,
+   "平台": "小红书",
+   "帖子": "小红书·Ray",
+   "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "落地去了翠湖，大晴天温度很舒适，人也不多，进去能看到成群的红嘴鸥，提前买点鸥粮放在手里，他们会飞到手里来吃，非常有意思",
+   "问": null,
+   "点赞": 3964,
+   "平台": "小红书",
+   "帖子": "小红书·Ray（夫妻二人十二月初去）",
+   "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "湖边真的聚集了成片上万的海鸥，真的非常非常震撼。大坝上的观景平台人很多，预算充足的话推荐坐游轮，100/人，游轮上也能喂海鸥，拍照很出片。海埂大坝隔壁是海埂公园，也有很多海鸥，人少很多，喜欢安静的可以来公园这边。",
+   "问": null,
+   "点赞": 3964,
+   "平台": "小红书",
+   "帖子": "小红书·Ray",
+   "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "西山索道在公园里，往返票100/人，个人体验一般，预算充足可以试试，山上有个龙门景区，门票另外买，30/人我俩不喜欢爬山没去了",
+   "问": null,
+   "点赞": 3964,
+   "平台": "小红书",
+   "帖子": "小红书·Ray",
+   "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "不推荐，在新城区，很偏，基本就是花60块打车去买20块钱的花，周边也没什么逛的，鲜花价格并不友好",
+   "问": null,
+   "点赞": 3964,
+   "平台": "小红书",
+   "帖子": "小红书·Ray",
+   "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "相比人挤人的海埂大坝，这里的海鸥更加不怕人",
+   "问": null,
+   "点赞": 831,
+   "平台": "小红书",
+   "帖子": "昆明海鸥先头部队已抵达｜路线机位攻略",
+   "链接": "https://www.xiaohongshu.com/explore/6affdf6a000000001802b099",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "推荐在逛完翠湖后去翠湖周边的老旧街道逛一圈，里面有很多开了十几年的小吃店，非常好吃",
+   "问": null,
+   "点赞": 524,
+   "平台": "B站",
+   "帖子": "昆明土著为您带来五一昆明逛吃攻略",
+   "链接": "https://www.bilibili.com/video/BV1X142197gp",
+   "时间": "2024-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "昆明恒隆广场的 上座过桥米线，点最便宜的米线套餐就行，实惠也好吃，但是排队排很久...",
+   "问": null,
+   "点赞": 524,
+   "平台": "B站",
+   "帖子": "昆明土著五一逛吃攻略",
+   "链接": "https://www.bilibili.com/video/BV1X142197gp",
+   "时间": "2024-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "上个月去云南旅游，在昆明转机确实特地去了一趟，赶上了晚市",
+   "问": null,
+   "点赞": 16,
+   "平台": "B站",
+   "帖子": "斗南花市，把自己做成了景区",
+   "链接": "https://www.bilibili.com/video/BV177Wq6fEAN",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "要去云南的朋友，昆明新迎豆花米线也好吃",
+   "问": null,
+   "点赞": 7,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV17x4y1t738",
+   "时间": "2024-06",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "云南最清澈的湖必须是泸沽湖，要不是九大高原湖泊都去过就被你带偏了",
+   "问": null,
+   "点赞": 6,
+   "平台": "B站",
+   "帖子": "抚仙湖冬日限定攻略",
+   "链接": "https://www.bilibili.com/video/BV15RmJBPEwZ",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "冬天还真没去过这里，感觉风大冷，从来都是夏天去",
+   "问": null,
+   "点赞": 5,
+   "平台": "B站",
+   "帖子": "抚仙湖冬日限定攻略",
+   "链接": "https://www.bilibili.com/video/BV15RmJBPEwZ",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "从水炉还可以啊 前两天吃的旮旯食堂也好吃 我觉得这些新店好就好在外地客人来吃不会太踩雷 又能吃到各个地方的味道",
+   "问": null,
+   "点赞": 4,
+   "平台": "小红书",
+   "帖子": "我不理解，为什么这么多人说昆明不好玩",
+   "链接": "https://www.xiaohongshu.com/explore/698c91f4000000001a02f42b",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "这个城市交通是哪个人才设计出来的。 昆明地铁不直达任何一个景点，下来了总得再走个一两公里，公交车还怪难等的。",
+   "问": null,
+   "点赞": 3,
+   "平台": "小红书",
+   "帖子": "彩云之南，你让我很失望",
+   "链接": "https://www.xiaohongshu.com/explore/6ae09661000000002a03acdd",
+   "时间": "2026-10",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "慎重去滇池看海鸥！！慎重摄影师拍照！ 其他摄影师不清楚，一堆摄影师！好可怕啊😟 强买强卖，开始说试着给我们拍，好看就买",
+   "问": null,
+   "点赞": 3,
+   "平台": "小红书",
+   "帖子": "大家避雷昆明滇池大妈摄影师！！！",
+   "链接": "https://www.xiaohongshu.com/explore/6b211d7f000000000902d0c9",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "我去斗南买的拿回去插1星期不到就坏了，去我大爹家花地自己剪的能开两周多，还没用营养液啥的[笑哭]",
+   "问": null,
+   "点赞": 2,
+   "平台": "B站",
+   "帖子": "斗南花市五大坑",
+   "链接": "https://www.bilibili.com/video/BV1HyXCBoE9J",
+   "时间": "2026-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "昆明西山一定要去，我觉得是昆明最好看的地方，可惜很少人提，我也是最后才去，呆的时间不长，有点遗憾",
+   "问": null,
+   "点赞": 1,
+   "平台": "B站",
+   "帖子": "可能是最全的 昆明旅游攻略（不踩雷版）",
+   "链接": "https://www.bilibili.com/video/BV1nGL96ZE5j",
+   "时间": "2026-11",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "刚下过雨的黄昏，抚仙湖震惊到我了",
+   "问": null,
+   "点赞": 1,
+   "平台": "B站",
+   "帖子": "抚仙湖冬日限定攻略",
+   "链接": "https://www.bilibili.com/video/BV15RmJBPEwZ",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "一天没呆完 逛了半天 我就跑了[笑哭R] 只能说昆明作为中转站挺好的，飞昆明的机票确实便宜很多的",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "昆明一点也不好玩",
+   "链接": "https://www.xiaohongshu.com/explore/6a979dd60000000025035722",
+   "时间": "2026-09",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "昆明不适合旅游适合旅居，我在哪住了20天，完全沦陷呀",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "昆明一点也不好玩",
+   "链接": "https://www.xiaohongshu.com/explore/6a979dd60000000025035722",
+   "时间": "2026-09",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "很多人都把昆明当作旅游中转城市并且觉得昆明不好玩。实际上，我觉得昆明真的很不错",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "我不理解，为什么这么多人说昆明不好玩",
+   "链接": "https://www.xiaohongshu.com/explore/698c91f4000000001a02f42b",
+   "时间": "2026-02",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "昆明确实不好玩，城市化。不如去香格里拉，往西藏去",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "我不理解，为什么这么多人说昆明不好玩",
+   "链接": "https://www.xiaohongshu.com/explore/698c91f4000000001a02f42b",
+   "时间": "2026-08",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "比如把文明街这块老城区胡同建成昆明老街，南强街鼎新街搞成南强街巷，翠湖到钱王街修了空中步行栈道，滇池边十来个湿地公园全都旷野清新又免费。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·风蚀蘑菇（本地人，回答「昆明是个怎样的城市？」，142 赞）",
+   "链接": "https://www.zhihu.com/question/26511355/answer/2056784231716631445",
+   "时间": "2026-07",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "商家的话，游客区（昆明老街、南强街、篆新、教场东路、海晏村）线下点单真是很贵😂 但只要你会买团购，物价又贼便宜，吃顿漂亮饭人均只要二三十块，品质也并不差。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·风蚀蘑菇",
+   "链接": "https://www.zhihu.com/question/26511355/answer/2056784231716631445",
+   "时间": "2026-07",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "3月份到昆明，这次的感受和第一次来昆明感受完全不同，第一次走马观花，就是相同的城市，没什么出彩，但是这次两个月的旅居，让我喜欢上了昆明，美食，环境，氛围都很好",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·大宰相（回答「为什么那么多人都觉得昆明好，但大部分都是去旅游而不是定居？」，188 赞）",
+   "链接": "https://www.zhihu.com/question/1890856531802694085/answer/1981755664536724438",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "我们也是连夜跑了，没好吃的交通混乱",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "昆明一点也不好玩",
+   "链接": "https://www.xiaohongshu.com/explore/6a979dd60000000025035722",
+   "时间": "2026-10",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "点了一个小锅米线的外卖，嘎嘎好吃，以前我们在太原吃的都是东北正宗云南过桥电线“加麻油的”，第一次吃正宗的米线，惊艳到了",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·大宰相（冬天春节前第一次去昆明）",
+   "链接": "https://www.zhihu.com/question/1890856531802694085/answer/1981755664536724438",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "避雷昆明海埂大坝拉着人拍照的摄影师，人数众多，拿着相机和面包，声称抓拍你喂海鸥的照片，只要抓拍不到海鸥就不收钱",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "小红书笔记（130 条评论）",
+   "链接": "https://www.xiaohongshu.com/explore/697ab1a7000000002202cb3a",
+   "时间": "2026-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "昆明  ，都说是四季如春，作为北方人特别向往昆明 ，直到前年去云南玩，特意安排了昆明三日休闲游，彻底祛魅！大风呜呜吹， 还特别冷，喂个海鸥得喝还几百个回合的风！去过很多云南城市， 昆明真的只适合做中转。",
+   "问": null,
+   "点赞": 0,
+   "平台": "知乎",
+   "帖子": "知乎·小青是我（回答「旅行后，你对哪个城市祛魅了？」）",
+   "链接": "https://www.zhihu.com/question/1914255984081232548/answer/2012997535791345960",
+   "时间": "2026-03",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "切记不要在斗南站下哦要走好远的！",
+   "问": null,
+   "点赞": 0,
+   "平台": "其他",
+   "帖子": "去哪儿点评·金骆驼",
+   "链接": "https://touch.travel.qunar.com/poi/27347622",
+   "时间": "2024-01",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7654067920771795828",
+   "title": "俩兄弟全国旅游， 这一站来到春城昆明！两天一晚，玩遍昆明！",
+   "likes": 51102,
+   "saves": 2737,
+   "cover": "https://antonailog.com/more/travel/media/p-6243a0ed4c16829e1ab5.webp",
+   "by": "黑白双憨",
+   "href": "https://www.douyin.com/video/7654067920771795828",
+   "dur": 241
+  },
+  {
+   "kind": "抖音",
+   "id": "7672705540703027071",
+   "title": "带娃玩遍昆明！高精力的我玩完也都躺下了💤",
+   "likes": 43932,
+   "saves": 7863,
+   "cover": "https://antonailog.com/more/travel/media/p-9ccd55d8026c1f0f15a6.webp",
+   "by": "颖儿",
+   "href": "https://www.douyin.com/video/7672705540703027071",
+   "dur": 165
+  },
+  {
+   "kind": "抖音",
+   "id": "7712474684298221952",
+   "title": "本以为大理的风已经够治愈了 直到我在昆明遇见了漫天海鸥",
+   "likes": 33029,
+   "saves": 2658,
+   "cover": "https://antonailog.com/more/travel/media/p-f3c74c1c4ef1e45b37f0.webp",
+   "by": "淼淼",
+   "href": "https://www.douyin.com/video/7712474684298221952",
+   "dur": 11
+  },
+  {
+   "kind": "抖音",
+   "id": "7705109204050152719",
+   "title": "听说昆明是云南最好玩的城市？！俩兄弟从山东专程来昆明一探究竟 居然发现这里不仅四季如春、鲜花满城，有着数不清的滇味小吃！并且这里的人文与美景竟让两位旅行博主都感到叹为观止！但不少网友却调侃这里是云南旅行的中转站？！",
+   "likes": 27979,
+   "saves": 3368,
+   "cover": "https://antonailog.com/more/travel/media/p-57537af747b67deab945.webp",
+   "by": "文杰玉杰",
+   "href": "https://www.douyin.com/video/7705109204050152719",
+   "dur": 631
+  },
+  {
+   "kind": "抖音",
+   "id": "7714704618500131066",
+   "title": "昆明真的太治愈了！动漫一样的城市！",
+   "likes": 25871,
+   "saves": 1255,
+   "cover": "https://antonailog.com/more/travel/media/p-72fb648db7a4bcb35034.webp",
+   "by": "藏念",
+   "href": "https://www.douyin.com/video/7714704618500131066",
+   "dur": 21
+  },
+  {
+   "kind": "抖音",
+   "id": "7662303860190448923",
+   "title": "给我5分钟，给你讲讲「昆明」该怎么玩！",
+   "likes": 25696,
+   "saves": 23004,
+   "cover": "https://antonailog.com/more/travel/media/p-508a0b5b0144d03de729.webp",
+   "by": "程了个程",
+   "href": "https://www.douyin.com/video/7662303860190448923",
+   "dur": 331
+  },
+  {
+   "kind": "抖音",
+   "id": "7674464106451393384",
+   "title": "通俗易懂！昆明一日游玩攻略！ 一条路线轻松玩遍七个精髓景点！只需跟着走即可～",
+   "likes": 25031,
+   "saves": 18119,
+   "cover": "https://antonailog.com/more/travel/media/p-aaac717eb3cd23a54c7f.webp",
+   "by": "我是小康",
+   "href": "https://www.douyin.com/video/7674464106451393384",
+   "dur": 510
+  },
+  {
+   "kind": "B站",
+   "id": "BV1X142197gp",
+   "title": "昆明土著为您带来五一昆明逛吃攻略（吃逛、住宿、拍照打卡、穿衣指南）",
+   "plays": 451818,
+   "at": "2024-04",
+   "see": "本地人路线，评论区有大量本地人补充推荐",
+   "cover": "https://antonailog.com/more/travel/media/p-0ddf5227b13cf50bf2b5.webp",
+   "href": "https://www.bilibili.com/video/BV1X142197gp"
+  },
+  {
+   "kind": "B站",
+   "id": "BV117JezqEkA",
+   "title": "【本地人推荐】到了昆明能吃什么",
+   "plays": 451561,
+   "at": "2025-05",
+   "see": "29 分钟，本地人带着吃一圈，从米线到云南菜",
+   "cover": "https://antonailog.com/more/travel/media/p-7d20d196c0b350c0cca0.webp",
+   "href": "https://www.bilibili.com/video/BV117JezqEkA"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1SoY1z2EVd",
+   "title": "云南昆明有哪些缺点？为什么到昆明旅游会遇到很多问题？有哪些陷阱？",
+   "plays": 37996,
+   "at": "2025-08",
+   "see": "外地博主讲昆明的槽点，评论区争论激烈",
+   "cover": "https://antonailog.com/more/travel/media/p-2ea0307b4599af1ad22e.webp",
+   "href": "https://www.bilibili.com/video/BV1SoY1z2EVd"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1nGL96ZE5j",
+   "title": "可能是最全的 昆明旅游攻略（不踩雷版）",
+   "plays": 36597,
+   "at": "2026-06",
+   "see": "城区几处到底长什么样，作者自称无广",
+   "cover": "https://antonailog.com/more/travel/media/p-39ec1921cbb67b3237f4.webp",
+   "href": "https://www.bilibili.com/video/BV1nGL96ZE5j"
+  },
+  {
+   "kind": "B站",
+   "id": "BV177Wq6fEAN",
+   "title": "斗南花市，把自己做成了景区",
+   "plays": 17592,
+   "at": "2026-11",
+   "see": "夜间交易大厅的规模和气氛，以及它怎么从批发市场变成游客景点",
+   "cover": "https://antonailog.com/more/travel/media/p-1580890f812f9f57ac84.webp",
+   "href": "https://www.bilibili.com/video/BV177Wq6fEAN"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1tEwBzrEnD",
+   "title": "西山+滇池｜云南昆明必走的一条山海线：从西山龙门的石刻匠心，到横跨滇池的浪漫索道，最后在漫天海鸥中",
+   "plays": 16831,
+   "at": "2026-03",
+   "see": "龙门石道、跨滇池索道、海埂喂鸥一条线走下来的样子",
+   "cover": "https://antonailog.com/more/travel/media/p-573f2c5a03a0a590d126.webp",
+   "href": "https://www.bilibili.com/video/BV1tEwBzrEnD"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "给外省的朋友感受一下昆明的冬天……",
+   "likes": 6689,
+   "href": "https://www.xiaohongshu.com/explore/696c429900000000210330fe"
+  },
+  {
+   "title": "个人认为，昆明看海鸥无法超越的6️⃣个地方…",
+   "likes": 4203,
+   "href": "https://www.xiaohongshu.com/explore/6afd1af60000000018029f0d"
+  },
+  {
+   "title": "昆明两日游结束，推荐和避雷",
+   "likes": 3964,
+   "href": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+  },
+  {
+   "title": "昆明玩了三天📍，最值得去的4个景点",
+   "likes": 3616,
+   "href": "https://www.xiaohongshu.com/explore/6a2ebf4d0000000007020cfb"
+  },
+  {
+   "title": "冬天来昆明旅游，怎样才能玩得又全面又好？老屈整理了超详细路线",
+   "likes": 2562,
+   "href": "https://www.xiaohongshu.com/explore/694e58fb000000001d03f95b"
+  },
+  {
+   "title": "我不理解，为什么这么多人说昆明不好玩",
+   "likes": 1169,
+   "href": "https://www.xiaohongshu.com/explore/698c91f4000000001a02f42b"
+  },
+  {
+   "title": "昆明海鸥先头部队已抵达｜路线机位攻略",
+   "likes": 831,
+   "href": "https://www.xiaohongshu.com/explore/6affdf6a000000001802b099"
+  },
+  {
+   "title": "昆明想去南屏街的coser们注意了",
+   "likes": 606,
+   "href": "https://www.xiaohongshu.com/explore/6957943d000000001e038280"
+  },
+  {
+   "title": "中国最适合过冬的12座城市，你会选哪一个？",
+   "likes": 550,
+   "href": "https://www.xiaohongshu.com/explore/6adb560d000000002403eac5"
+  },
+  {
+   "title": "🇨🇳云南｜昆明朋友圈文案推荐大全",
+   "likes": 344,
+   "href": "https://www.xiaohongshu.com/explore/69c5ed860000000022002e33"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "逛",
+   "名字": "翠湖周边慢慢晃",
+   "副题": "讲武堂、文林街、老街",
+   "为什么": "南强街、老街是改造商业街，和丽江古城有相似处",
+   "花费短": "翠湖免费",
+   "预订短": "讲武堂可能要预约",
+   "花费": "翠湖免费；讲武堂免费（未核实是否需预约）；主要花在吃上。",
+   "耗时": "一天，可以拆成两个半天",
+   "预订": "讲武堂可能要预约，有人去时没开（见反馈），待补",
+   "小心": "南强街、昆明老街是改造过的商业街，不是原汁原味的老城，和丽江古城的感觉有相似处；地铁离景点远，打车更省心。讲武堂有人去时没开放（小红书 2025-12），要先查开放。",
+   "正文": "翠湖一圈是昆明最有生活气的地方：湖边长椅晒太阳、云南陆军讲武堂的黄色老楼、云南大学、文林街的小咖啡馆和老小吃店，往南走是南强街、昆明老街这一片商业街。昆明「好不好玩」的争议基本落在这里：喜欢慢节奏的人觉得很舒服，想要景点的人半天就逛完了。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-baf96bb71625efa18741.webp",
+    "https://antonailog.com/more/travel/media/p-59a7d2698a64df8ec546.webp",
+    "https://antonailog.com/more/travel/media/p-f3fde7b5c448f55c540d.webp",
+    "https://antonailog.com/more/travel/media/p-d8125594f71ec1ee0349.webp",
+    "https://antonailog.com/more/travel/media/p-c5bea19339c1d0fd00e1.webp",
+    "https://antonailog.com/more/travel/media/p-600fcbbf32af86fcba12.webp"
+   ],
+   "地图": [
+    1,
+    6,
+    7
+   ],
+   "视频": [
+    "BV1nGL96ZE5j",
+    "BV1SoY1z2EVd"
+   ],
+   "原话": [
+    {
+     "原话": "不着急的话在湖边找个长椅坐坐晒晒太阳真的好安逸（我跟我老婆坐那看了好久的大鹅洗澡[偷笑R]）",
+     "点赞": 3964,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+    },
+    {
+     "原话": "景区商业街，很多小店都很有这边的特色，可以逛 文林街这边刚好是银杏的观叶季，拍照很出片，这几个地方简单逛逛就行",
+     "点赞": 3964,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+    },
+    {
+     "原话": "推荐在逛完翠湖后去翠湖周边的老旧街道逛一圈，里面有很多开了十几年的小吃店，非常好吃",
+     "点赞": 524,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1X142197gp"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "吃",
+   "名字": "吃米线、汽锅鸡、烧豆腐（冬天别冲着野生菌去）",
+   "副题": "",
+   "为什么": "冬天别冲野生菌去，都是冻货；网红云南菜馆评价两极",
+   "花费短": "米线 15–40 元一碗",
+   "预订短": "网红云南菜馆排…",
+   "花费": "米线 15–40 元一碗；汽锅鸡两人一百多元（未核实）。",
+   "耗时": "随时",
+   "预订": "网红云南菜馆排队长，不用订但要等",
+   "小心": "野生菌季是 6 月中下旬到 9 月（光明网 2026-05 报道菌季从 6 月开始；小红书 2025-12 实测冬天菌子是冻货），十二月别专门去吃菌子火锅。网红云南菜馆排队长、口味评价两极。过桥米线老字号（建新园等）游客多，本地人评价不一（未核实，待补）。",
+   "正文": "昆明的日常是米线：过桥米线一碗滚烫鸡汤，生肉片、鹌鹑蛋、菜一样样烫进去，老字号和商场连锁都有；本地人早上更常吃小锅米线、豆花米线，街边小店十几块一碗。汽锅鸡是土陶汽锅蒸出来的清鸡汤，不加水，汤是蒸汽凝出来的，福照楼这类老馆子做（店名未核实）。烧豆腐、饵块、炸洋芋在夜市和小摊。新开的云南菜馆（如从水炉、旮旯食堂）口碑两极。野生菌要等 6–9 月，十二月吃到的基本是冻货。",
+   "图": [],
+   "地图": [],
+   "视频": [
+    "BV117JezqEkA",
+    "BV1X142197gp"
+   ],
+   "原话": [
+    {
+     "原话": "菌子这个季节就不要吃了（菌子季节789月）不管哪里的都不推荐，都是冰冻的。这里点名菌彩，小红书全是广子，我们精准踩坑，贵，不好吃。",
+     "点赞": 3964,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+    },
+    {
+     "原话": "从水炉和缇香傣，两家菜品差不多，我选了前者（网上说是排队王）我的评价就是不好吃，不接受反驳。所有菜全是调料味，很不好吃",
+     "点赞": 3964,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+    },
+    {
+     "原话": "昆明恒隆广场的 上座过桥米线，点最便宜的米线套餐就行，实惠也好吃，但是排队排很久...",
+     "点赞": 524,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1X142197gp"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "喂红嘴鸥",
+   "副题": "翠湖、海埂大坝",
+   "为什么": "海埂大坝人多、摄影摊缠人，想清静去翠湖或海埂公园",
+   "花费短": "翠湖、海埂大坝都免费",
+   "预订短": "不用订",
+   "花费": "翠湖、海埂大坝都免费；鸥粮几块钱一包（B站视频简介写「两块钱买一包」，2023-11）；滇池游船 100 元/人（小红书 2025-12）。",
+   "耗时": "各一两个小时，下午光线好",
+   "预订": "不用",
+   "小心": "海埂大坝有成群「抓拍喂鸥」的摄影摊，先说拍不到不收钱、拍了就要你买，小红书 2026-01 和 2026-12 都有人被缠上（见上）；不想被打扰就去翠湖或隔壁海埂公园。坝上风大，比城里冷。今年的鸥 10 月初开始到，11 月初报道已超 6000 只（腾讯新闻转昆明交警，2026-11-05，数字未见原始统计）；去年冬季统计超 42000 只（光明网 2025-12-23），十二月下旬正是数量多的时候。",
+   "正文": "每年十一月到第二年三月，几万只红嘴鸥从西伯利亚飞来滇池过冬。翠湖在市中心，湖小、人少，买包鸥粮举在手里，鸥会直接飞到手上啄；海埂大坝在滇池边，背后是西山，成片上万只鸥贴着人头飞，场面大，但人也多。隔壁海埂公园同样有鸥、人少很多。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-baf96bb71625efa18741.webp",
+    "https://antonailog.com/more/travel/media/p-59a7d2698a64df8ec546.webp",
+    "https://antonailog.com/more/travel/media/p-f3fde7b5c448f55c540d.webp",
+    "https://antonailog.com/more/travel/media/p-0932af6e1022383053b6.webp",
+    "https://antonailog.com/more/travel/media/p-17beb789e43bbbcd3f6b.webp",
+    "https://antonailog.com/more/travel/media/p-52ad0eece370e354908a.webp"
+   ],
+   "地图": [
+    1,
+    2,
+    3
+   ],
+   "视频": [
+    "BV19K411s7WX",
+    "BV16Csz6CERJ"
+   ],
+   "原话": [
+    {
+     "原话": "落地去了翠湖，大晴天温度很舒适，人也不多，进去能看到成群的红嘴鸥，提前买点鸥粮放在手里，他们会飞到手里来吃，非常有意思",
+     "点赞": 3964,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+    },
+    {
+     "原话": "湖边真的聚集了成片上万的海鸥，真的非常非常震撼。大坝上的观景平台人很多，预算充足的话推荐坐游轮，100/人，游轮上也能喂海鸥，拍照很出片。海埂大坝隔壁是海埂公园，也有很多海鸥，人少很多，喜欢安静的可以来公园这边。",
+     "点赞": 3964,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+    },
+    {
+     "原话": "相比人挤人的海埂大坝，这里的海鸥更加不怕人",
+     "点赞": 831,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6affdf6a000000001802b099"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "西山龙门",
+   "副题": "坐索道看整片滇池",
+   "为什么": "索道往返100元/人，龙门另30元；要爬不少台阶",
+   "花费短": "索道往返 100 元/人，龙门…",
+   "预订短": "不用订",
+   "花费": "索道往返 100 元/人，龙门景区另买票 30 元/人（小红书 2025-12）；两人约 260 元。",
+   "耗时": "半天",
+   "预订": "不用",
+   "小心": "上龙门要爬不少台阶，悬崖石道窄；天气不透亮时看滇池发灰。",
+   "正文": "滇池西岸的山，从海埂公园坐索道上去，山腰有凿在悬崖上的石道和「龙门」石坊，往下看是整片滇池和城市。去过的人评价两极：有人说是昆明最好看的地方，有人觉得一般。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-90c60563621659cecae9.webp",
+    "https://antonailog.com/more/travel/media/p-35794213288df62a178a.webp",
+    "https://antonailog.com/more/travel/media/p-28a201e8d7cdbba3b55f.webp"
+   ],
+   "地图": [
+    4,
+    3
+   ],
+   "视频": [
+    "BV1tEwBzrEnD"
+   ],
+   "原话": [
+    {
+     "原话": "西山索道在公园里，往返票100/人，个人体验一般，预算充足可以试试，山上有个龙门景区，门票另外买，30/人我俩不喜欢爬山没去了",
+     "点赞": 3964,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+    },
+    {
+     "原话": "昆明西山一定要去，我觉得是昆明最好看的地方，可惜很少人提，我也是最后才去，呆的时间不长，有点遗憾",
+     "点赞": 1,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1nGL96ZE5j"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "周边一日",
+   "副题": "抚仙湖",
+   "为什么": "开车一个多小时；冬天湖边风大，不能下水",
+   "花费短": "湖边大多免费",
+   "预订短": "住湖边民宿要订",
+   "花费": "湖边大多免费；湖景民宿价格未查。",
+   "耗时": "一天，或住一晚",
+   "预订": "住湖边民宿要订",
+   "小心": "冬天湖边风大、下水不可能；没车不好玩，公共交通不方便（未核实）。",
+   "正文": "昆明往南开车一个多小时的高原深水湖，水比滇池清得多，湖边是芦苇、沙滩和环湖公路，冬天也有海鸥。适合租车沿湖开一段、在湖边民宿晒太阳发呆；没什么非看不可的点，人工开发的楼盘也多。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-41831cc16d748cae97bc.webp",
+    "https://antonailog.com/more/travel/media/p-270780a6f8953d7e63c6.webp",
+    "https://antonailog.com/more/travel/media/p-7c414ede6f984517450c.webp"
+   ],
+   "地图": [
+    9
+   ],
+   "视频": [
+    "BV15RmJBPEwZ",
+    "BV15hz9BuEGf"
+   ],
+   "原话": [
+    {
+     "原话": "云南最清澈的湖必须是泸沽湖，要不是九大高原湖泊都去过就被你带偏了",
+     "点赞": 6,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV15RmJBPEwZ"
+    },
+    {
+     "原话": "冬天还真没去过这里，感觉风大冷，从来都是夏天去",
+     "点赞": 5,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV15RmJBPEwZ"
+    },
+    {
+     "原话": "刚下过雨的黄昏，抚仙湖震惊到我了",
+     "点赞": 1,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV15RmJBPEwZ"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "逛",
+   "名字": "斗南花市",
+   "副题": "亚洲最大的鲜花交易市场",
+   "为什么": "白天只是大花店，要看晚上20:30后的交易",
+   "花费短": "免费进",
+   "预订短": "不用订",
+   "花费": "免费进；花很便宜，打车从市区过去单程五六十元（小红书 2025-12）。",
+   "耗时": "两三个小时",
+   "预订": "不用",
+   "小心": "白天去只是一个大花店商场，没意思；要看就晚上八点半以后去（昆明日报报道夜间交易约 20:30 开始，光明网转载 2026-10-18）。离市区远，打车单程五六十。地铁 4 号线在金桂街站下，别在斗南站下。旅行中买的花带不走，寄到外地运费可能比花贵（去哪儿攻略 2025-10）。",
+   "正文": "在呈贡新区，白天是零售区，玫瑰十块钱一大把；晚上八点半以后才是真正的看点，花农推着满车鲜切花入场，几个大厅里全是讨价还价和拍卖，夜里一两点最热闹。白天去和晚上去是两种东西。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-2021ea893d5188ca9b39.webp",
+    "https://antonailog.com/more/travel/media/p-8089f00836544eef0ec6.webp",
+    "https://antonailog.com/more/travel/media/p-3d2ccc765401a08f4d3a.webp"
+   ],
+   "地图": [
+    8
+   ],
+   "视频": [
+    "BV177Wq6fEAN",
+    "BV1HyXCBoE9J"
+   ],
+   "原话": [
+    {
+     "原话": "不推荐，在新城区，很偏，基本就是花60块打车去买20块钱的花，周边也没什么逛的，鲜花价格并不友好",
+     "点赞": 3964,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6930f89a000000001b021b37"
+    },
+    {
+     "原话": "上个月去云南旅游，在昆明转机确实特地去了一趟，赶上了晚市",
+     "点赞": 16,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV177Wq6fEAN"
+    },
+    {
+     "原话": "我去斗南买的拿回去插1星期不到就坏了，去我大爹家花地自己剪的能开两周多，还没用营养液啥的[笑哭]",
+     "点赞": 2,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1HyXCBoE9J"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "12月晴天多，晒太阳、喂海鸥、逛公园",
+    "弊": "早晚冷、室内没暖气，酒店要挑有暖风的"
+   },
+   "吃": {
+    "等级": "",
+    "利": "米线15-40元一碗，本地人吃小锅、豆花米线",
+    "弊": "野生菌要等6-9月，12月吃到基本是冻货"
+   },
+   "风景": {
+    "等级": "",
+    "利": "几万只红嘴鸥贴着人头飞，适合在湖边观鸟",
+    "弊": "没有一个震撼的大景点"
+   },
+   "人文": {
+    "等级": "",
+    "利": "翠湖一圈讲武堂、云大、文林街，生活气足",
+    "弊": "南强街、昆明老街是改造商业街，可能觉得假"
+   }
+  },
+  "介意": [
+   "南强街、昆明老街是改造商业街，和丽江古城有相似处",
+   "海埂大坝摄影摊抓拍喂鸥，拍了就要你买",
+   "游客区老街线下点单很贵，团购才便宜"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 16.9,
+   "lo": 7.2,
+   "sh": 8.8,
+   "hu": 76,
+   "wind": 16.8,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 15.9,
+   "lo": 7.9,
+   "sh": 8.1,
+   "hu": 77,
+   "wind": 17.4,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 15.5,
+   "lo": 7.6,
+   "sh": 6.6,
+   "hu": 78,
+   "wind": 16.4,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 15.3,
+   "lo": 7.2,
+   "sh": 6.3,
+   "hu": 78,
+   "wind": 15.6,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 15.8,
+   "lo": 6.8,
+   "sh": 8.3,
+   "hu": 76,
+   "wind": 16.8,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 15.5,
+   "lo": 7.1,
+   "sh": 8.6,
+   "hu": 73,
+   "wind": 16.8,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 15.9,
+   "lo": 7.0,
+   "sh": 8.8,
+   "hu": 74,
+   "wind": 15.2,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 15.7,
+   "lo": 7.0,
+   "sh": 8.0,
+   "hu": 78,
+   "wind": 15.1,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 16.9,
+   "lo": 7.6,
+   "sh": 9.1,
+   "hu": 75,
+   "wind": 16.6,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 17.0,
+   "lo": 7.0,
+   "sh": 9.5,
+   "hu": 75,
+   "wind": 15.8,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 17.0,
+   "lo": 7.4,
+   "sh": 9.0,
+   "hu": 75,
+   "wind": 15.8,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 15.3,
+   "lo": 6.7,
+   "sh": 6.7,
+   "hu": 78,
+   "wind": 18.3,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 16.3,
+   "lo": 7.6,
+   "sh": 7.8,
+   "hu": 77,
+   "wind": 17.3,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 15.5,
+   "lo": 7.0,
+   "sh": 6.7,
+   "hu": 80,
+   "wind": 17.9,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 16.2,
+   "lo": 7.1,
+   "sh": 7.5,
+   "hu": 78,
+   "wind": 17.8,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 15.9,
+   "lo": 6.5,
+   "sh": 7.6,
+   "hu": 76,
+   "wind": 17.0,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 14.4,
+   "lo": 6.7,
+   "sh": 6.8,
+   "hu": 78,
+   "wind": 19.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 13.7,
+   "lo": 6.2,
+   "sh": 7.2,
+   "hu": 79,
+   "wind": 18.9,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 14.3,
+   "lo": 6.1,
+   "sh": 7.9,
+   "hu": 77,
+   "wind": 18.7,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 14.1,
+   "lo": 5.1,
+   "sh": 8.6,
+   "hu": 75,
+   "wind": 18.0,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 13.7,
+   "lo": 5.3,
+   "sh": 7.9,
+   "hu": 77,
+   "wind": 15.4,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 14.6,
+   "lo": 5.2,
+   "sh": 7.6,
+   "hu": 76,
+   "wind": 17.0,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 14.7,
+   "lo": 5.5,
+   "sh": 7.6,
+   "hu": 77,
+   "wind": 15.1,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 14.5,
+   "lo": 5.7,
+   "sh": 8.0,
+   "hu": 76,
+   "wind": 17.1,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 15.3,
+   "lo": 5.7,
+   "sh": 8.3,
+   "hu": 75,
+   "wind": 19.0,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 15.2,
+   "lo": 6.0,
+   "sh": 8.9,
+   "hu": 76,
+   "wind": 17.1,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 14.3,
+   "lo": 5.1,
+   "sh": 7.0,
+   "hu": 79,
+   "wind": 17.7,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 14.1,
+   "lo": 5.4,
+   "sh": 7.0,
+   "hu": 78,
+   "wind": 18.3,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 14.6,
+   "lo": 5.0,
+   "sh": 7.2,
+   "hu": 77,
+   "wind": 15.8,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 13.1,
+   "lo": 4.4,
+   "sh": 7.2,
+   "hu": 77,
+   "wind": 15.6,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 14.5,
+   "lo": 5.1,
+   "sh": 7.9,
+   "hu": 79,
+   "wind": 16.5,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 14.9,
+   "lo": 6.8,
+   "sh": 7.7,
+   "hu": 78,
+   "wind": 15.9,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 15.7,
+   "lo": 6.8,
+   "sh": 8.2,
+   "hu": 77,
+   "wind": 17.5,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 14.3,
+   "lo": 7.2,
+   "sh": 6.6,
+   "hu": 81,
+   "wind": 16.9,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 15.2,
+   "lo": 6.3,
+   "sh": 7.7,
+   "hu": 78,
+   "wind": 20.3,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 15.7,
+   "lo": 5.1,
+   "sh": 9.1,
+   "hu": 74,
+   "wind": 16.8,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 15.0,
+   "lo": 5.5,
+   "sh": 8.5,
+   "hu": 75,
+   "wind": 19.5,
+   "rate": 70
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 15.7,
+   "lo": 4.7,
+   "sh": 9.0,
+   "hu": 73,
+   "wind": 18.7,
+   "rate": 60
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 14.1,
+   "lo": 4.9,
+   "sh": 7.0,
+   "hu": 77,
+   "wind": 17.1,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 15.0,
+   "lo": 5.1,
+   "sh": 8.6,
+   "hu": 76,
+   "wind": 16.4,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 13.9,
+   "lo": 4.2,
+   "sh": 7.4,
+   "hu": 76,
+   "wind": 19.4,
+   "rate": 40
+  }
+ ]
+}

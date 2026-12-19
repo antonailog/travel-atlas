@@ -1,0 +1,1242 @@
+{
+ "key": "景迈山",
+ "prov": "云南（普洱市澜沧县）",
+ "region": "云南",
+ "lead": "住在千年古茶林里的布朗族、傣族寨子，早上看云海从山谷翻上来，晚上围着火塘喝烤茶，冬天白天晒太阳、晚上要穿厚外套。",
+ "quick": [
+  {
+   "k": "怎么到",
+   "v": "普洱或澜沧换车",
+   "full": "可飞普洱思茅机场或澜沧景迈机场，也可乘火车到普洱站，再转班车或自驾。从景洪到惠民镇的班车约需 3–4 小时，上山另留时间。班次和接送点需提前核实。"
+  },
+  {
+   "k": "建议",
+   "v": "2–3 天",
+   "full": "山上住 2~3 晚。寨子分散、云海要赌天气，住一晚太赶；攻略普遍建议 5~7 天慢游，选两三个村子慢逛，可以留 3 晚。"
+  },
+  {
+   "k": "人和价格",
+   "v": "冬天旺季，有人说人多车堵",
+   "full": "冬天算这里的旺季：有人 2025 年底评论说人多车堵、完全商业化。自 2025-10-01 起按车辆免费预约上山（「景迈山预约服务」小程序，可提前 30 天）。2025 年全年游客约 69 万人次。携程有住客说山上物价偏高、性价比不高；翁基、糯干这些主寨的民宿比山下贵（具体价格未查到）。"
+  },
+  {
+   "k": "要注意",
+   "v": "上山最后一段石子路急弯多，有人从普洱开了5小时",
+   "full": "上山最后一段石子路急弯多，有人从普洱开了5小时；冬季旺季有人说人多车堵、完全商业化；有民宿一晚约1300元，住客吐槽品质不配"
+  }
+ ],
+ "center": [
+  99.97745019999999,
+  22.2486254
+ ],
+ "hero": [
+  {
+   "src": "https://antonailog.com/more/travel/media/p-faaf515cdf04f53ea4d4.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-5398f065a1d2bff7d890.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-a903d5d39127343d3909.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-6f36e4073a2e84bdca7a.webp",
+   "label": ""
+  },
+  {
+   "src": "https://antonailog.com/more/travel/media/p-0f7187d5f3deea2fe809.webp",
+   "label": ""
+  }
+ ],
+ "photoCount": 84,
+ "photos": [
+  "https://antonailog.com/more/travel/media/p-5398f065a1d2bff7d890.webp",
+  "https://antonailog.com/more/travel/media/p-a903d5d39127343d3909.webp",
+  "https://antonailog.com/more/travel/media/p-3c6f511c98a8af0293f8.webp",
+  "https://antonailog.com/more/travel/media/p-3f06e6b47a3cfe00b7ff.webp",
+  "https://antonailog.com/more/travel/media/p-c53fbb0ab5315eefdf1a.webp",
+  "https://antonailog.com/more/travel/media/p-41427eb673dc446f7103.webp",
+  "https://antonailog.com/more/travel/media/p-72ae46701ca58a7427a8.webp",
+  "https://antonailog.com/more/travel/media/p-acb2ef6d51579bd3c688.webp",
+  "https://antonailog.com/more/travel/media/p-cdaa93853f073dabae18.webp",
+  "https://antonailog.com/more/travel/media/p-34ec91d1152f6021a81f.webp",
+  "https://antonailog.com/more/travel/media/p-48d5ebaea7892bf12aa5.webp",
+  "https://antonailog.com/more/travel/media/p-4b96ef03a65f6e650996.webp",
+  "https://antonailog.com/more/travel/media/p-ed91766bc5638d65eea2.webp",
+  "https://antonailog.com/more/travel/media/p-999a316cffbbc5dde7fb.webp",
+  "https://antonailog.com/more/travel/media/p-33f0009b08a8464666a8.webp",
+  "https://antonailog.com/more/travel/media/p-64146aae73954eaf2390.webp",
+  "https://antonailog.com/more/travel/media/p-441eeae77f83d5c59be0.webp",
+  "https://antonailog.com/more/travel/media/p-4e953997dd32578243fc.webp",
+  "https://antonailog.com/more/travel/media/p-a0e39739fbae42f45684.webp",
+  "https://antonailog.com/more/travel/media/p-e147c8825c3474ab83d3.webp",
+  "https://antonailog.com/more/travel/media/p-97cd5c0f3bb3beb4e76e.webp",
+  "https://antonailog.com/more/travel/media/p-bac40a38923eefdc507d.webp",
+  "https://antonailog.com/more/travel/media/p-adeaede768b3f09ed688.webp",
+  "https://antonailog.com/more/travel/media/p-e91e0a8db01ca5f57a6c.webp",
+  "https://antonailog.com/more/travel/media/p-5e4f87a18c6aa8d9e62a.webp",
+  "https://antonailog.com/more/travel/media/p-a0705833562bdefc52fc.webp",
+  "https://antonailog.com/more/travel/media/p-476b4908e126436151f4.webp",
+  "https://antonailog.com/more/travel/media/p-67c7d903f53d68415935.webp",
+  "https://antonailog.com/more/travel/media/p-6b9147f90744b5434a61.webp",
+  "https://antonailog.com/more/travel/media/p-b4d9c56488077bceea07.webp",
+  "https://antonailog.com/more/travel/media/p-7497d893ff393433b539.webp",
+  "https://antonailog.com/more/travel/media/p-bd17dd95fd3f52c28b40.webp",
+  "https://antonailog.com/more/travel/media/p-1b71e8c941a285857a11.webp",
+  "https://antonailog.com/more/travel/media/p-c4fb86610ff31f8ced17.webp",
+  "https://antonailog.com/more/travel/media/p-e465b51f3a61d3096e1a.webp",
+  "https://antonailog.com/more/travel/media/p-352aabe6401500406ddc.webp",
+  "https://antonailog.com/more/travel/media/p-5eb0c4e76505c068ce37.webp",
+  "https://antonailog.com/more/travel/media/p-752ce903d7aa2f2818f5.webp",
+  "https://antonailog.com/more/travel/media/p-5075293ed5d5dc5e1d3f.webp",
+  "https://antonailog.com/more/travel/media/p-faaf515cdf04f53ea4d4.webp",
+  "https://antonailog.com/more/travel/media/p-6f36e4073a2e84bdca7a.webp",
+  "https://antonailog.com/more/travel/media/p-571e3adaa716d2364e67.webp",
+  "https://antonailog.com/more/travel/media/p-eb69cca6023e3b314605.webp",
+  "https://antonailog.com/more/travel/media/p-7b99f39a7519d80dce67.webp",
+  "https://antonailog.com/more/travel/media/p-32f4efb027b6703b38e8.webp",
+  "https://antonailog.com/more/travel/media/p-50d0db51610bfcb5727a.webp",
+  "https://antonailog.com/more/travel/media/p-1f10d9b3716b7565802a.webp",
+  "https://antonailog.com/more/travel/media/p-0f7187d5f3deea2fe809.webp",
+  "https://antonailog.com/more/travel/media/p-4a120928b6ce81eaf7fa.webp",
+  "https://antonailog.com/more/travel/media/p-4dca32881d56f6bee650.webp",
+  "https://antonailog.com/more/travel/media/p-710392e3d603ab2c6962.webp",
+  "https://antonailog.com/more/travel/media/p-6e571411b1bd3a90186c.webp",
+  "https://antonailog.com/more/travel/media/p-654de9c84d2f2a46b53e.webp",
+  "https://antonailog.com/more/travel/media/p-bbb42777cd08b6bdbd75.webp",
+  "https://antonailog.com/more/travel/media/p-90239129078e757c8302.webp",
+  "https://antonailog.com/more/travel/media/p-52dbfc5c057ecdb1b387.webp",
+  "https://antonailog.com/more/travel/media/p-994121d7ffbc379815d8.webp",
+  "https://antonailog.com/more/travel/media/p-2cc8f7f433b561a37133.webp",
+  "https://antonailog.com/more/travel/media/p-0699dbe376ac48c91907.webp",
+  "https://antonailog.com/more/travel/media/p-aceaa4400801d8721764.webp",
+  "https://antonailog.com/more/travel/media/p-9c3c2a72063cd8ff7731.webp",
+  "https://antonailog.com/more/travel/media/p-89eb0f874ff1fbe37a74.webp",
+  "https://antonailog.com/more/travel/media/p-aaaaac880e6db2008c7c.webp",
+  "https://antonailog.com/more/travel/media/p-fd1f9aa92c4b8487830d.webp",
+  "https://antonailog.com/more/travel/media/p-e06411bd629ac2120d77.webp",
+  "https://antonailog.com/more/travel/media/p-971ce6178e6280143e32.webp",
+  "https://antonailog.com/more/travel/media/p-bbe5a58e157ef8dbe934.webp",
+  "https://antonailog.com/more/travel/media/p-43f5506bf9ac542a71aa.webp",
+  "https://antonailog.com/more/travel/media/p-3c39d2047a9b82c7eadf.webp",
+  "https://antonailog.com/more/travel/media/p-ddd1e718757729a21683.webp",
+  "https://antonailog.com/more/travel/media/p-e9a6d7a106e876274530.webp",
+  "https://antonailog.com/more/travel/media/p-c1b7f3d8fded582763d7.webp"
+ ],
+ "places": [
+  {
+   "n": 1,
+   "name": "普洱景迈山茶林文化景区",
+   "what": "世界遗产古茶林景区",
+   "loc": [
+    100.012324,
+    22.193769
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-ddd1e718757729a21683.webp",
+    "https://antonailog.com/more/travel/media/p-e9a6d7a106e876274530.webp",
+    "https://antonailog.com/more/travel/media/p-c1b7f3d8fded582763d7.webp"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "翁基古寨",
+   "what": "布朗族寨子、古佛寺、古柏",
+   "loc": [
+    100.00006,
+    22.171199
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-446577277aad90cfce2a.webp",
+    "https://antonailog.com/more/travel/media/p-99a577ca191a11bbfdc2.webp",
+    "https://antonailog.com/more/travel/media/p-f560eea91deb65523160.webp"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "糯干古寨",
+   "what": "傣族老寨，木楼连片",
+   "loc": [
+    100.001261,
+    22.213827
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-08290c21e34b4906a970.webp",
+    "https://antonailog.com/more/travel/media/p-bbd88f103cfca54a1537.webp",
+    "https://antonailog.com/more/travel/media/p-012b570995530e63ff3d.webp"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "景迈山遗产展示中心",
+   "what": "先了解 14 个寨子的展馆",
+   "loc": [
+    100.08758,
+    22.250955
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-defbbe8986afde4b5d88.webp",
+    "https://antonailog.com/more/travel/media/p-8f3aa2deea602a1a9c19.webp",
+    "https://antonailog.com/more/travel/media/p-cd804371bce20db4b379.webp"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "澜沧景迈机场",
+   "what": "离景迈山最近的机场",
+   "loc": [
+    99.786026,
+    22.413377
+   ],
+   "photos": [
+    "https://antonailog.com/more/travel/media/p-96feb15162211120efc1.webp",
+    "https://antonailog.com/more/travel/media/p-e7e4bf6f39878fc55754.webp",
+    "https://antonailog.com/more/travel/media/p-4d269e58752384f4797c.webp"
+   ]
+  }
+ ],
+ "overview": "",
+ "assets": {},
+ "reviews": [
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "景迈山自驾劝退！这条路我真的会谢 谁懂啊家人们！从普洱租车自驾去景迈山，再从景迈山折返西双版纳，这一路的路况直接给我整破",
+   "问": null,
+   "点赞": 76,
+   "平台": "小红书",
+   "帖子": "劝退：景迈山西双版纳自驾",
+   "链接": "https://www.xiaohongshu.com/explore/6968c8e2000000002103f1a3",
+   "时间": "2026-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "路虽难走，但到达时也真的有一种世外桃源的感觉 而且本地人都超级热情，物价也便宜，村民们还会免费请喝茶",
+   "问": null,
+   "点赞": 58,
+   "平台": "小红书",
+   "帖子": "12月实况，冬季的景迈山才是人间理想",
+   "链接": "https://www.xiaohongshu.com/explore/6b1bf8b0000000000902effb",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "踩",
+   "话题": "",
+   "原话": "景迈山已经完全商业化了，人多车堵，真的人挤人",
+   "问": null,
+   "点赞": 20,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV19fBrBqEUi",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "麻袋扒呼那家我们没有吃，因为排队的人太多，于是在旁边找了一家都是本地人的店，也很好吃。",
+   "问": null,
+   "点赞": 17,
+   "平台": "B站",
+   "帖子": "B站 UP 主评论",
+   "链接": "https://www.bilibili.com/video/BV13EkaBUE8f",
+   "时间": "2026-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "你让民宿老板给你烤奶，分钱不要，可以聊一晚上天，还有烤花生，烤红薯，还能撸猫撸狗",
+   "问": null,
+   "点赞": 9,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV19fBrBqEUi",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "如果来景迈山，一定优先考虑SUV！ 这里只有前面景迈大寨是沥青路 后面全部都是石子路！还有各种大转弯！",
+   "问": null,
+   "点赞": 6,
+   "平台": "小红书",
+   "帖子": "景迈山！怎么没人告诉我路这么难走",
+   "链接": "https://www.xiaohongshu.com/explore/6ac8ffe6000000000a025c96",
+   "时间": "2026-10",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "十二月中旬到次年一月中旬， 冬樱盛放，云海翻涌",
+   "问": null,
+   "点赞": 6,
+   "平台": "小红书",
+   "帖子": "小红书笔记",
+   "链接": "https://www.xiaohongshu.com/explore/6b212526000000000f029d62",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "景迈山真的挺舒服的，避雨走进一家小店，大姐很热情邀请坐下，给倒了热水，拿了饼干，也没有一直给你推销商品，就是和你聊聊天",
+   "问": null,
+   "点赞": 4,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV19fBrBqEUi",
+   "时间": "2025-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "昨天在翁基，今天在糯干 说实话糯干真的是冷的，感觉在山沟沟里 翁基很暖和，很舒服 但是糯干比翁基好逛",
+   "问": null,
+   "点赞": 2,
+   "平台": "小红书",
+   "帖子": "小红书笔记",
+   "链接": "https://www.xiaohongshu.com/explore/6b1e886a0000000028022f3f",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "景迈山就是这样，即使你带着“被服务”“打卡”的世俗目的前来，也能被它真诚地接纳打动内心",
+   "问": null,
+   "点赞": 2,
+   "平台": "B站",
+   "帖子": "B站评论",
+   "链接": "https://www.bilibili.com/video/BV184cBzGECD",
+   "时间": "2026-04",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "一小部分花已经盛开，大部分还是花骨朵儿。 枝头都红了，随时盛开。 这里的冬樱花好像花期很短",
+   "问": null,
+   "点赞": 2,
+   "平台": "小红书",
+   "帖子": "小红书笔记",
+   "链接": "https://www.xiaohongshu.com/explore/6b20d600000000000202ef13",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "翁基古寺：2000岁古柏，站在底下人会瞬间安静 · 翁基古寨：布朗族村寨，牛油果咖啡别错过，傍晚看金紫渐变的日落",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站 UP 主视频简介（旅居 3 年）",
+   "链接": "https://www.bilibili.com/video/BV1JzCFzZEqu",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "古茶林：看茶王树，跟茶农采螃蟹脚炖鸡汤",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站 UP 主视频简介",
+   "链接": "https://www.bilibili.com/video/BV1JzCFzZEqu",
+   "时间": "2026-12",
+   "是作者回答": false
+  },
+  {
+   "类型": "赞",
+   "话题": "",
+   "原话": "哈哈哈 其实吧 老司机还有点喜欢这条路 不赶路 不慌不忙慢慢开 也是一种乐趣[偷笑R]",
+   "问": null,
+   "点赞": 0,
+   "平台": "小红书",
+   "帖子": "小红书评论",
+   "链接": "https://www.xiaohongshu.com/explore/6968c8e2000000002103f1a3",
+   "时间": "2026-01",
+   "是作者回答": false
+  },
+  {
+   "类型": "提醒",
+   "话题": "",
+   "原话": "在这个冬天的旺季，我来到了此处，看到了盛开的冬樱花和每天早上都如期而至的云海；但是就我自己来说，景迈山并不是一个以自然风光为主的旅游目的地，这里更多的是体验热带山村生活和古茶文化，如果你也和我一样喜爱自然风光，这里恐怕不是一个很好的选择，但是如果你热爱人文和历史，这里一定是一个不能错过目的地",
+   "问": null,
+   "点赞": 0,
+   "平台": "B站",
+   "帖子": "B站 UP 主视频简介",
+   "链接": "https://www.bilibili.com/video/BV1RJiKB8EjJ",
+   "时间": "2025-12",
+   "是作者回答": false
+  }
+ ],
+ "reviewsAI": false,
+ "vids": [
+  {
+   "kind": "抖音",
+   "id": "7665655140465126857",
+   "title": "我想我的生命就应该浪费在这种地方",
+   "likes": 713126,
+   "saves": 57105,
+   "cover": "https://antonailog.com/more/travel/media/p-d5f11ebcefa28ba55d9c.webp",
+   "by": "雾必野",
+   "href": "https://www.douyin.com/video/7665655140465126857",
+   "dur": 8
+  },
+  {
+   "kind": "抖音",
+   "id": "7665343649010112234",
+   "title": "我将选择景迈山作为我的解药",
+   "likes": 253751,
+   "saves": 31035,
+   "cover": "https://antonailog.com/more/travel/media/p-a4be8f7abfa75659953f.webp",
+   "by": "黑娃",
+   "href": "https://www.douyin.com/video/7665343649010112234",
+   "dur": 9
+  },
+  {
+   "kind": "抖音",
+   "id": "7693041126216090222",
+   "title": "人为什么不能一辈子都待在云南呢",
+   "likes": 150594,
+   "saves": 9153,
+   "cover": "https://antonailog.com/more/travel/media/p-0131dc33086be956c3fb.webp",
+   "by": "雾必野",
+   "href": "https://www.douyin.com/video/7693041126216090222",
+   "dur": 8
+  },
+  {
+   "kind": "抖音",
+   "id": "7666009583685585627",
+   "title": "关于景迈山 我将会再去无数次",
+   "likes": 125254,
+   "saves": 20270,
+   "cover": "https://antonailog.com/more/travel/media/p-6c8559870493f3596fe9.webp",
+   "by": "脏班子",
+   "href": "https://www.douyin.com/video/7666009583685585627",
+   "dur": 14
+  },
+  {
+   "kind": "抖音",
+   "id": "7665517667361734882",
+   "title": "我选择景迈山作为我的解药",
+   "likes": 91608,
+   "saves": 4771,
+   "cover": "https://antonailog.com/more/travel/media/p-9317c01603114e144d9b.webp",
+   "by": "嘟叭啦轰",
+   "href": "https://www.douyin.com/video/7665517667361734882",
+   "dur": 8
+  },
+  {
+   "kind": "抖音",
+   "id": "7666042566920003566",
+   "title": "进了山 就不要想山外的事",
+   "likes": 79799,
+   "saves": 6864,
+   "cover": "https://antonailog.com/more/travel/media/p-28da62b0d36b70b72a18.webp",
+   "by": "长大为了养只猫",
+   "href": "https://www.douyin.com/video/7666042566920003566",
+   "dur": 8
+  },
+  {
+   "kind": "抖音",
+   "id": "7686853243821882491",
+   "title": "于山野留白处 安放所有浮躁与荒芜",
+   "likes": 59989,
+   "saves": 10368,
+   "cover": "https://antonailog.com/more/travel/media/p-ee7788eae7beafa6c6ab.webp",
+   "by": "老岳",
+   "href": "https://www.douyin.com/video/7686853243821882491",
+   "dur": 16
+  },
+  {
+   "kind": "抖音",
+   "id": "7688631939955199247",
+   "title": "一口气看完！南环线：普洱、景迈山、西双版纳 该怎么玩！",
+   "likes": 24744,
+   "saves": 25438,
+   "cover": "https://antonailog.com/more/travel/media/p-9a48b4b944f6f06b57bf.webp",
+   "by": "程了个程",
+   "href": "https://www.douyin.com/video/7688631939955199247",
+   "dur": 947
+  },
+  {
+   "kind": "B站",
+   "id": "BV13EkaBUE8f",
+   "title": "普洱景迈山VLOG｜携全家的吃吃吃之行｜酸醋米线豆汤米干｜五一夜市｜念念不忘的哈尼菜 紫米炒鸡｜普洱怎么可以这么好吃",
+   "plays": 134123,
+   "at": "2026-01",
+   "see": "普洱市区和景迈山上吃的东西长什么样",
+   "cover": "https://antonailog.com/more/travel/media/p-7329c862aa1de1975e84.webp",
+   "href": "https://www.bilibili.com/video/BV13EkaBUE8f"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1ggXYBgEvS",
+   "title": "VLOG | 云南景迈山的旅行日记｜5天4晚山里的逛吃记录｜雨林徒步、逛糯干古寨、吃菌汤火锅、做植物印染",
+   "plays": 91880,
+   "at": "2026-03",
+   "see": "慢节奏住五天的样子：寨子民宿、徒步、吃饭、手工，最接近「放松型」的玩法",
+   "cover": "https://antonailog.com/more/travel/media/p-86d73a7544694597de09.webp",
+   "href": "https://www.bilibili.com/video/BV1ggXYBgEvS"
+  },
+  {
+   "kind": "B站",
+   "id": "BV19fBrBqEUi",
+   "title": "云南的景迈山，到底值不值得去？",
+   "plays": 12603,
+   "at": "2025-12",
+   "see": "2025 年底去的人直接回答值不值，评论区正反都有",
+   "cover": "https://antonailog.com/more/travel/media/p-b2c0fff68ddd0ed329df.webp",
+   "href": "https://www.bilibili.com/video/BV19fBrBqEUi"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1RJiKB8EjJ",
+   "title": "趁着冬樱花盛开的季节，去了一趟云海中的景迈山",
+   "plays": 4939,
+   "at": "2025-12",
+   "see": "冬天去的实拍：每天早上的云海、盛开的冬樱花、寨子里的生活",
+   "cover": "https://antonailog.com/more/travel/media/p-31bba8a9556ebfd4103f.webp",
+   "href": "https://www.bilibili.com/video/BV1RJiKB8EjJ"
+  },
+  {
+   "kind": "B站",
+   "id": "BV184cBzGECD",
+   "title": "谁骗我：云南景迈山值得来？",
+   "plays": 4636,
+   "at": "2026-03",
+   "see": "带向导走茶林的体验",
+   "cover": "",
+   "href": "https://www.bilibili.com/video/BV184cBzGECD"
+  },
+  {
+   "kind": "B站",
+   "id": "BV1zrpw6aEM7",
+   "title": "vlog | 冬日里的古寺日落 | 国内一人游 | 景迈山day01",
+   "plays": 1329,
+   "at": "2026-10",
+   "see": "冬天傍晚翁基古寺和日落",
+   "cover": "https://antonailog.com/more/travel/media/p-d1c0a68b18261ddf4028.webp",
+   "href": "https://www.bilibili.com/video/BV1zrpw6aEM7"
+  }
+ ],
+ "xhs": [
+  {
+   "title": "选择冬天的景迈山作为解药",
+   "likes": 367,
+   "href": "https://www.xiaohongshu.com/explore/6aa90f1e000000002b026054"
+  },
+  {
+   "title": "12月的景迈山",
+   "likes": 151,
+   "href": "https://www.xiaohongshu.com/explore/6b179ca1000000000a03d35a"
+  },
+  {
+   "title": "景迈山｜路况指南",
+   "likes": 124,
+   "href": "https://www.xiaohongshu.com/explore/6acaf349000000001b02c479"
+  },
+  {
+   "title": "劝退：景迈山西双版纳自驾",
+   "likes": 76,
+   "href": "https://www.xiaohongshu.com/explore/6968c8e2000000002103f1a3"
+  },
+  {
+   "title": "勐腊-景迈山-澜沧大集-普洱五日游",
+   "likes": 61,
+   "href": "https://www.xiaohongshu.com/explore/6b0d74d4000000002203aa30"
+  },
+  {
+   "title": "12月实况，冬季的景迈山才是人间理想",
+   "likes": 58,
+   "href": "https://www.xiaohongshu.com/explore/6b1bf8b0000000000902effb"
+  },
+  {
+   "title": "景迈山｜12🈷️8日芒洪日出云海实况",
+   "likes": 39,
+   "href": "https://www.xiaohongshu.com/explore/6b17518d000000001201f4ba"
+  },
+  {
+   "title": "12.3号景迈山日出云海",
+   "likes": 30,
+   "href": "https://www.xiaohongshu.com/explore/6b10b963000000000202e418"
+  },
+  {
+   "title": "12.2景迈山日落",
+   "likes": 29,
+   "href": "https://www.xiaohongshu.com/explore/6b102214000000003201e392"
+  },
+  {
+   "title": "二刷景迈山的一些tips",
+   "likes": 28,
+   "href": "https://www.xiaohongshu.com/explore/6b200a5c000000001100edf7"
+  }
+ ],
+ "recs": [
+  {
+   "类别": "住",
+   "名字": "住进古寨，围着火塘喝烤茶",
+   "副题": "",
+   "为什么": "人情味和商业化的评价并存；主寨热闹，安静的要往外找",
+   "花费短": "价格还没查到",
+   "预订短": "元旦前后要提前订",
+   "花费": "未查到；携程有民宿标价一晚约 1300 元被住客吐槽品质不配，山下路边民宿更便宜（携程点评，日期未标注）",
+   "耗时": "建议住 2~3 晚",
+   "预订": "元旦前后要提前订",
+   "小心": "两种评价同一时间出现：有人说人情味足、不推销，也有人说冬天旺季人多车堵、商业化。携程住客提到翁基、糯干这些主寨更热闹、商业化，安静的寨子要往外找。高价民宿口碑不稳。物价说法也不一致：携程住客说偏高，2026-12 的小红书笔记说便宜。冬天寨子之间冷暖差别大，糯干在山沟里更冷（小红书 2026-12-13）。",
+   "正文": "翁基是布朗族寨子，糯干是傣族寨子，干栏式木楼一片挨着一片。住在村民或改造过的民宿里，晚上主人在火塘上把茶叶烤香再冲水，配烤花生、烤红薯，聊天看星星。白天在寨子里随便走，村民会招呼你坐下喝口热水。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-446577277aad90cfce2a.webp",
+    "https://antonailog.com/more/travel/media/p-99a577ca191a11bbfdc2.webp",
+    "https://antonailog.com/more/travel/media/p-f560eea91deb65523160.webp",
+    "https://antonailog.com/more/travel/media/p-08290c21e34b4906a970.webp",
+    "https://antonailog.com/more/travel/media/p-bbd88f103cfca54a1537.webp",
+    "https://antonailog.com/more/travel/media/p-012b570995530e63ff3d.webp"
+   ],
+   "地图": [
+    2,
+    3
+   ],
+   "视频": [
+    "BV1ggXYBgEvS"
+   ],
+   "原话": [
+    {
+     "原话": "路虽难走，但到达时也真的有一种世外桃源的感觉 而且本地人都超级热情，物价也便宜，村民们还会免费请喝茶",
+     "点赞": 58,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b1bf8b0000000000902effb"
+    },
+    {
+     "原话": "景迈山已经完全商业化了，人多车堵，真的人挤人",
+     "点赞": 20,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV19fBrBqEUi"
+    },
+    {
+     "原话": "你让民宿老板给你烤奶，分钱不要，可以聊一晚上天，还有烤花生，烤红薯，还能撸猫撸狗",
+     "点赞": 9,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV19fBrBqEUi"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "翁基古寺、千年古柏和寨子的日落",
+   "副题": "",
+   "为什么": "翁基是最热门的寨子，傍晚游客集中",
+   "花费短": "免费",
+   "预订短": "不用订",
+   "花费": "免费（未核实）",
+   "耗时": "傍晚两小时",
+   "预订": "不用",
+   "小心": "翁基是最热门的寨子，傍晚游客集中。没找到骂或提醒类的原话。",
+   "正文": "翁基寨子深处有一座布朗族的小佛寺，寺前有一棵两千岁左右的古柏，站在树下会一下安静下来。傍晚在寨子边看太阳落到远山后面，天从金色变成紫色。这是寨子里最有「人文」味道的一处。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-446577277aad90cfce2a.webp",
+    "https://antonailog.com/more/travel/media/p-99a577ca191a11bbfdc2.webp",
+    "https://antonailog.com/more/travel/media/p-f560eea91deb65523160.webp"
+   ],
+   "地图": [
+    2
+   ],
+   "视频": [
+    "BV1zrpw6aEM7"
+   ],
+   "原话": [
+    {
+     "原话": "景迈山就是这样，即使你带着“被服务”“打卡”的世俗目的前来，也能被它真诚地接纳打动内心",
+     "点赞": 2,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV184cBzGECD"
+    },
+    {
+     "原话": "翁基古寺：2000岁古柏，站在底下人会瞬间安静 · 翁基古寨：布朗族村寨，牛油果咖啡别错过，傍晚看金紫渐变的日落",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1JzCFzZEqu"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "逛",
+   "名字": "在古茶林里走一走",
+   "副题": "",
+   "为什么": "寨子间多石子路急弯，建议SUV、别晚上进山",
+   "花费短": "免费",
+   "预订短": "想要向导讲解需…",
+   "花费": "免费（需预约上山）；向导费用未查到",
+   "耗时": "半天到一天",
+   "预订": "想要向导讲解需提前约（未核实）",
+   "小心": "寨子之间和上山最后一段多是石子路、急弯，小红书 2026 年多篇笔记建议开 SUV、别晚上进山；有人从普洱开上山用了 5 小时（小红书 2026-11）。若觉得长途自驾累，这一点要特别掂量。冬天不采茶，看不到采摘和炒茶，想看要 3 月下旬到 4 月春茶季（澎湃游记）。2026 年 9 月起蜂王树区域车辆进出管制（新浪 2026-09-18）。没找到针对茶林的骂或提醒类原话。",
+   "正文": "景迈山是全世界第一个以茶为主题的世界文化遗产，古茶树不是成排的茶园，而是长在森林里、树上挂满苔藓和寄生植物。可以沿寨子之间的小路走，看茶王树、几十个蜂巢挂在同一棵树上的「蜂神树」。先去山下的遗产展示中心了解 14 个寨子，再上山会看得更明白。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-ddd1e718757729a21683.webp",
+    "https://antonailog.com/more/travel/media/p-e9a6d7a106e876274530.webp",
+    "https://antonailog.com/more/travel/media/p-c1b7f3d8fded582763d7.webp",
+    "https://antonailog.com/more/travel/media/p-defbbe8986afde4b5d88.webp",
+    "https://antonailog.com/more/travel/media/p-8f3aa2deea602a1a9c19.webp",
+    "https://antonailog.com/more/travel/media/p-cd804371bce20db4b379.webp"
+   ],
+   "地图": [
+    1,
+    4
+   ],
+   "视频": [
+    "BV19fBrBqEUi",
+    "BV184cBzGECD"
+   ],
+   "原话": [
+    {
+     "原话": "景迈山自驾劝退！这条路我真的会谢 谁懂啊家人们！从普洱租车自驾去景迈山，再从景迈山折返西双版纳，这一路的路况直接给我整破",
+     "点赞": 76,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6968c8e2000000002103f1a3"
+    },
+    {
+     "原话": "如果来景迈山，一定优先考虑SUV！ 这里只有前面景迈大寨是沥青路 后面全部都是石子路！还有各种大转弯！",
+     "点赞": 6,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6ac8ffe6000000000a025c96"
+    },
+    {
+     "原话": "古茶林：看茶王树，跟茶农采螃蟹脚炖鸡汤",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1JzCFzZEqu"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "看",
+   "名字": "清晨看云海，冬樱花开在茶林边",
+   "副题": "",
+   "为什么": "云海看天气，樱花花期短；卖点在人文不在风景",
+   "花费短": "上山免费",
+   "预订短": "上山车辆要在小…",
+   "花费": "上山免费（需预约）",
+   "耗时": "一个早上，建议住两晚以上多赌几次",
+   "预订": "上山车辆要在小程序预约",
+   "小心": "冬樱花花期短，12 月中旬还有很多是花骨朵（小红书 2026-12-14）。云海看天气，不是每天都有。对看过新疆、川西的人来说，这里的「风景」不算震撼，卖点在人文和生活感（UP 主原话见上）。",
+   "正文": "早上七点左右出门，到寨子边或观景台，云从山谷里慢慢升上来，把下面的山全盖住，茶林和寨子像浮在云上。冬天山上的冬樱花是粉色的，开在古茶树和木楼旁边。看完回寨子吃早饭，一上午就过去了。",
+   "图": [
+    "https://antonailog.com/more/travel/media/p-ddd1e718757729a21683.webp",
+    "https://antonailog.com/more/travel/media/p-e9a6d7a106e876274530.webp",
+    "https://antonailog.com/more/travel/media/p-c1b7f3d8fded582763d7.webp"
+   ],
+   "地图": [
+    1
+   ],
+   "视频": [
+    "BV1RJiKB8EjJ"
+   ],
+   "原话": [
+    {
+     "原话": "十二月中旬到次年一月中旬， 冬樱盛放，云海翻涌",
+     "点赞": 6,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b212526000000000f029d62"
+    },
+    {
+     "原话": "一小部分花已经盛开，大部分还是花骨朵儿。 枝头都红了，随时盛开。 这里的冬樱花好像花期很短",
+     "点赞": 2,
+     "平台": "小红书",
+     "链接": "https://www.xiaohongshu.com/explore/6b20d600000000000202ef13"
+    },
+    {
+     "原话": "在这个冬天的旺季，我来到了此处，看到了盛开的冬樱花和每天早上都如期而至的云海；但是就我自己来说，景迈山并不是一个以自然风光为主的旅游目的地，这里更多的是体验热带山村生活和古茶文化，如果你也和我一样喜爱自然风光，这里恐怕不是一个很好的选择，但是如果你热爱人文和历史，这里一定是一个不能错过目的地",
+     "点赞": 0,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV1RJiKB8EjJ"
+    }
+   ],
+   "不推荐": false
+  },
+  {
+   "类别": "吃",
+   "名字": "山上和普洱的吃",
+   "副题": "茶熏排骨、香茅草烤鸡、豆汤米干",
+   "为什么": "网红店排队，山上物价偏高；口味偏酸辣香草重",
+   "花费短": "价格还没查到",
+   "预订短": "不用订",
+   "花费": "未查到",
+   "耗时": "每顿饭",
+   "预订": "不用",
+   "小心": "网红店排队；山上物价偏高（携程住客点评）。口味偏酸辣、香草重，不一定人人喜欢。",
+   "正文": "山上寨子里吃的是傣族、布朗族的家常：茶叶熏的排骨、香茅草塞进鸡肚子烤、各种野菜和菌子汤，很多菜带一点酸和香草味。下山到普洱市区可以吃酸醋米线、豆汤米干、哈尼族的紫米炒鸡，晚上逛夜市。B 站博主说普洱是「云南美食集大成者」。",
+   "图": [],
+   "地图": [],
+   "视频": [
+    "BV13EkaBUE8f"
+   ],
+   "原话": [
+    {
+     "原话": "麻袋扒呼那家我们没有吃，因为排队的人太多，于是在旁边找了一家都是本地人的店，也很好吃。",
+     "点赞": 17,
+     "平台": "B站",
+     "链接": "https://www.bilibili.com/video/BV13EkaBUE8f"
+    }
+   ],
+   "不推荐": false
+  }
+ ],
+ "judge": {
+  "四项": {
+   "放松": {
+    "等级": "",
+    "利": "住寨子、火塘烤茶、和村民聊天，节奏最慢",
+    "弊": "上山几小时山路，石子路急弯多"
+   },
+   "吃": {
+    "等级": "",
+    "利": "茶熏排骨、香茅草烤鸡、野菜菌子汤",
+    "弊": "山上物价偏高，口味偏酸辣、香草重"
+   },
+   "风景": {
+    "等级": "",
+    "利": "清晨云海从山谷翻上来，冬樱花开",
+    "弊": "UP主直说：喜欢自然风光的话不太合适"
+   },
+   "人文": {
+    "等级": "",
+    "利": "全球首个茶主题世界文化遗产，茶树长在森林里",
+    "弊": "冬天不采茶，看不到采摘炒茶"
+   }
+  },
+  "介意": [
+   "上山最后一段石子路急弯多，有人从普洱开了5小时",
+   "冬季旺季有人说人多车堵、完全商业化",
+   "有民宿一晚约1300元，住客吐槽品质不配"
+  ]
+ },
+ "limit": "",
+ "hist": [
+  {
+   "d": "2026-12-01",
+   "src": "h",
+   "hi": 21.8,
+   "lo": 10.1,
+   "sh": 10.1,
+   "hu": 78,
+   "wind": 7.5,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-02",
+   "src": "h",
+   "hi": 21.2,
+   "lo": 9.8,
+   "sh": 9.7,
+   "hu": 81,
+   "wind": 6.8,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-03",
+   "src": "h",
+   "hi": 20.9,
+   "lo": 10.4,
+   "sh": 8.9,
+   "hu": 83,
+   "wind": 7.2,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-04",
+   "src": "h",
+   "hi": 21.2,
+   "lo": 10.2,
+   "sh": 9.8,
+   "hu": 81,
+   "wind": 6.4,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-05",
+   "src": "h",
+   "hi": 21.1,
+   "lo": 10.0,
+   "sh": 9.9,
+   "hu": 80,
+   "wind": 7.3,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-06",
+   "src": "h",
+   "hi": 21.5,
+   "lo": 9.1,
+   "sh": 9.5,
+   "hu": 76,
+   "wind": 8.2,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-07",
+   "src": "h",
+   "hi": 21.2,
+   "lo": 9.1,
+   "sh": 9.3,
+   "hu": 76,
+   "wind": 6.8,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-08",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 9.7,
+   "sh": 8.7,
+   "hu": 80,
+   "wind": 7.2,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-09",
+   "src": "h",
+   "hi": 20.9,
+   "lo": 10.2,
+   "sh": 9.1,
+   "hu": 80,
+   "wind": 7.9,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-10",
+   "src": "h",
+   "hi": 21.0,
+   "lo": 9.6,
+   "sh": 9.3,
+   "hu": 78,
+   "wind": 7.9,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-11",
+   "src": "h",
+   "hi": 21.5,
+   "lo": 9.4,
+   "sh": 9.7,
+   "hu": 77,
+   "wind": 7.9,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-12",
+   "src": "h",
+   "hi": 21.4,
+   "lo": 9.7,
+   "sh": 9.6,
+   "hu": 78,
+   "wind": 7.5,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-13",
+   "src": "h",
+   "hi": 20.9,
+   "lo": 9.9,
+   "sh": 9.5,
+   "hu": 79,
+   "wind": 7.8,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-14",
+   "src": "h",
+   "hi": 21.0,
+   "lo": 9.9,
+   "sh": 8.6,
+   "hu": 81,
+   "wind": 6.7,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-15",
+   "src": "h",
+   "hi": 20.7,
+   "lo": 10.0,
+   "sh": 8.6,
+   "hu": 82,
+   "wind": 7.3,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-16",
+   "src": "h",
+   "hi": 21.4,
+   "lo": 9.6,
+   "sh": 9.4,
+   "hu": 79,
+   "wind": 7.1,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-17",
+   "src": "h",
+   "hi": 20.9,
+   "lo": 9.5,
+   "sh": 9.5,
+   "hu": 79,
+   "wind": 8.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-18",
+   "src": "h",
+   "hi": 20.1,
+   "lo": 9.2,
+   "sh": 9.7,
+   "hu": 79,
+   "wind": 8.3,
+   "rate": 50
+  },
+  {
+   "d": "2026-12-19",
+   "src": "h",
+   "hi": 20.3,
+   "lo": 9.4,
+   "sh": 9.5,
+   "hu": 79,
+   "wind": 8.4,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-20",
+   "src": "h",
+   "hi": 19.6,
+   "lo": 8.8,
+   "sh": 8.8,
+   "hu": 77,
+   "wind": 9.1,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-21",
+   "src": "h",
+   "hi": 19.6,
+   "lo": 8.2,
+   "sh": 10.1,
+   "hu": 75,
+   "wind": 7.3,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-22",
+   "src": "h",
+   "hi": 19.8,
+   "lo": 7.9,
+   "sh": 9.3,
+   "hu": 77,
+   "wind": 7.6,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-23",
+   "src": "h",
+   "hi": 20.3,
+   "lo": 7.7,
+   "sh": 10.1,
+   "hu": 76,
+   "wind": 7.4,
+   "rate": 70
+  },
+  {
+   "d": "2026-12-24",
+   "src": "h",
+   "hi": 20.2,
+   "lo": 8.1,
+   "sh": 10.1,
+   "hu": 77,
+   "wind": 9.3,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-25",
+   "src": "h",
+   "hi": 20.3,
+   "lo": 8.4,
+   "sh": 9.8,
+   "hu": 77,
+   "wind": 7.4,
+   "rate": 80
+  },
+  {
+   "d": "2026-12-26",
+   "src": "h",
+   "hi": 21.1,
+   "lo": 8.2,
+   "sh": 10.1,
+   "hu": 75,
+   "wind": 6.9,
+   "rate": 60
+  },
+  {
+   "d": "2026-12-27",
+   "src": "h",
+   "hi": 19.8,
+   "lo": 8.5,
+   "sh": 9.1,
+   "hu": 76,
+   "wind": 7.0,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-28",
+   "src": "h",
+   "hi": 19.4,
+   "lo": 8.5,
+   "sh": 8.9,
+   "hu": 81,
+   "wind": 7.5,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-29",
+   "src": "h",
+   "hi": 19.7,
+   "lo": 8.5,
+   "sh": 9.1,
+   "hu": 81,
+   "wind": 6.9,
+   "rate": 30
+  },
+  {
+   "d": "2026-12-30",
+   "src": "h",
+   "hi": 19.9,
+   "lo": 8.6,
+   "sh": 9.6,
+   "hu": 82,
+   "wind": 6.6,
+   "rate": 40
+  },
+  {
+   "d": "2026-12-31",
+   "src": "h",
+   "hi": 18.8,
+   "lo": 9.0,
+   "sh": 8.9,
+   "hu": 84,
+   "wind": 7.9,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-01",
+   "src": "h",
+   "hi": 18.5,
+   "lo": 9.5,
+   "sh": 7.0,
+   "hu": 86,
+   "wind": 6.6,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-02",
+   "src": "h",
+   "hi": 19.5,
+   "lo": 9.3,
+   "sh": 8.8,
+   "hu": 84,
+   "wind": 6.6,
+   "rate": 10
+  },
+  {
+   "d": "2027-01-03",
+   "src": "h",
+   "hi": 18.8,
+   "lo": 9.3,
+   "sh": 7.6,
+   "hu": 84,
+   "wind": 7.5,
+   "rate": 20
+  },
+  {
+   "d": "2027-01-04",
+   "src": "h",
+   "hi": 19.5,
+   "lo": 8.7,
+   "sh": 8.7,
+   "hu": 83,
+   "wind": 7.8,
+   "rate": 30
+  },
+  {
+   "d": "2027-01-05",
+   "src": "h",
+   "hi": 20.4,
+   "lo": 8.2,
+   "sh": 10.1,
+   "hu": 78,
+   "wind": 7.3,
+   "rate": 50
+  },
+  {
+   "d": "2027-01-06",
+   "src": "h",
+   "hi": 20.5,
+   "lo": 8.7,
+   "sh": 10.1,
+   "hu": 78,
+   "wind": 7.4,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-07",
+   "src": "h",
+   "hi": 20.3,
+   "lo": 8.5,
+   "sh": 9.4,
+   "hu": 80,
+   "wind": 6.8,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-08",
+   "src": "h",
+   "hi": 19.9,
+   "lo": 8.9,
+   "sh": 8.1,
+   "hu": 79,
+   "wind": 8.1,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-09",
+   "src": "h",
+   "hi": 21.1,
+   "lo": 8.8,
+   "sh": 10.2,
+   "hu": 78,
+   "wind": 7.1,
+   "rate": 40
+  },
+  {
+   "d": "2027-01-10",
+   "src": "h",
+   "hi": 21.4,
+   "lo": 8.7,
+   "sh": 10.0,
+   "hu": 76,
+   "wind": 7.7,
+   "rate": 50
+  }
+ ]
+}
