@@ -3,7 +3,8 @@ import { useState } from "react";
 import { motion } from "motion/react";
 import { Plane, CalendarDays, Users, TriangleAlert, Images, Clock, Wallet, Hotel, Waves, Sun, Thermometer, Umbrella, Ship, Fish, Utensils, Map as MapIcon, Mountain, Camera, Heart, Car, Sparkles } from "lucide-react";
 import { Gallery, Lightbox, Tip } from "@/components/ui/bits";
-import type { Dest } from "@/lib/data";
+import { SITE, type Dest } from "@/lib/data";
+import { duration, itinerary } from "@/lib/guide";
 
 export function Hero({ d }: { d: Dest }) {
   const [lb, setLb] = useState<number | null>(null);
@@ -15,14 +16,14 @@ export function Hero({ d }: { d: Dest }) {
         {d.hero.slice(0, 5).map((h, i) => (
           <motion.figure key={h.src} initial={{ opacity: 0, scale: 1.04 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: i * 0.06, duration: 0.6 }}
             onClick={() => setLb(i)} className={"group relative m-0 cursor-zoom-in overflow-hidden bg-slate-200 " + (i === 0 ? "row-span-2" : "")}>
-            <img src={i === 0 ? h.src : previewPhoto(h.src)} decoding="async" fetchPriority={i === 0 ? "high" : "auto"} className="size-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
+            <img alt={h.label || `${d.key}旅行实景 ${i + 1}`} src={i === 0 ? h.src : previewPhoto(h.src)} decoding="async" fetchPriority={i === 0 ? "high" : "auto"} className="size-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
             {h.label && <figcaption className="absolute bottom-2.5 left-3 text-[13px] font-semibold text-white [text-shadow:0_1px_8px_rgba(0,0,0,.55)]">{h.label}</figcaption>}
           </motion.figure>
         ))}
         <div className="pointer-events-none absolute bottom-7 left-8 text-white [text-shadow:0_2px_18px_rgba(0,0,0,.45)]">
           <div className="flex items-center gap-2 text-[14px] opacity-95">{d.prov}
           </div>
-          <div className="text-[52px] font-black leading-tight tracking-[3px]">{d.key}</div>
+          <h1 className="text-[52px] font-black leading-tight tracking-[3px]">{d.key}<span className="sr-only">十二月旅行攻略</span></h1>
         </div>
         <button onClick={() => setGallery(true)} className="absolute bottom-4 right-4 inline-flex h-9 items-center gap-1.5 rounded-full bg-white/95 px-4 text-[13.5px] font-semibold shadow">
           <Images className="size-4" />全部 {all.length} 张照片
@@ -38,6 +39,16 @@ const ICONS = { 怎么到: Plane, 建议: CalendarDays, 人和价格: Users, 要
 // Gemini 写速览时只能从这些里挑图标
 const IC: Record<string, typeof Plane> = { plane: Plane, calendar: CalendarDays, clock: Clock, wallet: Wallet, hotel: Hotel, waves: Waves, sun: Sun, thermometer: Thermometer,
   umbrella: Umbrella, ship: Ship, fish: Fish, utensils: Utensils, map: MapIcon, mountain: Mountain, camera: Camera, heart: Heart, alert: TriangleAlert, users: Users, car: Car, sparkles: Sparkles };
+
+function Plan({ city }: { city: string }) {
+  const card = SITE.home.find(c => c.key === city);
+  if (!card) return null;
+  return (
+    <p className="mt-5 border-t border-line pt-4 text-[15px] leading-7">
+      <strong className="mr-2">行程参考 · {duration(card)}</strong>{itinerary(card)}
+    </p>
+  );
+}
 
 export function Quick({ d }: { d: Dest }) {
   if (d.quick2) {   // 12-16 起：条数和每条说什么由 Gemini 按这个地方定，不再固定四格
@@ -58,6 +69,7 @@ export function Quick({ d }: { d: Dest }) {
             );
           })}
         </div>
+        <Plan city={d.key} />
       </motion.div>
     );
   }
@@ -76,6 +88,7 @@ export function Quick({ d }: { d: Dest }) {
           );
         })}
       </div>
+      <Plan city={d.key} />
     </motion.div>
   );
 }

@@ -22,5 +22,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run typecheck
-      - run: node scripts/check-guide.mjs
-      - run: npm run build
+      - run: node scripts/coverage.mjs --check
+      - run: npm run build && node scripts/check-guide.mjs --pages
+        env:
+          GUIDE_PUBLIC_URL: https://example.org/guide/

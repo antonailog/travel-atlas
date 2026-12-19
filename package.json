@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/routes.mjs",
+    "build": "vite build && node --experimental-strip-types scripts/routes.mjs",
     "typecheck": "tsc -b",
     "preview": "vite preview"
   },

@@ -3,7 +3,7 @@ import { storage } from "./storage";
 // 存在这个浏览器里。页面上靠「原文 + 前后几个字 + 在哪一块」重新找到那段，用浏览器的高亮接口画淡色底，不改页面的 DOM。
 // 能划的地方：带 data-note="块名" 的元素里；块里会换内容的（核心地标选了哪处、推荐在哪个页签、详情是哪一项）再用 data-note-sub 标出来。
 import { useEffect, useSyncExternalStore, type RefObject } from "react";
-import { go } from "@/lib/route";
+import { currentRoute, go } from "@/lib/route";
 import { openItem } from "@/lib/ui";
 import { MOVED, load } from "@/lib/favs";
 
@@ -125,7 +125,7 @@ export function gotoMark(m: Mark) {
     else dispatchEvent(new CustomEvent("note-goto", { detail: m }));
     setTimeout(() => land(m, true), 650);
   };
-  if (decodeURIComponent(location.hash.slice(1)) === "/d/" + m.dest) run();
+  if (currentRoute() === "/d/" + m.dest) run();
   else { go("/d/" + m.dest); setTimeout(run, 900); }
 }
 

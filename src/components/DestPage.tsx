@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { getDest, loaded, SITE } from "@/lib/data";
-import { go, markSeen } from "@/lib/route";
+import { go, guideLink, markSeen } from "@/lib/route";
 import { openItem } from "@/lib/ui";
 import { Hero, Quick } from "@/components/sections/HeroQuick";
 import { Weather } from "@/components/sections/Weather";
@@ -26,9 +26,8 @@ export function DestPage({ k }: { k: string }) {
       if (!active) return;
       markSeen(k);
       setDest(page);
-      document.title = k + " · 十二月旅行指南";
     }).catch(() => { if (active) setError(true); });
-    return () => { active = false; document.title = "十二月旅行指南"; };
+    return () => { active = false; };
   }, [k]);
   useEffect(() => { if (d) window.dispatchEvent(new CustomEvent("guide-ready", { detail: k })); }, [d, k]);
   if (error) return <div className="p-10">暂时无法打开该目的地。<button onClick={() => location.reload()}>重新加载</button> · <button onClick={() => go("/")}>全部目的地</button></div>;
@@ -38,7 +37,7 @@ export function DestPage({ k }: { k: string }) {
   const v5 = !!(d.landmarks && d.items && d.rv);
   return (
     <div className={"compare-dest space-y-5 px-8 py-7"}>
-      <button onClick={() => go("/")} className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-mute hover:text-ink"><ArrowLeft className="size-4" />全部目的地</button>
+      <a {...guideLink("/")} className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-mute hover:text-ink"><ArrowLeft className="size-4" />全部目的地</a>
       <Hero d={d} />
       <Quick d={d} />
       <Weather center={d.center} name={d.key} hist={d.hist} />
@@ -61,8 +60,8 @@ export function DestPage({ k }: { k: string }) {
         </>
       )}
       <div className="flex items-center justify-between pt-2">
-        <button onClick={() => go("/d/" + prev)} className="inline-flex h-11 items-center gap-2 rounded-full bg-paper px-5 font-semibold"><ArrowLeft className="size-4" />{prev}</button>
-        <button onClick={() => go("/d/" + next)} className="inline-flex h-11 items-center gap-2 rounded-full bg-ink px-5 font-semibold text-white">下一个：{next}<ArrowRight className="size-4" /></button>
+        <a {...guideLink("/d/" + prev)} className="inline-flex h-11 items-center gap-2 rounded-full bg-paper px-5 font-semibold"><ArrowLeft className="size-4" />{prev}</a>
+        <a {...guideLink("/d/" + next)} className="inline-flex h-11 items-center gap-2 rounded-full bg-ink px-5 font-semibold text-white">下一个：{next}<ArrowRight className="size-4" /></a>
       </div>
     </div>
   );

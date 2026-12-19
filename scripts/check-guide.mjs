@@ -42,3 +42,29 @@ for (const { key, slug } of home) {
   }
 }
 console.log(`${home.length} guides, ${maps} map pairs, ${items} places and activities`);
+
+if (process.argv.includes("--pages")) {
+  const base = process.env.GUIDE_PUBLIC_URL;
+  assert.ok(base, "Specify GUIDE_PUBLIC_URL to check the published links");
+  const titles = new Set();
+  for (const card of [undefined, ...home]) {
+    const path = card ? card.slug + "/" : "";
+    const html = await readFile("dist/" + path + "index.html", "utf8");
+    const graph = JSON.parse(html.match(/<script type="application\/ld\+json" id="guide-data">(.+?)<\/script>/)[1]);
+    assert.equal(graph.url, base + path);
+    assert.ok(html.includes(`<link rel="canonical" href="${graph.url}">`));
+    assert.ok(html.includes(`<meta property="og:url" content="${graph.url}">`));
+    assert.equal(html.match(/<h1>/g)?.length, 1);
+    assert.doesNotMatch(html, /http-equiv="refresh"/i);
+    if (card) {
+      assert.equal(graph.about.name, card.key);
+      assert.ok(html.includes('src="../assets/'));
+    } else {
+      assert.equal(graph.mainEntity.numberOfItems, home.length);
+      for (const c of home) assert.ok(html.includes(`href="./${c.slug}/"`));
+    }
+    titles.add(graph.name);
+  }
+  assert.equal(titles.size, home.length + 1);
+  console.log(`${titles.size} static pages and their canonical links checked`);
+}

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1088 583" width="1088" height="583" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">十二月旅行指南 · 26 个城市与旅行目的地</title>
+<desc id="desc">云南 8，广府 6，海南 4，广西 4，港澳 2，潮汕 1，福建 1。14 份深度指南，12 份轻量指南。</desc>
+<clipPath id="paper"><rect width="100%" height="100%" rx="24"/></clipPath>
+<g clip-path="url(#paper)">
+<rect width="100%" height="100%" fill="#FAF8F2"/>
+<text x="30" y="82" fill="#11695E" font-size="76" font-weight="800" text-anchor="start">26</text>
+<text x="149" y="75" fill="#152F32" font-size="36" font-weight="750" text-anchor="start">个城市与旅行目的地</text>
+<rect x="686" y="38" width="178" height="47" rx="10" fill="#11695E"/>
+<text x="775" y="70" fill="#FFF" font-size="22" font-weight="600" text-anchor="middle">深度指南  14</text>
+<rect x="877" y="38" width="178" height="47" rx="10" fill="#FBE8C4"/>
+<text x="966" y="70" fill="#794817" font-size="22" font-weight="600" text-anchor="middle">轻量指南  12</text>
+<path d="M34 108H1054" stroke="#D3DBD5" stroke-width="2"/>
+<text x="34" y="159" fill="#152F32" font-size="25" font-weight="600" text-anchor="start">云南</text>
+<text x="113" y="159" fill="#53726C" font-size="24" font-weight="500" text-anchor="middle">8</text>
+<rect x="143" y="127" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="195.5" y="159" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">昆明</text>
+<rect x="257" y="127" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="309.5" y="159" fill="#FFF" font-size="22" font-weight="600" text-anchor="middle">西双版纳</text>
+<rect x="371" y="127" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="423.5" y="159" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">大理</text>
+<rect x="485" y="127" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="537.5" y="159" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">腾冲</text>
+<rect x="599" y="127" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="651.5" y="159" fill="#794817" font-size="22" font-weight="600" text-anchor="middle">元阳梯田</text>
+<rect x="713" y="127" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="765.5" y="159" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">建水</text>
+<rect x="827" y="127" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="879.5" y="159" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">弥勒</text>
+<rect x="941" y="127" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="993.5" y="159" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">景迈山</text>
+<text x="34" y="220" fill="#152F32" font-size="25" font-weight="600" text-anchor="start">广府</text>
+<text x="113" y="220" fill="#53726C" font-size="24" font-weight="500" text-anchor="middle">6</text>
+<rect x="143" y="188" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="195.5" y="220" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">广州</text>
+<rect x="257" y="188" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="309.5" y="220" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">顺德</text>
+<rect x="371" y="188" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="423.5" y="220" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">中山</text>
+<rect x="485" y="188" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="537.5" y="220" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">开平</text>
+<rect x="599" y="188" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="651.5" y="220" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">珠海</text>
+<rect x="713" y="188" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="765.5" y="220" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">深圳</text>
+<text x="34" y="281" fill="#152F32" font-size="25" font-weight="600" text-anchor="start">海南</text>
+<text x="113" y="281" fill="#53726C" font-size="24" font-weight="500" text-anchor="middle">4</text>
+<rect x="143" y="249" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="195.5" y="281" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">三亚</text>
+<rect x="257" y="249" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="309.5" y="281" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">万宁</text>
+<rect x="371" y="249" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="423.5" y="281" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">陵水</text>
+<rect x="485" y="249" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="537.5" y="281" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">海口</text>
+<text x="34" y="342" fill="#152F32" font-size="25" font-weight="600" text-anchor="start">广西</text>
+<text x="113" y="342" fill="#53726C" font-size="24" font-weight="500" text-anchor="middle">4</text>
+<rect x="143" y="310" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="195.5" y="342" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">北海</text>
+<rect x="257" y="310" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="309.5" y="342" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">南宁</text>
+<rect x="371" y="310" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="423.5" y="342" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">柳州</text>
+<rect x="485" y="310" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="537.5" y="342" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">桂林</text>
+<text x="34" y="403" fill="#152F32" font-size="25" font-weight="600" text-anchor="start">港澳</text>
+<text x="113" y="403" fill="#53726C" font-size="24" font-weight="500" text-anchor="middle">2</text>
+<rect x="143" y="371" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="195.5" y="403" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">香港</text>
+<rect x="257" y="371" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="309.5" y="403" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">澳门</text>
+<text x="34" y="464" fill="#152F32" font-size="25" font-weight="600" text-anchor="start">潮汕</text>
+<text x="113" y="464" fill="#53726C" font-size="24" font-weight="500" text-anchor="middle">1</text>
+<rect x="143" y="432" width="105" height="47" rx="10" fill="#11695E"/>
+<text x="195.5" y="464" fill="#FFF" font-size="24" font-weight="600" text-anchor="middle">潮汕</text>
+<text x="34" y="525" fill="#152F32" font-size="25" font-weight="600" text-anchor="start">福建</text>
+<text x="113" y="525" fill="#53726C" font-size="24" font-weight="500" text-anchor="middle">1</text>
+<rect x="143" y="493" width="105" height="47" rx="10" fill="#FBE8C4"/>
+<text x="195.5" y="525" fill="#794817" font-size="24" font-weight="600" text-anchor="middle">泉州</text>
+
+<g transform="translate(564, 384)">
+  <circle cx="355" cy="81" r="52" fill="#F8B458"/>
+  <path fill="#C3DBCB" d="M5 199L65 165 116 152 236 73 295 115 342 96 383 118 474 53 524 82V199Z"/>
+  <path fill="#83B6AB" d="M116 199L186 144 239 136 280 115 313 126 361 109 410 122 524 84V199Z"/>
+  <path fill="#3C877C" d="M0 199L112 151 178 157 290 127 337 143 383 127 429 129 524 100V199Z"/>
+  <path fill="#D6ECE3" d="M132 199L170 173 216 169 208 163 332 154 327 150 454 144 524 140V199Z"/>
+  <path fill="#175B54" d="M0 199L96 169 125 168 157 151 210 151 256 146 275 152 196 162 217 166 162 174 183 180 124 190 122 199Z M524 199H367L411 181 457 175 427 169 524 150Z"/>
+  <path fill="#FCFAF4" d="M350 131L317 174H350Z M355 145L373 174H355Z"/>
+  <path fill="#A65D2A" d="M310 177H378L365 184H320Z"/>
+  <path d="M175 43q10 -2 19 6 5 -12 18 -13 M210 64q7 -1 13 4 4 -9 13 -9 M116 92q7 -3 13 1 5 -8 14 -6" stroke="#416C62" stroke-linecap="round" stroke-width="3" fill="none"/>
+</g>
+</g>
+</svg>
